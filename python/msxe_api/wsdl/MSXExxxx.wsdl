@@ -1,0 +1,1722 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<definitions name="MSXExxxx"
+ targetNamespace="http://tempuri.org/MSXExxxx.xsd"
+ xmlns:tns="http://tempuri.org/MSXExxxx.xsd"
+ xmlns:SOAP-ENV="http://schemas.xmlsoap.org/soap/envelope/"
+ xmlns:SOAP-ENC="http://schemas.xmlsoap.org/soap/encoding/"
+ xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+ xmlns:xsd="http://www.w3.org/2001/XMLSchema"
+ xmlns:MXCommon="http://tempuri.org/MXCommon.xsd"
+ xmlns:MSXExxxx="http://tempuri.org/MSXExxxx.xsd"
+ xmlns:SOAP="http://schemas.xmlsoap.org/wsdl/soap/"
+ xmlns:MIME="http://schemas.xmlsoap.org/wsdl/mime/"
+ xmlns:DIME="http://schemas.xmlsoap.org/ws/2002/04/dime/wsdl/"
+ xmlns:WSDL="http://schemas.xmlsoap.org/wsdl/"
+ xmlns="http://schemas.xmlsoap.org/wsdl/">
+
+<types>
+
+ <schema targetNamespace="http://tempuri.org/MXCommon.xsd"
+  xmlns:SOAP-ENV="http://schemas.xmlsoap.org/soap/envelope/"
+  xmlns:SOAP-ENC="http://schemas.xmlsoap.org/soap/encoding/"
+  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xmlns:xsd="http://www.w3.org/2001/XMLSchema"
+  xmlns:MXCommon="http://tempuri.org/MXCommon.xsd"
+  xmlns:MSXExxxx="http://tempuri.org/MSXExxxx.xsd"
+  xmlns="http://www.w3.org/2001/XMLSchema"
+  elementFormDefault="unqualified"
+  attributeFormDefault="unqualified">
+  <import namespace="http://schemas.xmlsoap.org/soap/encoding/" />
+  <complexType name="Array4OfMSXExxxx__TransducerCalibrationInfo">
+   <complexContent>
+    <restriction base="SOAP-ENC:Array">
+     <attribute ref="SOAP-ENC:arrayType" WSDL:arrayType="MSXExxxx:TransducerCalibrationInfo[]"/>
+    </restriction>
+   </complexContent>
+  </complexType>
+  <complexType name="Array16OfMSXExxxx__TransducerTypeInfo">
+   <complexContent>
+    <restriction base="SOAP-ENC:Array">
+     <attribute ref="SOAP-ENC:arrayType" WSDL:arrayType="MSXExxxx:TransducerTypeInfo[]"/>
+    </restriction>
+   </complexContent>
+  </complexType>
+  <complexType name="Array100Ofxsd__unsignedByte">
+   <complexContent>
+    <restriction base="SOAP-ENC:Array">
+     <attribute ref="SOAP-ENC:arrayType" WSDL:arrayType="xsd:unsignedByte[]"/>
+    </restriction>
+   </complexContent>
+  </complexType>
+  <complexType name="Array8Ofxsd__unsignedLong">
+   <complexContent>
+    <restriction base="SOAP-ENC:Array">
+     <attribute ref="SOAP-ENC:arrayType" WSDL:arrayType="xsd:unsignedLong[]"/>
+    </restriction>
+   </complexContent>
+  </complexType>
+  <complexType name="Array16Ofxsd__unsignedLong">
+   <complexContent>
+    <restriction base="SOAP-ENC:Array">
+     <attribute ref="SOAP-ENC:arrayType" WSDL:arrayType="xsd:unsignedLong[]"/>
+    </restriction>
+   </complexContent>
+  </complexType>
+  <complexType name="Array16Ofxsd__double">
+   <complexContent>
+    <restriction base="SOAP-ENC:Array">
+     <attribute ref="SOAP-ENC:arrayType" WSDL:arrayType="xsd:double[]"/>
+    </restriction>
+   </complexContent>
+  </complexType>
+ </schema>
+
+ <schema targetNamespace="http://tempuri.org/MSXExxxx.xsd"
+  xmlns:SOAP-ENV="http://schemas.xmlsoap.org/soap/envelope/"
+  xmlns:SOAP-ENC="http://schemas.xmlsoap.org/soap/encoding/"
+  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xmlns:xsd="http://www.w3.org/2001/XMLSchema"
+  xmlns:MXCommon="http://tempuri.org/MXCommon.xsd"
+  xmlns:MSXExxxx="http://tempuri.org/MSXExxxx.xsd"
+  xmlns="http://www.w3.org/2001/XMLSchema"
+  elementFormDefault="unqualified"
+  attributeFormDefault="unqualified">
+  <import namespace="http://schemas.xmlsoap.org/soap/encoding/" />
+  <complexType name="ArrayOfunsignedShort">
+   <complexContent>
+    <restriction base="SOAP-ENC:Array">
+     <sequence>
+      <element name="item" type="xsd:unsignedShort" minOccurs="0" maxOccurs="unbounded" nillable="false"/>
+     </sequence>
+     <attribute ref="SOAP-ENC:arrayType" WSDL:arrayType="xsd:unsignedShort[]"/>
+    </restriction>
+   </complexContent>
+  </complexType>
+  <complexType name="ArrayOfunsignedLong">
+   <complexContent>
+    <restriction base="SOAP-ENC:Array">
+     <sequence>
+      <element name="item" type="xsd:unsignedLong" minOccurs="0" maxOccurs="unbounded" nillable="false"/>
+     </sequence>
+     <attribute ref="SOAP-ENC:arrayType" WSDL:arrayType="xsd:unsignedLong[]"/>
+    </restriction>
+   </complexContent>
+  </complexType>
+  <complexType name="ArrayOfunsignedByte">
+   <complexContent>
+    <restriction base="SOAP-ENC:Array">
+     <sequence>
+      <element name="item" type="xsd:unsignedByte" minOccurs="0" maxOccurs="unbounded" nillable="false"/>
+     </sequence>
+     <attribute ref="SOAP-ENC:arrayType" WSDL:arrayType="xsd:unsignedByte[]"/>
+    </restriction>
+   </complexContent>
+  </complexType>
+  <complexType name="DefaultResponse">
+   <sequence>
+     <element name="iReturnValue" type="xsd:int" minOccurs="1" maxOccurs="1"/>
+     <element name="syserrno" type="xsd:int" minOccurs="1" maxOccurs="1"/>
+   </sequence>
+  </complexType>
+  <complexType name="sGetEthernetLinksStatesPort">
+   <sequence>
+     <element name="ulState" type="xsd:unsignedLong" minOccurs="1" maxOccurs="1"/>
+     <element name="ulSpeed" type="xsd:unsignedLong" minOccurs="1" maxOccurs="1"/>
+     <element name="ulDuplex" type="xsd:unsignedLong" minOccurs="1" maxOccurs="1"/>
+     <element name="ulInfo1" type="xsd:unsignedLong" minOccurs="1" maxOccurs="1"/>
+     <element name="ulInfo2" type="xsd:unsignedLong" minOccurs="1" maxOccurs="1"/>
+   </sequence>
+  </complexType>
+  <complexType name="AcquisitionSequenceInitAndStartChannelListParam">
+   <sequence>
+     <element name="ulChannelList" type="MSXExxxx:Array16Ofxsd__unsignedLong" minOccurs="1" maxOccurs="1" nillable="true"/>
+   </sequence>
+  </complexType>
+  <complexType name="TransducerTypeInfo">
+   <sequence>
+     <element name="ulTransducerIndex" type="xsd:unsignedLong" minOccurs="1" maxOccurs="1"/>
+     <element name="cName" type="MSXExxxx:Array100Ofxsd__unsignedByte" minOccurs="1" maxOccurs="1" nillable="true"/>
+     <element name="ulType" type="xsd:unsignedLong" minOccurs="1" maxOccurs="1"/>
+     <element name="dVeff" type="xsd:double" minOccurs="1" maxOccurs="1"/>
+     <element name="dRange" type="xsd:double" minOccurs="1" maxOccurs="1"/>
+     <element name="dSensitivity" type="xsd:double" minOccurs="1" maxOccurs="1"/>
+     <element name="ulNominalFrequency" type="xsd:unsignedLong" minOccurs="1" maxOccurs="1"/>
+     <element name="ulImpedance" type="xsd:unsignedLong" minOccurs="1" maxOccurs="1"/>
+   </sequence>
+  </complexType>
+  <complexType name="TransducerCalibrationInfo">
+   <sequence>
+     <element name="ulCalibrated" type="xsd:unsignedLong" minOccurs="1" maxOccurs="1"/>
+     <element name="ulUsed" type="xsd:unsignedLong" minOccurs="1" maxOccurs="1"/>
+     <element name="ulTransducerIndex" type="xsd:unsignedLong" minOccurs="1" maxOccurs="1"/>
+     <element name="ulSecGainCoarse" type="xsd:unsignedLong" minOccurs="1" maxOccurs="1"/>
+     <element name="ulSecGainFine" type="xsd:unsignedLong" minOccurs="1" maxOccurs="1"/>
+     <element name="ulFeedbackGainCoarse" type="xsd:unsignedLong" minOccurs="1" maxOccurs="1"/>
+     <element name="ulFeedbackGainFine" type="xsd:unsignedLong" minOccurs="1" maxOccurs="1"/>
+     <element name="ulFeedbackOffset" type="xsd:unsignedLong" minOccurs="1" maxOccurs="1"/>
+     <element name="ulCorrectionFactorLeft" type="xsd:unsignedLong" minOccurs="1" maxOccurs="1"/>
+     <element name="ulCorrectionFactorRight" type="xsd:unsignedLong" minOccurs="1" maxOccurs="1"/>
+   </sequence>
+  </complexType>
+  <complexType name="Array4OfMSXExxxx__TransducerCalibrationInfo">
+   <complexContent>
+    <restriction base="SOAP-ENC:Array">
+     <attribute ref="SOAP-ENC:arrayType" WSDL:arrayType="MSXExxxx:TransducerCalibrationInfo[]"/>
+    </restriction>
+   </complexContent>
+  </complexType>
+  <complexType name="Array16OfMSXExxxx__TransducerTypeInfo">
+   <complexContent>
+    <restriction base="SOAP-ENC:Array">
+     <attribute ref="SOAP-ENC:arrayType" WSDL:arrayType="MSXExxxx:TransducerTypeInfo[]"/>
+    </restriction>
+   </complexContent>
+  </complexType>
+  <complexType name="Array100Ofxsd__unsignedByte">
+   <complexContent>
+    <restriction base="SOAP-ENC:Array">
+     <attribute ref="SOAP-ENC:arrayType" WSDL:arrayType="xsd:unsignedByte[]"/>
+    </restriction>
+   </complexContent>
+  </complexType>
+  <complexType name="Array8Ofxsd__unsignedLong">
+   <complexContent>
+    <restriction base="SOAP-ENC:Array">
+     <attribute ref="SOAP-ENC:arrayType" WSDL:arrayType="xsd:unsignedLong[]"/>
+    </restriction>
+   </complexContent>
+  </complexType>
+  <complexType name="Array16Ofxsd__unsignedLong">
+   <complexContent>
+    <restriction base="SOAP-ENC:Array">
+     <attribute ref="SOAP-ENC:arrayType" WSDL:arrayType="xsd:unsignedLong[]"/>
+    </restriction>
+   </complexContent>
+  </complexType>
+  <complexType name="Array16Ofxsd__double">
+   <complexContent>
+    <restriction base="SOAP-ENC:Array">
+     <attribute ref="SOAP-ENC:arrayType" WSDL:arrayType="xsd:double[]"/>
+    </restriction>
+   </complexContent>
+  </complexType>
+ </schema>
+
+</types>
+
+<message name="AcquisitionGetNumberOfChannels">
+ <part name="ulOption1" type="xsd:unsignedLong"/>
+</message>
+
+<message name="unsignedLongResponse">
+ <part name="sResponse" type="MSXExxxx:DefaultResponse"/>
+ <part name="ulValue" type="xsd:unsignedLong"/>
+</message>
+
+<message name="AcquisitionGetChannelInfo">
+ <part name="ulChannel" type="xsd:unsignedLong"/>
+ <part name="ulOption1" type="xsd:unsignedLong"/>
+</message>
+
+<message name="AcquisitionGetChannelInfoResponse">
+ <part name="sResponse" type="MSXExxxx:DefaultResponse"/>
+ <part name="ulType" type="xsd:unsignedLong"/>
+ <part name="ulHwPosition" type="xsd:unsignedLong"/>
+ <part name="ulChannelIndex" type="xsd:unsignedLong"/>
+</message>
+
+<message name="AcquisitionAutoRefreshInitAndStart">
+ <part name="ulChannelMask" type="xsd:unsignedLong"/>
+ <part name="ulAverageValue" type="xsd:unsignedLong"/>
+ <part name="ulRefreshTime" type="xsd:unsignedLong"/>
+ <part name="ulRefreshTimeUnit" type="xsd:unsignedLong"/>
+ <part name="ulTriggerMask" type="xsd:unsignedLong"/>
+ <part name="ulTriggerMode" type="xsd:unsignedLong"/>
+ <part name="ulHardwareTriggerEdge" type="xsd:unsignedLong"/>
+ <part name="ulHardwareTriggerCount" type="xsd:unsignedLong"/>
+ <part name="ulByTriggerNbrOfSeqToAcquire" type="xsd:unsignedLong"/>
+ <part name="ulDataFormat" type="xsd:unsignedLong"/>
+ <part name="ulForceStart" type="xsd:unsignedLong"/>
+ <part name="ulOption1" type="xsd:unsignedLong"/>
+ <part name="ulOption2" type="xsd:unsignedLong"/>
+ <part name="ulOption3" type="xsd:unsignedLong"/>
+</message>
+
+<message name="Response">
+ <part name="iReturnValue" type="xsd:int"/>
+ <part name="syserrno" type="xsd:int"/>
+</message>
+
+<message name="AcquisitionAutoRefreshGetValues">
+ <part name="ulBlocking" type="xsd:unsignedLong"/>
+</message>
+
+<message name="AcquisitionAutoRefreshGetValuesResponse">
+ <part name="sResponse" type="MSXExxxx:DefaultResponse"/>
+ <part name="ulTimeStampLow" type="xsd:unsignedLong"/>
+ <part name="ulTimeStampHigh" type="xsd:unsignedLong"/>
+ <part name="ulCounterValue" type="xsd:unsignedLong"/>
+ <part name="dValue" type="MSXExxxx:Array16Ofxsd__double"/>
+</message>
+
+<message name="AcquisitionAutoRefreshStopAndRelease">
+</message>
+
+<message name="AcquisitionSequenceInitAndStart">
+ <part name="ulNbrOfChannel" type="xsd:unsignedLong"/>
+ <part name="psChannelList" type="MSXExxxx:AcquisitionSequenceInitAndStartChannelListParam"/>
+ <part name="ulAcquisitionTime" type="xsd:unsignedLong"/>
+ <part name="ulAcquisitionTimeUnit" type="xsd:unsignedLong"/>
+ <part name="ulNbrOfSequence" type="xsd:unsignedLong"/>
+ <part name="ulNbrMaxSequenceToTransfer" type="xsd:unsignedLong"/>
+ <part name="ulTriggerMask" type="xsd:unsignedLong"/>
+ <part name="ulTriggerMode" type="xsd:unsignedLong"/>
+ <part name="ulHardwareTriggerEdge" type="xsd:unsignedLong"/>
+ <part name="ulHardwareTriggerCount" type="xsd:unsignedLong"/>
+ <part name="ulByTriggerNbrOfSeqToAcquire" type="xsd:unsignedLong"/>
+ <part name="ulDataFormat" type="xsd:unsignedLong"/>
+ <part name="ulForceStart" type="xsd:unsignedLong"/>
+ <part name="ulOption1" type="xsd:unsignedLong"/>
+ <part name="ulOption2" type="xsd:unsignedLong"/>
+ <part name="ulOption3" type="xsd:unsignedLong"/>
+</message>
+
+<message name="AcquisitionSequenceStopAndRelease">
+</message>
+
+<message name="AnalogInputGetNumberOfChannels">
+ <part name="ulOption1" type="xsd:unsignedLong"/>
+</message>
+
+<message name="AnalogInputGetChannelsType">
+ <part name="ulOption1" type="xsd:unsignedLong"/>
+</message>
+
+<message name="AnalogInputGetChannelsTypeResponse">
+ <part name="sResponse" type="MSXExxxx:DefaultResponse"/>
+ <part name="ulType" type="MSXExxxx:Array8Ofxsd__unsignedLong"/>
+ <part name="ulICP" type="MSXExxxx:Array8Ofxsd__unsignedLong"/>
+</message>
+
+<message name="AnalogInputSetChannelConfiguration">
+ <part name="ulChannel" type="xsd:unsignedLong"/>
+ <part name="ulAcDc" type="xsd:unsignedLong"/>
+ <part name="ulSingleDiff" type="xsd:unsignedLong"/>
+ <part name="ulPolarity" type="xsd:unsignedLong"/>
+ <part name="ulGain" type="xsd:unsignedLong"/>
+ <part name="ulICP" type="xsd:unsignedLong"/>
+ <part name="ulOption1" type="xsd:unsignedLong"/>
+ <part name="ulOption2" type="xsd:unsignedLong"/>
+</message>
+
+<message name="AnalogInputSetSamplingRate">
+ <part name="ulTimeBase" type="xsd:unsignedLong"/>
+ <part name="ulTimeBaseUnity" type="xsd:unsignedLong"/>
+ <part name="ulSamplingRate" type="xsd:unsignedLong"/>
+ <part name="ulOption1" type="xsd:unsignedLong"/>
+ <part name="ulOption2" type="xsd:unsignedLong"/>
+</message>
+
+<message name="AnalogInputGetSamplingRate">
+ <part name="ulOption1" type="xsd:unsignedLong"/>
+ <part name="ulOption2" type="xsd:unsignedLong"/>
+</message>
+
+<message name="AnalogInputGetSamplingRateResponse">
+ <part name="sResponse" type="MSXExxxx:DefaultResponse"/>
+ <part name="ulClk" type="xsd:unsignedLong"/>
+ <part name="ulDivisionFactor" type="xsd:unsignedLong"/>
+</message>
+
+<message name="AnalogInputGetConfiguration">
+ <part name="ulChannel" type="xsd:unsignedLong"/>
+ <part name="ulOption1" type="xsd:unsignedLong"/>
+</message>
+
+<message name="AnalogInputGetConfigurationResponse">
+ <part name="sResponse" type="MSXExxxx:DefaultResponse"/>
+ <part name="ulType" type="xsd:unsignedLong"/>
+ <part name="ulICPAvailable" type="xsd:unsignedLong"/>
+ <part name="ulAcDc" type="xsd:unsignedLong"/>
+ <part name="ulSingleDiff" type="xsd:unsignedLong"/>
+ <part name="ulPolarity" type="xsd:unsignedLong"/>
+ <part name="ulGain" type="xsd:unsignedLong"/>
+ <part name="ulICP" type="xsd:unsignedLong"/>
+ <part name="ulTimeBase" type="xsd:unsignedLong"/>
+ <part name="ulTimeBaseUnity" type="xsd:unsignedLong"/>
+ <part name="ulSamplingRate" type="xsd:unsignedLong"/>
+</message>
+
+<message name="AnalogInputCalibrationStart">
+ <part name="ulChannel" type="xsd:unsignedLong"/>
+ <part name="ulGainSelection" type="xsd:unsignedLong"/>
+ <part name="ulRefSource" type="xsd:unsignedLong"/>
+ <part name="dRefValue" type="xsd:double"/>
+ <part name="ulOption1" type="xsd:unsignedLong"/>
+ <part name="ulOption2" type="xsd:unsignedLong"/>
+</message>
+
+<message name="AnalogInputCalibrationGetCurrentStatus">
+ <part name="ulOption1" type="xsd:unsignedLong"/>
+</message>
+
+<message name="AnalogInputCalibrationGetCurrentStatusResponse">
+ <part name="sResponse" type="MSXExxxx:DefaultResponse"/>
+ <part name="ulStatus" type="xsd:unsignedLong"/>
+ <part name="ulChannel" type="xsd:unsignedLong"/>
+ <part name="dRefValue" type="xsd:double"/>
+ <part name="dCurrentValue" type="xsd:double"/>
+</message>
+
+<message name="AnalogInputCalibrationNextStep">
+ <part name="ulOption1" type="xsd:unsignedLong"/>
+</message>
+
+<message name="AnalogInputCalibrationBreak">
+ <part name="ulOption1" type="xsd:unsignedLong"/>
+</message>
+
+<message name="AnalogOutputGetNumberOfChannels">
+ <part name="ulOption1" type="xsd:unsignedLong"/>
+</message>
+
+<message name="AnalogOutputWrite1Value">
+ <part name="ulChannel" type="xsd:unsignedLong"/>
+ <part name="ulOutputType" type="xsd:unsignedLong"/>
+ <part name="ulPolarity" type="xsd:unsignedLong"/>
+ <part name="ulTriggerMask" type="xsd:unsignedLong"/>
+ <part name="ulTriggerEdgeSelection" type="xsd:unsignedLong"/>
+ <part name="ulTriggerCount" type="xsd:unsignedLong"/>
+ <part name="ulValue" type="xsd:unsignedLong"/>
+ <part name="ulOption01" type="xsd:unsignedLong"/>
+ <part name="ulOption02" type="xsd:unsignedLong"/>
+ <part name="ulOption03" type="xsd:unsignedLong"/>
+</message>
+
+<message name="AnalogOutputGetChannelValue">
+ <part name="ulChannel" type="xsd:unsignedLong"/>
+ <part name="ulOption1" type="xsd:unsignedLong"/>
+</message>
+
+<message name="AnalogOutputTriggerOutputs">
+ <part name="ulOption01" type="xsd:unsignedLong"/>
+</message>
+
+<message name="DigitalIOGetNumberOfChannels">
+ <part name="ulOption1" type="xsd:unsignedLong"/>
+</message>
+
+<message name="DigitalIOGetNumberOfPorts">
+ <part name="ulOption1" type="xsd:unsignedLong"/>
+</message>
+
+<message name="DigitalIOGetPortAvailableDirections">
+ <part name="ulPort" type="xsd:unsignedLong"/>
+ <part name="ulOption1" type="xsd:unsignedLong"/>
+</message>
+
+<message name="DigitalIOGetPortAvailableDirectionsResponse">
+ <part name="sResponse" type="MSXExxxx:DefaultResponse"/>
+ <part name="ulInputs" type="xsd:unsignedLong"/>
+ <part name="ulOutputs" type="xsd:unsignedLong"/>
+</message>
+
+<message name="DigitalIOSetPortDirections">
+ <part name="ulPort" type="xsd:unsignedLong"/>
+ <part name="ulDirection" type="xsd:unsignedLong"/>
+ <part name="ulOption1" type="xsd:unsignedLong"/>
+</message>
+
+<message name="DigitalIOGetPortDirections">
+ <part name="ulPort" type="xsd:unsignedLong"/>
+</message>
+
+<message name="DigitalIOSetInputsFilterTime">
+ <part name="ulFilterTime" type="xsd:unsignedLong"/>
+ <part name="ulOption1" type="xsd:unsignedLong"/>
+</message>
+
+<message name="DigitalIOEnableDisableInputsFilter">
+ <part name="ulPort" type="xsd:unsignedLong"/>
+ <part name="ulFilter" type="xsd:unsignedLong"/>
+ <part name="ulOption1" type="xsd:unsignedLong"/>
+</message>
+
+<message name="DigitalIOGetInputsFilterConfiguration">
+ <part name="ulPort" type="xsd:unsignedLong"/>
+ <part name="ulOption1" type="xsd:unsignedLong"/>
+</message>
+
+<message name="DigitalIOGetInputsFilterConfigurationResponse">
+ <part name="sResponse" type="MSXExxxx:DefaultResponse"/>
+ <part name="ulFilterTime" type="xsd:unsignedLong"/>
+ <part name="ulFilter" type="xsd:unsignedLong"/>
+</message>
+
+<message name="DigitalIOTestOutputsShortCircuit">
+ <part name="ulPort" type="xsd:unsignedLong"/>
+ <part name="ulOption1" type="xsd:unsignedLong"/>
+</message>
+
+<message name="DigitalIORearmOutputsShortCircuit">
+ <part name="ulOption1" type="xsd:unsignedLong"/>
+</message>
+
+<message name="DigitalIOTestOutputsPowerSupply">
+ <part name="ulPort" type="xsd:unsignedLong"/>
+ <part name="ulOption1" type="xsd:unsignedLong"/>
+</message>
+
+<message name="DigitalIOReadChannel">
+ <part name="ulChannel" type="xsd:unsignedLong"/>
+ <part name="ulOption1" type="xsd:unsignedLong"/>
+</message>
+
+<message name="DigitalIOReadPort">
+ <part name="ulPort" type="xsd:unsignedLong"/>
+ <part name="ulOption1" type="xsd:unsignedLong"/>
+</message>
+
+<message name="DigitalIOWriteChannel">
+ <part name="ulChannel" type="xsd:unsignedLong"/>
+ <part name="ulState" type="xsd:unsignedLong"/>
+ <part name="ulOption1" type="xsd:unsignedLong"/>
+</message>
+
+<message name="DigitalIOWritePort">
+ <part name="ulPort" type="xsd:unsignedLong"/>
+ <part name="ulState" type="xsd:unsignedLong"/>
+ <part name="ulOption1" type="xsd:unsignedLong"/>
+</message>
+
+<message name="IncCounterGetNumberOfChannels">
+ <part name="ulOption1" type="xsd:unsignedLong"/>
+</message>
+
+<message name="IncCounterInit">
+ <part name="ulChannel" type="xsd:unsignedLong"/>
+ <part name="ulCounterMode" type="xsd:unsignedLong"/>
+ <part name="ulCounterOption" type="xsd:unsignedLong"/>
+ <part name="ulOption01" type="xsd:unsignedLong"/>
+ <part name="ulOption02" type="xsd:unsignedLong"/>
+ <part name="ulOption03" type="xsd:unsignedLong"/>
+ <part name="ulOption04" type="xsd:unsignedLong"/>
+</message>
+
+<message name="IncCounterWrite32BitValue">
+ <part name="ulChannel" type="xsd:unsignedLong"/>
+ <part name="ulValue" type="xsd:unsignedLong"/>
+</message>
+
+<message name="IncCounterRead32BitValue">
+ <part name="ulChannel" type="xsd:unsignedLong"/>
+</message>
+
+<message name="unsignedLongTimeStampResponse">
+ <part name="sResponse" type="MSXExxxx:DefaultResponse"/>
+ <part name="ulValue" type="xsd:unsignedLong"/>
+ <part name="ulTimeStampLow" type="xsd:unsignedLong"/>
+ <part name="ulTimeStampHigh" type="xsd:unsignedLong"/>
+</message>
+
+<message name="IncCounterClear">
+ <part name="ulChannel" type="xsd:unsignedLong"/>
+</message>
+
+<message name="IncCounterInitAndEnableCompareLogic">
+ <part name="ulChannel" type="xsd:unsignedLong"/>
+ <part name="ulValue" type="xsd:unsignedLong"/>
+ <part name="ulMode" type="xsd:unsignedLong"/>
+ <part name="ulSynchroTrigger" type="xsd:unsignedLong"/>
+ <part name="ulOption01" type="xsd:unsignedLong"/>
+ <part name="ulOption02" type="xsd:unsignedLong"/>
+</message>
+
+<message name="IncCounterDisableAndReleaseCompareLogic">
+ <part name="ulChannel" type="xsd:unsignedLong"/>
+</message>
+
+<message name="IncCounterRelease">
+ <part name="ulChannel" type="xsd:unsignedLong"/>
+</message>
+
+<message name="PressureGetNumberOfChannels">
+ <part name="ulOption1" type="xsd:unsignedLong"/>
+</message>
+
+<message name="PressureSetChannelConfiguration">
+ <part name="ulChannel" type="xsd:unsignedLong"/>
+ <part name="dSensorSensibility" type="xsd:double"/>
+ <part name="dSensorOffset" type="xsd:double"/>
+ <part name="ulOption1" type="xsd:unsignedLong"/>
+</message>
+
+<message name="PressureSetSamplingRate">
+ <part name="ulChannelGroup" type="xsd:unsignedLong"/>
+ <part name="ulBaseSamplingRate" type="xsd:unsignedLong"/>
+ <part name="ulOption1" type="xsd:unsignedLong"/>
+</message>
+
+<message name="PressureGetConfiguration">
+ <part name="ulChannel" type="xsd:unsignedLong"/>
+ <part name="ulOption1" type="xsd:unsignedLong"/>
+</message>
+
+<message name="PressureGetConfigurationResponse">
+ <part name="sResponse" type="MSXExxxx:DefaultResponse"/>
+ <part name="dSensorSensibility" type="xsd:double"/>
+ <part name="dSensorOffset" type="xsd:double"/>
+ <part name="ulBaseSamplingRate" type="xsd:unsignedLong"/>
+</message>
+
+<message name="TemperatureGetNumberOfChannels">
+ <part name="ulOption1" type="xsd:unsignedLong"/>
+</message>
+
+<message name="TemperatureGetChannelSensorClass">
+ <part name="ulOption1" type="xsd:unsignedLong"/>
+</message>
+
+<message name="TemperatureGetChannelSensorClassResponse">
+ <part name="sResponse" type="MSXExxxx:DefaultResponse"/>
+ <part name="ulType" type="MSXExxxx:Array16Ofxsd__unsignedLong"/>
+</message>
+
+<message name="TemperatureSetChannelType">
+ <part name="ulChannel" type="xsd:unsignedLong"/>
+ <part name="ulType" type="xsd:unsignedLong"/>
+ <part name="ulOption1" type="xsd:unsignedLong"/>
+</message>
+
+<message name="TemperatureSetSamplingRate">
+ <part name="ulChannelGroup" type="xsd:unsignedLong"/>
+ <part name="ulBaseSamplingRate" type="xsd:unsignedLong"/>
+ <part name="ulOption1" type="xsd:unsignedLong"/>
+</message>
+
+<message name="TemperatureGetConfiguration">
+ <part name="ulChannel" type="xsd:unsignedLong"/>
+ <part name="ilOption1" type="xsd:unsignedLong"/>
+</message>
+
+<message name="TemperatureGetConfigurationResponse">
+ <part name="sResponse" type="MSXExxxx:DefaultResponse"/>
+ <part name="ulClass" type="xsd:unsignedLong"/>
+ <part name="ulType" type="xsd:unsignedLong"/>
+ <part name="ulBaseSamplingRate" type="xsd:unsignedLong"/>
+</message>
+
+<message name="TemperatureDiagnostic">
+ <part name="ulChannel" type="xsd:unsignedLong"/>
+ <part name="ulOption1" type="xsd:unsignedLong"/>
+</message>
+
+<message name="TransducerGetNumberOfChannels">
+ <part name="ulOption1" type="xsd:unsignedLong"/>
+</message>
+
+<message name="TransducerGetChannelsType">
+ <part name="ulOption1" type="xsd:unsignedLong"/>
+</message>
+
+<message name="TransducerGetChannelsTypeResponse">
+ <part name="sResponse" type="MSXExxxx:DefaultResponse"/>
+ <part name="ulType" type="MSXExxxx:Array8Ofxsd__unsignedLong"/>
+</message>
+
+<message name="TransducerGetChannelTransducersList">
+ <part name="ulChannel" type="xsd:unsignedLong"/>
+ <part name="ulOption1" type="xsd:unsignedLong"/>
+</message>
+
+<message name="TransducerGetChannelTransducersListResponse">
+ <part name="sResponse" type="MSXExxxx:DefaultResponse"/>
+ <part name="ulTransducerNbr" type="xsd:unsignedLong"/>
+ <part name="ulCalibrated" type="MSXExxxx:Array16Ofxsd__unsignedLong"/>
+ <part name="sTransducerTypeInfo" type="MSXExxxx:Array16OfMSXExxxx__TransducerTypeInfo"/>
+</message>
+
+<message name="TransducerSetChannelConfiguration">
+ <part name="ulChannel" type="xsd:unsignedLong"/>
+ <part name="ulTransducerIndex" type="xsd:unsignedLong"/>
+ <part name="ulDirection" type="xsd:unsignedLong"/>
+ <part name="ulOption1" type="xsd:unsignedLong"/>
+</message>
+
+<message name="TransducerGetChannelConfiguration">
+ <part name="ulChannel" type="xsd:unsignedLong"/>
+ <part name="ulOption1" type="xsd:unsignedLong"/>
+</message>
+
+<message name="TransducerGetChannelConfigurationResponse">
+ <part name="sResponse" type="MSXExxxx:DefaultResponse"/>
+ <part name="ulType" type="xsd:unsignedLong"/>
+ <part name="ulTransducerIndex" type="xsd:unsignedLong"/>
+ <part name="ulCalibrated" type="xsd:unsignedLong"/>
+ <part name="ulDirection" type="xsd:unsignedLong"/>
+</message>
+
+<message name="TransducerGetChannelTransducersCalibrationDataList">
+ <part name="ulChannel" type="xsd:unsignedLong"/>
+ <part name="ulOption1" type="xsd:unsignedLong"/>
+</message>
+
+<message name="TransducerGetChannelTransducersCalibrationDataListResponse">
+ <part name="sResponse" type="MSXExxxx:DefaultResponse"/>
+ <part name="ulNbr" type="xsd:unsignedLong"/>
+ <part name="sTransducerCalibrationInfo" type="MSXExxxx:Array4OfMSXExxxx__TransducerCalibrationInfo"/>
+</message>
+
+<message name="TransducerDataBaseGetList">
+ <part name="ulOption1" type="xsd:unsignedLong"/>
+</message>
+
+<message name="TransducerDataBaseGetListResponse">
+ <part name="sResponse" type="MSXExxxx:DefaultResponse"/>
+ <part name="ulTransducerNbr" type="xsd:unsignedLong"/>
+ <part name="sTransducerTypeInfo" type="MSXExxxx:Array16OfMSXExxxx__TransducerTypeInfo"/>
+</message>
+
+<message name="TransducerDataBaseAdd">
+ <part name="ulTransducerIndex" type="xsd:unsignedLong"/>
+ <part name="cName" type="xsd:string"/>
+ <part name="ulType" type="xsd:unsignedLong"/>
+ <part name="dVeff" type="xsd:double"/>
+ <part name="dRange" type="xsd:double"/>
+ <part name="dSensitivity" type="xsd:double"/>
+ <part name="ulNominalFrequency" type="xsd:unsignedLong"/>
+ <part name="ulImpedance" type="xsd:unsignedLong"/>
+ <part name="ulOption1" type="xsd:unsignedLong"/>
+</message>
+
+<message name="TransducerDataBaseDelete">
+ <part name="ulTransducerIndex" type="xsd:unsignedLong"/>
+ <part name="ulOption1" type="xsd:unsignedLong"/>
+</message>
+
+<message name="TransducerDataBaseDownLoad">
+ <part name="ulOption1" type="xsd:unsignedLong"/>
+</message>
+
+<message name="FileResponse">
+ <part name="sResponse" type="MSXExxxx:DefaultResponse"/>
+ <part name="sArray" type="MSXExxxx:ArrayOfunsignedByte"/>
+ <part name="ulEOF" type="xsd:unsignedLong"/>
+</message>
+
+<message name="TransducerDataBaseUpLoad">
+ <part name="sData" type="xsd:base64Binary"/>
+ <part name="ulDataOffset" type="xsd:unsignedLong"/>
+ <part name="ulEOF" type="xsd:unsignedLong"/>
+ <part name="ulOption1" type="xsd:unsignedLong"/>
+</message>
+
+<message name="TransducerCalibrationStart">
+ <part name="ulChannel" type="xsd:unsignedLong"/>
+ <part name="ulTransducerIndex" type="xsd:unsignedLong"/>
+ <part name="dUserPosition" type="xsd:double"/>
+ <part name="ulOption1" type="xsd:unsignedLong"/>
+</message>
+
+<message name="TransducerCalibrationGetCurrentStatus">
+ <part name="ulOption1" type="xsd:unsignedLong"/>
+</message>
+
+<message name="TransducerCalibrationGetCurrentStatusResponse">
+ <part name="sResponse" type="MSXExxxx:DefaultResponse"/>
+ <part name="ulStatus" type="xsd:unsignedLong"/>
+ <part name="ulChannel" type="xsd:unsignedLong"/>
+ <part name="ulTransducerIndex" type="xsd:unsignedLong"/>
+ <part name="dUserPosition" type="xsd:double"/>
+ <part name="dCurrentValue" type="xsd:double"/>
+</message>
+
+<message name="TransducerCalibrationNextStep">
+ <part name="ulOption1" type="xsd:unsignedLong"/>
+</message>
+
+<message name="TransducerCalibrationBreak">
+ <part name="ulOption1" type="xsd:unsignedLong"/>
+</message>
+
+<portType name="MSXExxxxPortType">
+ <operation name="AcquisitionGetNumberOfChannels">
+  <documentation>Service definition of function MSXExxxx__AcquisitionGetNumberOfChannels</documentation>
+  <input message="tns:AcquisitionGetNumberOfChannels"/>
+  <output message="tns:unsignedLongResponse"/>
+ </operation>
+ <operation name="AcquisitionGetChannelInfo">
+  <documentation>Service definition of function MSXExxxx__AcquisitionGetChannelInfo</documentation>
+  <input message="tns:AcquisitionGetChannelInfo"/>
+  <output message="tns:AcquisitionGetChannelInfoResponse"/>
+ </operation>
+ <operation name="AcquisitionAutoRefreshInitAndStart">
+  <documentation>Service definition of function MSXExxxx__AcquisitionAutoRefreshInitAndStart</documentation>
+  <input message="tns:AcquisitionAutoRefreshInitAndStart"/>
+  <output message="tns:Response"/>
+ </operation>
+ <operation name="AcquisitionAutoRefreshGetValues">
+  <documentation>Service definition of function MSXExxxx__AcquisitionAutoRefreshGetValues</documentation>
+  <input message="tns:AcquisitionAutoRefreshGetValues"/>
+  <output message="tns:AcquisitionAutoRefreshGetValuesResponse"/>
+ </operation>
+ <operation name="AcquisitionAutoRefreshStopAndRelease">
+  <documentation>Service definition of function MSXExxxx__AcquisitionAutoRefreshStopAndRelease</documentation>
+  <input message="tns:AcquisitionAutoRefreshStopAndRelease"/>
+  <output message="tns:Response"/>
+ </operation>
+ <operation name="AcquisitionSequenceInitAndStart">
+  <documentation>Service definition of function MSXExxxx__AcquisitionSequenceInitAndStart</documentation>
+  <input message="tns:AcquisitionSequenceInitAndStart"/>
+  <output message="tns:Response"/>
+ </operation>
+ <operation name="AcquisitionSequenceStopAndRelease">
+  <documentation>Service definition of function MSXExxxx__AcquisitionSequenceStopAndRelease</documentation>
+  <input message="tns:AcquisitionSequenceStopAndRelease"/>
+  <output message="tns:Response"/>
+ </operation>
+ <operation name="AnalogInputGetNumberOfChannels">
+  <documentation>Service definition of function MSXExxxx__AnalogInputGetNumberOfChannels</documentation>
+  <input message="tns:AnalogInputGetNumberOfChannels"/>
+  <output message="tns:unsignedLongResponse"/>
+ </operation>
+ <operation name="AnalogInputGetChannelsType">
+  <documentation>Service definition of function MSXExxxx__AnalogInputGetChannelsType</documentation>
+  <input message="tns:AnalogInputGetChannelsType"/>
+  <output message="tns:AnalogInputGetChannelsTypeResponse"/>
+ </operation>
+ <operation name="AnalogInputSetChannelConfiguration">
+  <documentation>Service definition of function MSXExxxx__AnalogInputSetChannelConfiguration</documentation>
+  <input message="tns:AnalogInputSetChannelConfiguration"/>
+  <output message="tns:Response"/>
+ </operation>
+ <operation name="AnalogInputSetSamplingRate">
+  <documentation>Service definition of function MSXExxxx__AnalogInputSetSamplingRate</documentation>
+  <input message="tns:AnalogInputSetSamplingRate"/>
+  <output message="tns:Response"/>
+ </operation>
+ <operation name="AnalogInputGetSamplingRate">
+  <documentation>Service definition of function MSXExxxx__AnalogInputGetSamplingRate</documentation>
+  <input message="tns:AnalogInputGetSamplingRate"/>
+  <output message="tns:AnalogInputGetSamplingRateResponse"/>
+ </operation>
+ <operation name="AnalogInputGetConfiguration">
+  <documentation>Service definition of function MSXExxxx__AnalogInputGetConfiguration</documentation>
+  <input message="tns:AnalogInputGetConfiguration"/>
+  <output message="tns:AnalogInputGetConfigurationResponse"/>
+ </operation>
+ <operation name="AnalogInputCalibrationStart">
+  <documentation>Service definition of function MSXExxxx__AnalogInputCalibrationStart</documentation>
+  <input message="tns:AnalogInputCalibrationStart"/>
+  <output message="tns:Response"/>
+ </operation>
+ <operation name="AnalogInputCalibrationGetCurrentStatus">
+  <documentation>Service definition of function MSXExxxx__AnalogInputCalibrationGetCurrentStatus</documentation>
+  <input message="tns:AnalogInputCalibrationGetCurrentStatus"/>
+  <output message="tns:AnalogInputCalibrationGetCurrentStatusResponse"/>
+ </operation>
+ <operation name="AnalogInputCalibrationNextStep">
+  <documentation>Service definition of function MSXExxxx__AnalogInputCalibrationNextStep</documentation>
+  <input message="tns:AnalogInputCalibrationNextStep"/>
+  <output message="tns:Response"/>
+ </operation>
+ <operation name="AnalogInputCalibrationBreak">
+  <documentation>Service definition of function MSXExxxx__AnalogInputCalibrationBreak</documentation>
+  <input message="tns:AnalogInputCalibrationBreak"/>
+  <output message="tns:Response"/>
+ </operation>
+ <operation name="AnalogOutputGetNumberOfChannels">
+  <documentation>Service definition of function MSXExxxx__AnalogOutputGetNumberOfChannels</documentation>
+  <input message="tns:AnalogOutputGetNumberOfChannels"/>
+  <output message="tns:unsignedLongResponse"/>
+ </operation>
+ <operation name="AnalogOutputWrite1Value">
+  <documentation>Service definition of function MSXExxxx__AnalogOutputWrite1Value</documentation>
+  <input message="tns:AnalogOutputWrite1Value"/>
+  <output message="tns:Response"/>
+ </operation>
+ <operation name="AnalogOutputGetChannelValue">
+  <documentation>Service definition of function MSXExxxx__AnalogOutputGetChannelValue</documentation>
+  <input message="tns:AnalogOutputGetChannelValue"/>
+  <output message="tns:unsignedLongResponse"/>
+ </operation>
+ <operation name="AnalogOutputTriggerOutputs">
+  <documentation>Service definition of function MSXExxxx__AnalogOutputTriggerOutputs</documentation>
+  <input message="tns:AnalogOutputTriggerOutputs"/>
+  <output message="tns:Response"/>
+ </operation>
+ <operation name="DigitalIOGetNumberOfChannels">
+  <documentation>Service definition of function MSXExxxx__DigitalIOGetNumberOfChannels</documentation>
+  <input message="tns:DigitalIOGetNumberOfChannels"/>
+  <output message="tns:unsignedLongResponse"/>
+ </operation>
+ <operation name="DigitalIOGetNumberOfPorts">
+  <documentation>Service definition of function MSXExxxx__DigitalIOGetNumberOfPorts</documentation>
+  <input message="tns:DigitalIOGetNumberOfPorts"/>
+  <output message="tns:unsignedLongResponse"/>
+ </operation>
+ <operation name="DigitalIOGetPortAvailableDirections">
+  <documentation>Service definition of function MSXExxxx__DigitalIOGetPortAvailableDirections</documentation>
+  <input message="tns:DigitalIOGetPortAvailableDirections"/>
+  <output message="tns:DigitalIOGetPortAvailableDirectionsResponse"/>
+ </operation>
+ <operation name="DigitalIOSetPortDirections">
+  <documentation>Service definition of function MSXExxxx__DigitalIOSetPortDirections</documentation>
+  <input message="tns:DigitalIOSetPortDirections"/>
+  <output message="tns:Response"/>
+ </operation>
+ <operation name="DigitalIOGetPortDirections">
+  <documentation>Service definition of function MSXExxxx__DigitalIOGetPortDirections</documentation>
+  <input message="tns:DigitalIOGetPortDirections"/>
+  <output message="tns:unsignedLongResponse"/>
+ </operation>
+ <operation name="DigitalIOSetInputsFilterTime">
+  <documentation>Service definition of function MSXExxxx__DigitalIOSetInputsFilterTime</documentation>
+  <input message="tns:DigitalIOSetInputsFilterTime"/>
+  <output message="tns:Response"/>
+ </operation>
+ <operation name="DigitalIOEnableDisableInputsFilter">
+  <documentation>Service definition of function MSXExxxx__DigitalIOEnableDisableInputsFilter</documentation>
+  <input message="tns:DigitalIOEnableDisableInputsFilter"/>
+  <output message="tns:Response"/>
+ </operation>
+ <operation name="DigitalIOGetInputsFilterConfiguration">
+  <documentation>Service definition of function MSXExxxx__DigitalIOGetInputsFilterConfiguration</documentation>
+  <input message="tns:DigitalIOGetInputsFilterConfiguration"/>
+  <output message="tns:DigitalIOGetInputsFilterConfigurationResponse"/>
+ </operation>
+ <operation name="DigitalIOTestOutputsShortCircuit">
+  <documentation>Service definition of function MSXExxxx__DigitalIOTestOutputsShortCircuit</documentation>
+  <input message="tns:DigitalIOTestOutputsShortCircuit"/>
+  <output message="tns:unsignedLongResponse"/>
+ </operation>
+ <operation name="DigitalIORearmOutputsShortCircuit">
+  <documentation>Service definition of function MSXExxxx__DigitalIORearmOutputsShortCircuit</documentation>
+  <input message="tns:DigitalIORearmOutputsShortCircuit"/>
+  <output message="tns:Response"/>
+ </operation>
+ <operation name="DigitalIOTestOutputsPowerSupply">
+  <documentation>Service definition of function MSXExxxx__DigitalIOTestOutputsPowerSupply</documentation>
+  <input message="tns:DigitalIOTestOutputsPowerSupply"/>
+  <output message="tns:unsignedLongResponse"/>
+ </operation>
+ <operation name="DigitalIOReadChannel">
+  <documentation>Service definition of function MSXExxxx__DigitalIOReadChannel</documentation>
+  <input message="tns:DigitalIOReadChannel"/>
+  <output message="tns:unsignedLongResponse"/>
+ </operation>
+ <operation name="DigitalIOReadPort">
+  <documentation>Service definition of function MSXExxxx__DigitalIOReadPort</documentation>
+  <input message="tns:DigitalIOReadPort"/>
+  <output message="tns:unsignedLongResponse"/>
+ </operation>
+ <operation name="DigitalIOWriteChannel">
+  <documentation>Service definition of function MSXExxxx__DigitalIOWriteChannel</documentation>
+  <input message="tns:DigitalIOWriteChannel"/>
+  <output message="tns:Response"/>
+ </operation>
+ <operation name="DigitalIOWritePort">
+  <documentation>Service definition of function MSXExxxx__DigitalIOWritePort</documentation>
+  <input message="tns:DigitalIOWritePort"/>
+  <output message="tns:Response"/>
+ </operation>
+ <operation name="IncCounterGetNumberOfChannels">
+  <documentation>Service definition of function MSXExxxx__IncCounterGetNumberOfChannels</documentation>
+  <input message="tns:IncCounterGetNumberOfChannels"/>
+  <output message="tns:unsignedLongResponse"/>
+ </operation>
+ <operation name="IncCounterInit">
+  <documentation>Service definition of function MSXExxxx__IncCounterInit</documentation>
+  <input message="tns:IncCounterInit"/>
+  <output message="tns:Response"/>
+ </operation>
+ <operation name="IncCounterWrite32BitValue">
+  <documentation>Service definition of function MSXExxxx__IncCounterWrite32BitValue</documentation>
+  <input message="tns:IncCounterWrite32BitValue"/>
+  <output message="tns:Response"/>
+ </operation>
+ <operation name="IncCounterRead32BitValue">
+  <documentation>Service definition of function MSXExxxx__IncCounterRead32BitValue</documentation>
+  <input message="tns:IncCounterRead32BitValue"/>
+  <output message="tns:unsignedLongTimeStampResponse"/>
+ </operation>
+ <operation name="IncCounterClear">
+  <documentation>Service definition of function MSXExxxx__IncCounterClear</documentation>
+  <input message="tns:IncCounterClear"/>
+  <output message="tns:Response"/>
+ </operation>
+ <operation name="IncCounterInitAndEnableCompareLogic">
+  <documentation>Service definition of function MSXExxxx__IncCounterInitAndEnableCompareLogic</documentation>
+  <input message="tns:IncCounterInitAndEnableCompareLogic"/>
+  <output message="tns:Response"/>
+ </operation>
+ <operation name="IncCounterDisableAndReleaseCompareLogic">
+  <documentation>Service definition of function MSXExxxx__IncCounterDisableAndReleaseCompareLogic</documentation>
+  <input message="tns:IncCounterDisableAndReleaseCompareLogic"/>
+  <output message="tns:Response"/>
+ </operation>
+ <operation name="IncCounterRelease">
+  <documentation>Service definition of function MSXExxxx__IncCounterRelease</documentation>
+  <input message="tns:IncCounterRelease"/>
+  <output message="tns:Response"/>
+ </operation>
+ <operation name="PressureGetNumberOfChannels">
+  <documentation>Service definition of function MSXExxxx__PressureGetNumberOfChannels</documentation>
+  <input message="tns:PressureGetNumberOfChannels"/>
+  <output message="tns:unsignedLongResponse"/>
+ </operation>
+ <operation name="PressureSetChannelConfiguration">
+  <documentation>Service definition of function MSXExxxx__PressureSetChannelConfiguration</documentation>
+  <input message="tns:PressureSetChannelConfiguration"/>
+  <output message="tns:Response"/>
+ </operation>
+ <operation name="PressureSetSamplingRate">
+  <documentation>Service definition of function MSXExxxx__PressureSetSamplingRate</documentation>
+  <input message="tns:PressureSetSamplingRate"/>
+  <output message="tns:Response"/>
+ </operation>
+ <operation name="PressureGetConfiguration">
+  <documentation>Service definition of function MSXExxxx__PressureGetConfiguration</documentation>
+  <input message="tns:PressureGetConfiguration"/>
+  <output message="tns:PressureGetConfigurationResponse"/>
+ </operation>
+ <operation name="TemperatureGetNumberOfChannels">
+  <documentation>Service definition of function MSXExxxx__TemperatureGetNumberOfChannels</documentation>
+  <input message="tns:TemperatureGetNumberOfChannels"/>
+  <output message="tns:unsignedLongResponse"/>
+ </operation>
+ <operation name="TemperatureGetChannelSensorClass">
+  <documentation>Service definition of function MSXExxxx__TemperatureGetChannelSensorClass</documentation>
+  <input message="tns:TemperatureGetChannelSensorClass"/>
+  <output message="tns:TemperatureGetChannelSensorClassResponse"/>
+ </operation>
+ <operation name="TemperatureSetChannelType">
+  <documentation>Service definition of function MSXExxxx__TemperatureSetChannelType</documentation>
+  <input message="tns:TemperatureSetChannelType"/>
+  <output message="tns:Response"/>
+ </operation>
+ <operation name="TemperatureSetSamplingRate">
+  <documentation>Service definition of function MSXExxxx__TemperatureSetSamplingRate</documentation>
+  <input message="tns:TemperatureSetSamplingRate"/>
+  <output message="tns:Response"/>
+ </operation>
+ <operation name="TemperatureGetConfiguration">
+  <documentation>Service definition of function MSXExxxx__TemperatureGetConfiguration</documentation>
+  <input message="tns:TemperatureGetConfiguration"/>
+  <output message="tns:TemperatureGetConfigurationResponse"/>
+ </operation>
+ <operation name="TemperatureDiagnostic">
+  <documentation>Service definition of function MSXExxxx__TemperatureDiagnostic</documentation>
+  <input message="tns:TemperatureDiagnostic"/>
+  <output message="tns:unsignedLongResponse"/>
+ </operation>
+ <operation name="TransducerGetNumberOfChannels">
+  <documentation>Service definition of function MSXExxxx__TransducerGetNumberOfChannels</documentation>
+  <input message="tns:TransducerGetNumberOfChannels"/>
+  <output message="tns:unsignedLongResponse"/>
+ </operation>
+ <operation name="TransducerGetChannelsType">
+  <documentation>Service definition of function MSXExxxx__TransducerGetChannelsType</documentation>
+  <input message="tns:TransducerGetChannelsType"/>
+  <output message="tns:TransducerGetChannelsTypeResponse"/>
+ </operation>
+ <operation name="TransducerGetChannelTransducersList">
+  <documentation>Service definition of function MSXExxxx__TransducerGetChannelTransducersList</documentation>
+  <input message="tns:TransducerGetChannelTransducersList"/>
+  <output message="tns:TransducerGetChannelTransducersListResponse"/>
+ </operation>
+ <operation name="TransducerSetChannelConfiguration">
+  <documentation>Service definition of function MSXExxxx__TransducerSetChannelConfiguration</documentation>
+  <input message="tns:TransducerSetChannelConfiguration"/>
+  <output message="tns:Response"/>
+ </operation>
+ <operation name="TransducerGetChannelConfiguration">
+  <documentation>Service definition of function MSXExxxx__TransducerGetChannelConfiguration</documentation>
+  <input message="tns:TransducerGetChannelConfiguration"/>
+  <output message="tns:TransducerGetChannelConfigurationResponse"/>
+ </operation>
+ <operation name="TransducerGetChannelTransducersCalibrationDataList">
+  <documentation>Service definition of function MSXExxxx__TransducerGetChannelTransducersCalibrationDataList</documentation>
+  <input message="tns:TransducerGetChannelTransducersCalibrationDataList"/>
+  <output message="tns:TransducerGetChannelTransducersCalibrationDataListResponse"/>
+ </operation>
+ <operation name="TransducerDataBaseGetList">
+  <documentation>Service definition of function MSXExxxx__TransducerDataBaseGetList</documentation>
+  <input message="tns:TransducerDataBaseGetList"/>
+  <output message="tns:TransducerDataBaseGetListResponse"/>
+ </operation>
+ <operation name="TransducerDataBaseAdd">
+  <documentation>Service definition of function MSXExxxx__TransducerDataBaseAdd</documentation>
+  <input message="tns:TransducerDataBaseAdd"/>
+  <output message="tns:Response"/>
+ </operation>
+ <operation name="TransducerDataBaseDelete">
+  <documentation>Service definition of function MSXExxxx__TransducerDataBaseDelete</documentation>
+  <input message="tns:TransducerDataBaseDelete"/>
+  <output message="tns:Response"/>
+ </operation>
+ <operation name="TransducerDataBaseDownLoad">
+  <documentation>Service definition of function MSXExxxx__TransducerDataBaseDownLoad</documentation>
+  <input message="tns:TransducerDataBaseDownLoad"/>
+  <output message="tns:FileResponse"/>
+ </operation>
+ <operation name="TransducerDataBaseUpLoad">
+  <documentation>Service definition of function MSXExxxx__TransducerDataBaseUpLoad</documentation>
+  <input message="tns:TransducerDataBaseUpLoad"/>
+  <output message="tns:Response"/>
+ </operation>
+ <operation name="TransducerCalibrationStart">
+  <documentation>Service definition of function MSXExxxx__TransducerCalibrationStart</documentation>
+  <input message="tns:TransducerCalibrationStart"/>
+  <output message="tns:Response"/>
+ </operation>
+ <operation name="TransducerCalibrationGetCurrentStatus">
+  <documentation>Service definition of function MSXExxxx__TransducerCalibrationGetCurrentStatus</documentation>
+  <input message="tns:TransducerCalibrationGetCurrentStatus"/>
+  <output message="tns:TransducerCalibrationGetCurrentStatusResponse"/>
+ </operation>
+ <operation name="TransducerCalibrationNextStep">
+  <documentation>Service definition of function MSXExxxx__TransducerCalibrationNextStep</documentation>
+  <input message="tns:TransducerCalibrationNextStep"/>
+  <output message="tns:Response"/>
+ </operation>
+ <operation name="TransducerCalibrationBreak">
+  <documentation>Service definition of function MSXExxxx__TransducerCalibrationBreak</documentation>
+  <input message="tns:TransducerCalibrationBreak"/>
+  <output message="tns:Response"/>
+ </operation>
+</portType>
+
+<binding name="MSXExxxx" type="tns:MSXExxxxPortType">
+ <SOAP:binding style="rpc" transport="http://schemas.xmlsoap.org/soap/http"/>
+ <operation name="AcquisitionGetNumberOfChannels">
+  <SOAP:operation style="rpc" soapAction=""/>
+  <input>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MSXExxxx.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </input>
+  <output>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MSXExxxx.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </output>
+ </operation>
+ <operation name="AcquisitionGetChannelInfo">
+  <SOAP:operation style="rpc" soapAction=""/>
+  <input>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MSXExxxx.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </input>
+  <output>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MSXExxxx.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </output>
+ </operation>
+ <operation name="AcquisitionAutoRefreshInitAndStart">
+  <SOAP:operation style="rpc" soapAction=""/>
+  <input>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MSXExxxx.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </input>
+  <output>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MSXExxxx.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </output>
+ </operation>
+ <operation name="AcquisitionAutoRefreshGetValues">
+  <SOAP:operation style="rpc" soapAction=""/>
+  <input>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MSXExxxx.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </input>
+  <output>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MSXExxxx.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </output>
+ </operation>
+ <operation name="AcquisitionAutoRefreshStopAndRelease">
+  <SOAP:operation style="rpc" soapAction=""/>
+  <input>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MSXExxxx.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </input>
+  <output>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MSXExxxx.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </output>
+ </operation>
+ <operation name="AcquisitionSequenceInitAndStart">
+  <SOAP:operation style="rpc" soapAction=""/>
+  <input>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MSXExxxx.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </input>
+  <output>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MSXExxxx.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </output>
+ </operation>
+ <operation name="AcquisitionSequenceStopAndRelease">
+  <SOAP:operation style="rpc" soapAction=""/>
+  <input>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MSXExxxx.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </input>
+  <output>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MSXExxxx.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </output>
+ </operation>
+ <operation name="AnalogInputGetNumberOfChannels">
+  <SOAP:operation style="rpc" soapAction=""/>
+  <input>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MSXExxxx.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </input>
+  <output>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MSXExxxx.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </output>
+ </operation>
+ <operation name="AnalogInputGetChannelsType">
+  <SOAP:operation style="rpc" soapAction=""/>
+  <input>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MSXExxxx.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </input>
+  <output>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MSXExxxx.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </output>
+ </operation>
+ <operation name="AnalogInputSetChannelConfiguration">
+  <SOAP:operation style="rpc" soapAction=""/>
+  <input>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MSXExxxx.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </input>
+  <output>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MSXExxxx.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </output>
+ </operation>
+ <operation name="AnalogInputSetSamplingRate">
+  <SOAP:operation style="rpc" soapAction=""/>
+  <input>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MSXExxxx.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </input>
+  <output>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MSXExxxx.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </output>
+ </operation>
+ <operation name="AnalogInputGetSamplingRate">
+  <SOAP:operation style="rpc" soapAction=""/>
+  <input>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MSXExxxx.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </input>
+  <output>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MSXExxxx.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </output>
+ </operation>
+ <operation name="AnalogInputGetConfiguration">
+  <SOAP:operation style="rpc" soapAction=""/>
+  <input>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MSXExxxx.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </input>
+  <output>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MSXExxxx.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </output>
+ </operation>
+ <operation name="AnalogInputCalibrationStart">
+  <SOAP:operation style="rpc" soapAction=""/>
+  <input>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MSXExxxx.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </input>
+  <output>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MSXExxxx.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </output>
+ </operation>
+ <operation name="AnalogInputCalibrationGetCurrentStatus">
+  <SOAP:operation style="rpc" soapAction=""/>
+  <input>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MSXExxxx.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </input>
+  <output>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MSXExxxx.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </output>
+ </operation>
+ <operation name="AnalogInputCalibrationNextStep">
+  <SOAP:operation style="rpc" soapAction=""/>
+  <input>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MSXExxxx.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </input>
+  <output>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MSXExxxx.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </output>
+ </operation>
+ <operation name="AnalogInputCalibrationBreak">
+  <SOAP:operation style="rpc" soapAction=""/>
+  <input>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MSXExxxx.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </input>
+  <output>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MSXExxxx.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </output>
+ </operation>
+ <operation name="AnalogOutputGetNumberOfChannels">
+  <SOAP:operation style="rpc" soapAction=""/>
+  <input>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MSXExxxx.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </input>
+  <output>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MSXExxxx.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </output>
+ </operation>
+ <operation name="AnalogOutputWrite1Value">
+  <SOAP:operation style="rpc" soapAction=""/>
+  <input>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MSXExxxx.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </input>
+  <output>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MSXExxxx.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </output>
+ </operation>
+ <operation name="AnalogOutputGetChannelValue">
+  <SOAP:operation style="rpc" soapAction=""/>
+  <input>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MSXExxxx.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </input>
+  <output>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MSXExxxx.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </output>
+ </operation>
+ <operation name="AnalogOutputTriggerOutputs">
+  <SOAP:operation style="rpc" soapAction=""/>
+  <input>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MSXExxxx.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </input>
+  <output>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MSXExxxx.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </output>
+ </operation>
+ <operation name="DigitalIOGetNumberOfChannels">
+  <SOAP:operation style="rpc" soapAction=""/>
+  <input>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MSXExxxx.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </input>
+  <output>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MSXExxxx.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </output>
+ </operation>
+ <operation name="DigitalIOGetNumberOfPorts">
+  <SOAP:operation style="rpc" soapAction=""/>
+  <input>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MSXExxxx.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </input>
+  <output>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MSXExxxx.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </output>
+ </operation>
+ <operation name="DigitalIOGetPortAvailableDirections">
+  <SOAP:operation style="rpc" soapAction=""/>
+  <input>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MSXExxxx.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </input>
+  <output>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MSXExxxx.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </output>
+ </operation>
+ <operation name="DigitalIOSetPortDirections">
+  <SOAP:operation style="rpc" soapAction=""/>
+  <input>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MSXExxxx.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </input>
+  <output>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MSXExxxx.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </output>
+ </operation>
+ <operation name="DigitalIOGetPortDirections">
+  <SOAP:operation style="rpc" soapAction=""/>
+  <input>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MSXExxxx.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </input>
+  <output>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MSXExxxx.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </output>
+ </operation>
+ <operation name="DigitalIOSetInputsFilterTime">
+  <SOAP:operation style="rpc" soapAction=""/>
+  <input>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MSXExxxx.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </input>
+  <output>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MSXExxxx.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </output>
+ </operation>
+ <operation name="DigitalIOEnableDisableInputsFilter">
+  <SOAP:operation style="rpc" soapAction=""/>
+  <input>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MSXExxxx.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </input>
+  <output>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MSXExxxx.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </output>
+ </operation>
+ <operation name="DigitalIOGetInputsFilterConfiguration">
+  <SOAP:operation style="rpc" soapAction=""/>
+  <input>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MSXExxxx.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </input>
+  <output>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MSXExxxx.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </output>
+ </operation>
+ <operation name="DigitalIOTestOutputsShortCircuit">
+  <SOAP:operation style="rpc" soapAction=""/>
+  <input>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MSXExxxx.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </input>
+  <output>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MSXExxxx.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </output>
+ </operation>
+ <operation name="DigitalIORearmOutputsShortCircuit">
+  <SOAP:operation style="rpc" soapAction=""/>
+  <input>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MSXExxxx.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </input>
+  <output>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MSXExxxx.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </output>
+ </operation>
+ <operation name="DigitalIOTestOutputsPowerSupply">
+  <SOAP:operation style="rpc" soapAction=""/>
+  <input>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MSXExxxx.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </input>
+  <output>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MSXExxxx.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </output>
+ </operation>
+ <operation name="DigitalIOReadChannel">
+  <SOAP:operation style="rpc" soapAction=""/>
+  <input>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MSXExxxx.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </input>
+  <output>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MSXExxxx.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </output>
+ </operation>
+ <operation name="DigitalIOReadPort">
+  <SOAP:operation style="rpc" soapAction=""/>
+  <input>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MSXExxxx.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </input>
+  <output>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MSXExxxx.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </output>
+ </operation>
+ <operation name="DigitalIOWriteChannel">
+  <SOAP:operation style="rpc" soapAction=""/>
+  <input>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MSXExxxx.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </input>
+  <output>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MSXExxxx.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </output>
+ </operation>
+ <operation name="DigitalIOWritePort">
+  <SOAP:operation style="rpc" soapAction=""/>
+  <input>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MSXExxxx.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </input>
+  <output>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MSXExxxx.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </output>
+ </operation>
+ <operation name="IncCounterGetNumberOfChannels">
+  <SOAP:operation style="rpc" soapAction=""/>
+  <input>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MSXExxxx.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </input>
+  <output>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MSXExxxx.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </output>
+ </operation>
+ <operation name="IncCounterInit">
+  <SOAP:operation style="rpc" soapAction=""/>
+  <input>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MSXExxxx.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </input>
+  <output>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MSXExxxx.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </output>
+ </operation>
+ <operation name="IncCounterWrite32BitValue">
+  <SOAP:operation style="rpc" soapAction=""/>
+  <input>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MSXExxxx.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </input>
+  <output>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MSXExxxx.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </output>
+ </operation>
+ <operation name="IncCounterRead32BitValue">
+  <SOAP:operation style="rpc" soapAction=""/>
+  <input>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MSXExxxx.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </input>
+  <output>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MSXExxxx.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </output>
+ </operation>
+ <operation name="IncCounterClear">
+  <SOAP:operation style="rpc" soapAction=""/>
+  <input>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MSXExxxx.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </input>
+  <output>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MSXExxxx.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </output>
+ </operation>
+ <operation name="IncCounterInitAndEnableCompareLogic">
+  <SOAP:operation style="rpc" soapAction=""/>
+  <input>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MSXExxxx.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </input>
+  <output>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MSXExxxx.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </output>
+ </operation>
+ <operation name="IncCounterDisableAndReleaseCompareLogic">
+  <SOAP:operation style="rpc" soapAction=""/>
+  <input>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MSXExxxx.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </input>
+  <output>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MSXExxxx.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </output>
+ </operation>
+ <operation name="IncCounterRelease">
+  <SOAP:operation style="rpc" soapAction=""/>
+  <input>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MSXExxxx.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </input>
+  <output>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MSXExxxx.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </output>
+ </operation>
+ <operation name="PressureGetNumberOfChannels">
+  <SOAP:operation style="rpc" soapAction=""/>
+  <input>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MSXExxxx.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </input>
+  <output>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MSXExxxx.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </output>
+ </operation>
+ <operation name="PressureSetChannelConfiguration">
+  <SOAP:operation style="rpc" soapAction=""/>
+  <input>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MSXExxxx.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </input>
+  <output>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MSXExxxx.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </output>
+ </operation>
+ <operation name="PressureSetSamplingRate">
+  <SOAP:operation style="rpc" soapAction=""/>
+  <input>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MSXExxxx.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </input>
+  <output>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MSXExxxx.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </output>
+ </operation>
+ <operation name="PressureGetConfiguration">
+  <SOAP:operation style="rpc" soapAction=""/>
+  <input>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MSXExxxx.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </input>
+  <output>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MSXExxxx.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </output>
+ </operation>
+ <operation name="TemperatureGetNumberOfChannels">
+  <SOAP:operation style="rpc" soapAction=""/>
+  <input>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MSXExxxx.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </input>
+  <output>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MSXExxxx.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </output>
+ </operation>
+ <operation name="TemperatureGetChannelSensorClass">
+  <SOAP:operation style="rpc" soapAction=""/>
+  <input>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MSXExxxx.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </input>
+  <output>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MSXExxxx.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </output>
+ </operation>
+ <operation name="TemperatureSetChannelType">
+  <SOAP:operation style="rpc" soapAction=""/>
+  <input>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MSXExxxx.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </input>
+  <output>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MSXExxxx.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </output>
+ </operation>
+ <operation name="TemperatureSetSamplingRate">
+  <SOAP:operation style="rpc" soapAction=""/>
+  <input>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MSXExxxx.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </input>
+  <output>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MSXExxxx.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </output>
+ </operation>
+ <operation name="TemperatureGetConfiguration">
+  <SOAP:operation style="rpc" soapAction=""/>
+  <input>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MSXExxxx.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </input>
+  <output>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MSXExxxx.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </output>
+ </operation>
+ <operation name="TemperatureDiagnostic">
+  <SOAP:operation style="rpc" soapAction=""/>
+  <input>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MSXExxxx.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </input>
+  <output>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MSXExxxx.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </output>
+ </operation>
+ <operation name="TransducerGetNumberOfChannels">
+  <SOAP:operation style="rpc" soapAction=""/>
+  <input>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MSXExxxx.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </input>
+  <output>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MSXExxxx.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </output>
+ </operation>
+ <operation name="TransducerGetChannelsType">
+  <SOAP:operation style="rpc" soapAction=""/>
+  <input>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MSXExxxx.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </input>
+  <output>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MSXExxxx.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </output>
+ </operation>
+ <operation name="TransducerGetChannelTransducersList">
+  <SOAP:operation style="rpc" soapAction=""/>
+  <input>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MSXExxxx.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </input>
+  <output>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MSXExxxx.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </output>
+ </operation>
+ <operation name="TransducerSetChannelConfiguration">
+  <SOAP:operation style="rpc" soapAction=""/>
+  <input>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MSXExxxx.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </input>
+  <output>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MSXExxxx.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </output>
+ </operation>
+ <operation name="TransducerGetChannelConfiguration">
+  <SOAP:operation style="rpc" soapAction=""/>
+  <input>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MSXExxxx.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </input>
+  <output>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MSXExxxx.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </output>
+ </operation>
+ <operation name="TransducerGetChannelTransducersCalibrationDataList">
+  <SOAP:operation style="rpc" soapAction=""/>
+  <input>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MSXExxxx.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </input>
+  <output>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MSXExxxx.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </output>
+ </operation>
+ <operation name="TransducerDataBaseGetList">
+  <SOAP:operation style="rpc" soapAction=""/>
+  <input>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MSXExxxx.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </input>
+  <output>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MSXExxxx.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </output>
+ </operation>
+ <operation name="TransducerDataBaseAdd">
+  <SOAP:operation style="rpc" soapAction=""/>
+  <input>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MSXExxxx.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </input>
+  <output>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MSXExxxx.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </output>
+ </operation>
+ <operation name="TransducerDataBaseDelete">
+  <SOAP:operation style="rpc" soapAction=""/>
+  <input>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MSXExxxx.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </input>
+  <output>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MSXExxxx.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </output>
+ </operation>
+ <operation name="TransducerDataBaseDownLoad">
+  <SOAP:operation style="rpc" soapAction=""/>
+  <input>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MSXExxxx.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </input>
+  <output>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MSXExxxx.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </output>
+ </operation>
+ <operation name="TransducerDataBaseUpLoad">
+  <SOAP:operation style="rpc" soapAction=""/>
+  <input>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MSXExxxx.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </input>
+  <output>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MSXExxxx.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </output>
+ </operation>
+ <operation name="TransducerCalibrationStart">
+  <SOAP:operation style="rpc" soapAction=""/>
+  <input>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MSXExxxx.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </input>
+  <output>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MSXExxxx.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </output>
+ </operation>
+ <operation name="TransducerCalibrationGetCurrentStatus">
+  <SOAP:operation style="rpc" soapAction=""/>
+  <input>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MSXExxxx.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </input>
+  <output>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MSXExxxx.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </output>
+ </operation>
+ <operation name="TransducerCalibrationNextStep">
+  <SOAP:operation style="rpc" soapAction=""/>
+  <input>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MSXExxxx.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </input>
+  <output>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MSXExxxx.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </output>
+ </operation>
+ <operation name="TransducerCalibrationBreak">
+  <SOAP:operation style="rpc" soapAction=""/>
+  <input>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MSXExxxx.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </input>
+  <output>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MSXExxxx.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </output>
+ </operation>
+</binding>
+
+<service name="MSXExxxx">
+ <documentation>gSOAP 2.7.12 generated service definition</documentation>
+ <port name="MSXExxxx" binding="tns:MSXExxxx">
+  <SOAP:address location="http://localhost:80"/>
+ </port>
+</service>
+
+</definitions>
