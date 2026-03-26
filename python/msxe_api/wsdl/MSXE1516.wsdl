@@ -1,0 +1,912 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<definitions name="MSXE1516"
+ targetNamespace="http://tempuri.org/MSXE1516.xsd"
+ xmlns:tns="http://tempuri.org/MSXE1516.xsd"
+ xmlns:SOAP-ENV="http://schemas.xmlsoap.org/soap/envelope/"
+ xmlns:SOAP-ENC="http://schemas.xmlsoap.org/soap/encoding/"
+ xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+ xmlns:xsd="http://www.w3.org/2001/XMLSchema"
+ xmlns:MXCommon="http://tempuri.org/MXCommon.xsd"
+ xmlns:MSXE1516="http://tempuri.org/MSXE1516.xsd"
+ xmlns:MSXE170x="http://tempuri.org/MSXE170x.xsd"
+ xmlns:MSXE17xx="http://tempuri.org/MSXE17xx.xsd"
+ xmlns:MSXE301x="http://tempuri.org/MSXE301x.xsd"
+ xmlns:MSXE351x="http://tempuri.org/MSXE351x.xsd"
+ xmlns:MX370x="http://tempuri.org/MX370x.xsd"
+ xmlns:MSXE371x="http://tempuri.org/MSXE371x.xsd"
+ xmlns:SOAP="http://schemas.xmlsoap.org/wsdl/soap/"
+ xmlns:MIME="http://schemas.xmlsoap.org/wsdl/mime/"
+ xmlns:DIME="http://schemas.xmlsoap.org/ws/2002/04/dime/wsdl/"
+ xmlns:WSDL="http://schemas.xmlsoap.org/wsdl/"
+ xmlns="http://schemas.xmlsoap.org/wsdl/">
+
+<types>
+
+ <schema targetNamespace="http://tempuri.org/MXCommon.xsd"
+  xmlns:SOAP-ENV="http://schemas.xmlsoap.org/soap/envelope/"
+  xmlns:SOAP-ENC="http://schemas.xmlsoap.org/soap/encoding/"
+  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xmlns:xsd="http://www.w3.org/2001/XMLSchema"
+  xmlns:MXCommon="http://tempuri.org/MXCommon.xsd"
+  xmlns:MSXE1516="http://tempuri.org/MSXE1516.xsd"
+  xmlns:MSXE170x="http://tempuri.org/MSXE170x.xsd"
+  xmlns:MSXE17xx="http://tempuri.org/MSXE17xx.xsd"
+  xmlns:MSXE301x="http://tempuri.org/MSXE301x.xsd"
+  xmlns:MSXE351x="http://tempuri.org/MSXE351x.xsd"
+  xmlns:MX370x="http://tempuri.org/MX370x.xsd"
+  xmlns:MSXE371x="http://tempuri.org/MSXE371x.xsd"
+  xmlns="http://www.w3.org/2001/XMLSchema"
+  elementFormDefault="unqualified"
+  attributeFormDefault="unqualified">
+  <import namespace="http://schemas.xmlsoap.org/soap/encoding/" schemaLocation="http://schemas.xmlsoap.org/soap/encoding/"/>
+  <complexType name="Array9Ofxsd__unsignedLong">
+   <complexContent>
+    <restriction base="SOAP-ENC:Array">
+     <attribute ref="SOAP-ENC:arrayType" WSDL:arrayType="xsd:unsignedLong[]"/>
+    </restriction>
+   </complexContent>
+  </complexType>
+  <complexType name="Array100Ofxsd__unsignedByte">
+   <complexContent>
+    <restriction base="SOAP-ENC:Array">
+     <attribute ref="SOAP-ENC:arrayType" WSDL:arrayType="xsd:unsignedByte[]"/>
+    </restriction>
+   </complexContent>
+  </complexType>
+  <complexType name="Array17Ofxsd__unsignedLong">
+   <complexContent>
+    <restriction base="SOAP-ENC:Array">
+     <attribute ref="SOAP-ENC:arrayType" WSDL:arrayType="xsd:unsignedLong[]"/>
+    </restriction>
+   </complexContent>
+  </complexType>
+  <complexType name="Array8Ofxsd__unsignedLong">
+   <complexContent>
+    <restriction base="SOAP-ENC:Array">
+     <attribute ref="SOAP-ENC:arrayType" WSDL:arrayType="xsd:unsignedLong[]"/>
+    </restriction>
+   </complexContent>
+  </complexType>
+  <complexType name="Array16Ofxsd__unsignedLong">
+   <complexContent>
+    <restriction base="SOAP-ENC:Array">
+     <attribute ref="SOAP-ENC:arrayType" WSDL:arrayType="xsd:unsignedLong[]"/>
+    </restriction>
+   </complexContent>
+  </complexType>
+ </schema>
+
+ <schema targetNamespace="http://tempuri.org/MSXE1516.xsd"
+  xmlns:SOAP-ENV="http://schemas.xmlsoap.org/soap/envelope/"
+  xmlns:SOAP-ENC="http://schemas.xmlsoap.org/soap/encoding/"
+  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xmlns:xsd="http://www.w3.org/2001/XMLSchema"
+  xmlns:MXCommon="http://tempuri.org/MXCommon.xsd"
+  xmlns:MSXE1516="http://tempuri.org/MSXE1516.xsd"
+  xmlns:MSXE170x="http://tempuri.org/MSXE170x.xsd"
+  xmlns:MSXE17xx="http://tempuri.org/MSXE17xx.xsd"
+  xmlns:MSXE301x="http://tempuri.org/MSXE301x.xsd"
+  xmlns:MSXE351x="http://tempuri.org/MSXE351x.xsd"
+  xmlns:MX370x="http://tempuri.org/MX370x.xsd"
+  xmlns:MSXE371x="http://tempuri.org/MSXE371x.xsd"
+  xmlns="http://www.w3.org/2001/XMLSchema"
+  elementFormDefault="unqualified"
+  attributeFormDefault="unqualified">
+  <import namespace="http://schemas.xmlsoap.org/soap/encoding/" schemaLocation="http://schemas.xmlsoap.org/soap/encoding/"/>
+  <complexType name="ArrayOfunsignedShort">
+   <complexContent>
+    <restriction base="SOAP-ENC:Array">
+     <sequence>
+      <element name="item" type="xsd:unsignedShort" minOccurs="0" maxOccurs="unbounded" nillable="false"/>
+     </sequence>
+     <attribute ref="SOAP-ENC:arrayType" WSDL:arrayType="xsd:unsignedShort[]"/>
+    </restriction>
+   </complexContent>
+  </complexType>
+  <complexType name="ArrayOfunsignedLong">
+   <complexContent>
+    <restriction base="SOAP-ENC:Array">
+     <sequence>
+      <element name="item" type="xsd:unsignedLong" minOccurs="0" maxOccurs="unbounded" nillable="false"/>
+     </sequence>
+     <attribute ref="SOAP-ENC:arrayType" WSDL:arrayType="xsd:unsignedLong[]"/>
+    </restriction>
+   </complexContent>
+  </complexType>
+  <complexType name="ArrayOfunsignedByte">
+   <complexContent>
+    <restriction base="SOAP-ENC:Array">
+     <sequence>
+      <element name="item" type="xsd:unsignedByte" minOccurs="0" maxOccurs="unbounded" nillable="false"/>
+     </sequence>
+     <attribute ref="SOAP-ENC:arrayType" WSDL:arrayType="xsd:unsignedByte[]"/>
+    </restriction>
+   </complexContent>
+  </complexType>
+  <complexType name="DefaultResponse">
+   <sequence>
+     <element name="iReturnValue" type="xsd:int" minOccurs="1" maxOccurs="1"/>
+     <element name="syserrno" type="xsd:int" minOccurs="1" maxOccurs="1"/>
+   </sequence>
+  </complexType>
+  <complexType name="unsignedLongTimeStampResponse">
+   <sequence>
+     <element name="sResponse" type="MSXE1516:DefaultResponse" minOccurs="1" maxOccurs="1"/>
+     <element name="ulValue" type="xsd:unsignedLong" minOccurs="1" maxOccurs="1"/>
+     <element name="ulTimeStampLow" type="xsd:unsignedLong" minOccurs="1" maxOccurs="1"/>
+     <element name="ulTimeStampHigh" type="xsd:unsignedLong" minOccurs="1" maxOccurs="1"/>
+   </sequence>
+  </complexType>
+  <complexType name="Array9Ofxsd__unsignedLong">
+   <complexContent>
+    <restriction base="SOAP-ENC:Array">
+     <attribute ref="SOAP-ENC:arrayType" WSDL:arrayType="xsd:unsignedLong[]"/>
+    </restriction>
+   </complexContent>
+  </complexType>
+  <complexType name="Array100Ofxsd__unsignedByte">
+   <complexContent>
+    <restriction base="SOAP-ENC:Array">
+     <attribute ref="SOAP-ENC:arrayType" WSDL:arrayType="xsd:unsignedByte[]"/>
+    </restriction>
+   </complexContent>
+  </complexType>
+  <complexType name="Array17Ofxsd__unsignedLong">
+   <complexContent>
+    <restriction base="SOAP-ENC:Array">
+     <attribute ref="SOAP-ENC:arrayType" WSDL:arrayType="xsd:unsignedLong[]"/>
+    </restriction>
+   </complexContent>
+  </complexType>
+  <complexType name="Array8Ofxsd__unsignedLong">
+   <complexContent>
+    <restriction base="SOAP-ENC:Array">
+     <attribute ref="SOAP-ENC:arrayType" WSDL:arrayType="xsd:unsignedLong[]"/>
+    </restriction>
+   </complexContent>
+  </complexType>
+  <complexType name="Array16Ofxsd__unsignedLong">
+   <complexContent>
+    <restriction base="SOAP-ENC:Array">
+     <attribute ref="SOAP-ENC:arrayType" WSDL:arrayType="xsd:unsignedLong[]"/>
+    </restriction>
+   </complexContent>
+  </complexType>
+ </schema>
+
+ <schema targetNamespace="http://tempuri.org/MSXE170x.xsd"
+  xmlns:SOAP-ENV="http://schemas.xmlsoap.org/soap/envelope/"
+  xmlns:SOAP-ENC="http://schemas.xmlsoap.org/soap/encoding/"
+  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xmlns:xsd="http://www.w3.org/2001/XMLSchema"
+  xmlns:MXCommon="http://tempuri.org/MXCommon.xsd"
+  xmlns:MSXE1516="http://tempuri.org/MSXE1516.xsd"
+  xmlns:MSXE170x="http://tempuri.org/MSXE170x.xsd"
+  xmlns:MSXE17xx="http://tempuri.org/MSXE17xx.xsd"
+  xmlns:MSXE301x="http://tempuri.org/MSXE301x.xsd"
+  xmlns:MSXE351x="http://tempuri.org/MSXE351x.xsd"
+  xmlns:MX370x="http://tempuri.org/MX370x.xsd"
+  xmlns:MSXE371x="http://tempuri.org/MSXE371x.xsd"
+  xmlns="http://www.w3.org/2001/XMLSchema"
+  elementFormDefault="unqualified"
+  attributeFormDefault="unqualified">
+  <import namespace="http://schemas.xmlsoap.org/soap/encoding/" schemaLocation="http://schemas.xmlsoap.org/soap/encoding/"/>
+  <complexType name="Array9Ofxsd__unsignedLong">
+   <complexContent>
+    <restriction base="SOAP-ENC:Array">
+     <attribute ref="SOAP-ENC:arrayType" WSDL:arrayType="xsd:unsignedLong[]"/>
+    </restriction>
+   </complexContent>
+  </complexType>
+  <complexType name="Array100Ofxsd__unsignedByte">
+   <complexContent>
+    <restriction base="SOAP-ENC:Array">
+     <attribute ref="SOAP-ENC:arrayType" WSDL:arrayType="xsd:unsignedByte[]"/>
+    </restriction>
+   </complexContent>
+  </complexType>
+  <complexType name="Array17Ofxsd__unsignedLong">
+   <complexContent>
+    <restriction base="SOAP-ENC:Array">
+     <attribute ref="SOAP-ENC:arrayType" WSDL:arrayType="xsd:unsignedLong[]"/>
+    </restriction>
+   </complexContent>
+  </complexType>
+  <complexType name="Array8Ofxsd__unsignedLong">
+   <complexContent>
+    <restriction base="SOAP-ENC:Array">
+     <attribute ref="SOAP-ENC:arrayType" WSDL:arrayType="xsd:unsignedLong[]"/>
+    </restriction>
+   </complexContent>
+  </complexType>
+  <complexType name="Array16Ofxsd__unsignedLong">
+   <complexContent>
+    <restriction base="SOAP-ENC:Array">
+     <attribute ref="SOAP-ENC:arrayType" WSDL:arrayType="xsd:unsignedLong[]"/>
+    </restriction>
+   </complexContent>
+  </complexType>
+ </schema>
+
+ <schema targetNamespace="http://tempuri.org/MSXE17xx.xsd"
+  xmlns:SOAP-ENV="http://schemas.xmlsoap.org/soap/envelope/"
+  xmlns:SOAP-ENC="http://schemas.xmlsoap.org/soap/encoding/"
+  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xmlns:xsd="http://www.w3.org/2001/XMLSchema"
+  xmlns:MXCommon="http://tempuri.org/MXCommon.xsd"
+  xmlns:MSXE1516="http://tempuri.org/MSXE1516.xsd"
+  xmlns:MSXE170x="http://tempuri.org/MSXE170x.xsd"
+  xmlns:MSXE17xx="http://tempuri.org/MSXE17xx.xsd"
+  xmlns:MSXE301x="http://tempuri.org/MSXE301x.xsd"
+  xmlns:MSXE351x="http://tempuri.org/MSXE351x.xsd"
+  xmlns:MX370x="http://tempuri.org/MX370x.xsd"
+  xmlns:MSXE371x="http://tempuri.org/MSXE371x.xsd"
+  xmlns="http://www.w3.org/2001/XMLSchema"
+  elementFormDefault="unqualified"
+  attributeFormDefault="unqualified">
+  <import namespace="http://schemas.xmlsoap.org/soap/encoding/" schemaLocation="http://schemas.xmlsoap.org/soap/encoding/"/>
+  <complexType name="Array9Ofxsd__unsignedLong">
+   <complexContent>
+    <restriction base="SOAP-ENC:Array">
+     <attribute ref="SOAP-ENC:arrayType" WSDL:arrayType="xsd:unsignedLong[]"/>
+    </restriction>
+   </complexContent>
+  </complexType>
+  <complexType name="Array100Ofxsd__unsignedByte">
+   <complexContent>
+    <restriction base="SOAP-ENC:Array">
+     <attribute ref="SOAP-ENC:arrayType" WSDL:arrayType="xsd:unsignedByte[]"/>
+    </restriction>
+   </complexContent>
+  </complexType>
+  <complexType name="Array17Ofxsd__unsignedLong">
+   <complexContent>
+    <restriction base="SOAP-ENC:Array">
+     <attribute ref="SOAP-ENC:arrayType" WSDL:arrayType="xsd:unsignedLong[]"/>
+    </restriction>
+   </complexContent>
+  </complexType>
+  <complexType name="Array8Ofxsd__unsignedLong">
+   <complexContent>
+    <restriction base="SOAP-ENC:Array">
+     <attribute ref="SOAP-ENC:arrayType" WSDL:arrayType="xsd:unsignedLong[]"/>
+    </restriction>
+   </complexContent>
+  </complexType>
+  <complexType name="Array16Ofxsd__unsignedLong">
+   <complexContent>
+    <restriction base="SOAP-ENC:Array">
+     <attribute ref="SOAP-ENC:arrayType" WSDL:arrayType="xsd:unsignedLong[]"/>
+    </restriction>
+   </complexContent>
+  </complexType>
+ </schema>
+
+ <schema targetNamespace="http://tempuri.org/MSXE301x.xsd"
+  xmlns:SOAP-ENV="http://schemas.xmlsoap.org/soap/envelope/"
+  xmlns:SOAP-ENC="http://schemas.xmlsoap.org/soap/encoding/"
+  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xmlns:xsd="http://www.w3.org/2001/XMLSchema"
+  xmlns:MXCommon="http://tempuri.org/MXCommon.xsd"
+  xmlns:MSXE1516="http://tempuri.org/MSXE1516.xsd"
+  xmlns:MSXE170x="http://tempuri.org/MSXE170x.xsd"
+  xmlns:MSXE17xx="http://tempuri.org/MSXE17xx.xsd"
+  xmlns:MSXE301x="http://tempuri.org/MSXE301x.xsd"
+  xmlns:MSXE351x="http://tempuri.org/MSXE351x.xsd"
+  xmlns:MX370x="http://tempuri.org/MX370x.xsd"
+  xmlns:MSXE371x="http://tempuri.org/MSXE371x.xsd"
+  xmlns="http://www.w3.org/2001/XMLSchema"
+  elementFormDefault="unqualified"
+  attributeFormDefault="unqualified">
+  <import namespace="http://schemas.xmlsoap.org/soap/encoding/" schemaLocation="http://schemas.xmlsoap.org/soap/encoding/"/>
+  <complexType name="unsignedLongResponse">
+   <sequence>
+     <element name="sResponse" type="MSXE1516:DefaultResponse" minOccurs="1" maxOccurs="1"/>
+     <element name="ulValue" type="xsd:unsignedLong" minOccurs="1" maxOccurs="1"/>
+   </sequence>
+  </complexType>
+  <complexType name="unsignedLong16FixedArrayParam">
+   <sequence>
+     <element name="ulValue" type="MSXE1516:Array16Ofxsd__unsignedLong" minOccurs="1" maxOccurs="1" nillable="true"/>
+   </sequence>
+  </complexType>
+  <complexType name="Array9Ofxsd__unsignedLong">
+   <complexContent>
+    <restriction base="SOAP-ENC:Array">
+     <attribute ref="SOAP-ENC:arrayType" WSDL:arrayType="xsd:unsignedLong[]"/>
+    </restriction>
+   </complexContent>
+  </complexType>
+  <complexType name="Array100Ofxsd__unsignedByte">
+   <complexContent>
+    <restriction base="SOAP-ENC:Array">
+     <attribute ref="SOAP-ENC:arrayType" WSDL:arrayType="xsd:unsignedByte[]"/>
+    </restriction>
+   </complexContent>
+  </complexType>
+  <complexType name="Array17Ofxsd__unsignedLong">
+   <complexContent>
+    <restriction base="SOAP-ENC:Array">
+     <attribute ref="SOAP-ENC:arrayType" WSDL:arrayType="xsd:unsignedLong[]"/>
+    </restriction>
+   </complexContent>
+  </complexType>
+  <complexType name="Array8Ofxsd__unsignedLong">
+   <complexContent>
+    <restriction base="SOAP-ENC:Array">
+     <attribute ref="SOAP-ENC:arrayType" WSDL:arrayType="xsd:unsignedLong[]"/>
+    </restriction>
+   </complexContent>
+  </complexType>
+  <complexType name="Array16Ofxsd__unsignedLong">
+   <complexContent>
+    <restriction base="SOAP-ENC:Array">
+     <attribute ref="SOAP-ENC:arrayType" WSDL:arrayType="xsd:unsignedLong[]"/>
+    </restriction>
+   </complexContent>
+  </complexType>
+ </schema>
+
+ <schema targetNamespace="http://tempuri.org/MSXE351x.xsd"
+  xmlns:SOAP-ENV="http://schemas.xmlsoap.org/soap/envelope/"
+  xmlns:SOAP-ENC="http://schemas.xmlsoap.org/soap/encoding/"
+  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xmlns:xsd="http://www.w3.org/2001/XMLSchema"
+  xmlns:MXCommon="http://tempuri.org/MXCommon.xsd"
+  xmlns:MSXE1516="http://tempuri.org/MSXE1516.xsd"
+  xmlns:MSXE170x="http://tempuri.org/MSXE170x.xsd"
+  xmlns:MSXE17xx="http://tempuri.org/MSXE17xx.xsd"
+  xmlns:MSXE301x="http://tempuri.org/MSXE301x.xsd"
+  xmlns:MSXE351x="http://tempuri.org/MSXE351x.xsd"
+  xmlns:MX370x="http://tempuri.org/MX370x.xsd"
+  xmlns:MSXE371x="http://tempuri.org/MSXE371x.xsd"
+  xmlns="http://www.w3.org/2001/XMLSchema"
+  elementFormDefault="unqualified"
+  attributeFormDefault="unqualified">
+  <import namespace="http://schemas.xmlsoap.org/soap/encoding/" schemaLocation="http://schemas.xmlsoap.org/soap/encoding/"/>
+  <complexType name="unsignedLong8FixedArrayParam">
+   <sequence>
+     <element name="ulValue" type="MSXE1516:Array8Ofxsd__unsignedLong" minOccurs="1" maxOccurs="1" nillable="true"/>
+   </sequence>
+  </complexType>
+  <complexType name="Array9Ofxsd__unsignedLong">
+   <complexContent>
+    <restriction base="SOAP-ENC:Array">
+     <attribute ref="SOAP-ENC:arrayType" WSDL:arrayType="xsd:unsignedLong[]"/>
+    </restriction>
+   </complexContent>
+  </complexType>
+  <complexType name="Array100Ofxsd__unsignedByte">
+   <complexContent>
+    <restriction base="SOAP-ENC:Array">
+     <attribute ref="SOAP-ENC:arrayType" WSDL:arrayType="xsd:unsignedByte[]"/>
+    </restriction>
+   </complexContent>
+  </complexType>
+  <complexType name="Array17Ofxsd__unsignedLong">
+   <complexContent>
+    <restriction base="SOAP-ENC:Array">
+     <attribute ref="SOAP-ENC:arrayType" WSDL:arrayType="xsd:unsignedLong[]"/>
+    </restriction>
+   </complexContent>
+  </complexType>
+  <complexType name="Array8Ofxsd__unsignedLong">
+   <complexContent>
+    <restriction base="SOAP-ENC:Array">
+     <attribute ref="SOAP-ENC:arrayType" WSDL:arrayType="xsd:unsignedLong[]"/>
+    </restriction>
+   </complexContent>
+  </complexType>
+  <complexType name="Array16Ofxsd__unsignedLong">
+   <complexContent>
+    <restriction base="SOAP-ENC:Array">
+     <attribute ref="SOAP-ENC:arrayType" WSDL:arrayType="xsd:unsignedLong[]"/>
+    </restriction>
+   </complexContent>
+  </complexType>
+ </schema>
+
+ <schema targetNamespace="http://tempuri.org/MX370x.xsd"
+  xmlns:SOAP-ENV="http://schemas.xmlsoap.org/soap/envelope/"
+  xmlns:SOAP-ENC="http://schemas.xmlsoap.org/soap/encoding/"
+  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xmlns:xsd="http://www.w3.org/2001/XMLSchema"
+  xmlns:MXCommon="http://tempuri.org/MXCommon.xsd"
+  xmlns:MSXE1516="http://tempuri.org/MSXE1516.xsd"
+  xmlns:MSXE170x="http://tempuri.org/MSXE170x.xsd"
+  xmlns:MSXE17xx="http://tempuri.org/MSXE17xx.xsd"
+  xmlns:MSXE301x="http://tempuri.org/MSXE301x.xsd"
+  xmlns:MSXE351x="http://tempuri.org/MSXE351x.xsd"
+  xmlns:MX370x="http://tempuri.org/MX370x.xsd"
+  xmlns:MSXE371x="http://tempuri.org/MSXE371x.xsd"
+  xmlns="http://www.w3.org/2001/XMLSchema"
+  elementFormDefault="unqualified"
+  attributeFormDefault="unqualified">
+  <import namespace="http://schemas.xmlsoap.org/soap/encoding/" schemaLocation="http://schemas.xmlsoap.org/soap/encoding/"/>
+  <complexType name="unsignedLong16FixedArray">
+   <sequence>
+     <element name="iReturnValue" type="xsd:int" minOccurs="1" maxOccurs="1"/>
+     <element name="ulValue" type="MSXE1516:Array16Ofxsd__unsignedLong" minOccurs="1" maxOccurs="1" nillable="true"/>
+   </sequence>
+  </complexType>
+  <complexType name="Array9Ofxsd__unsignedLong">
+   <complexContent>
+    <restriction base="SOAP-ENC:Array">
+     <attribute ref="SOAP-ENC:arrayType" WSDL:arrayType="xsd:unsignedLong[]"/>
+    </restriction>
+   </complexContent>
+  </complexType>
+  <complexType name="Array100Ofxsd__unsignedByte">
+   <complexContent>
+    <restriction base="SOAP-ENC:Array">
+     <attribute ref="SOAP-ENC:arrayType" WSDL:arrayType="xsd:unsignedByte[]"/>
+    </restriction>
+   </complexContent>
+  </complexType>
+  <complexType name="Array17Ofxsd__unsignedLong">
+   <complexContent>
+    <restriction base="SOAP-ENC:Array">
+     <attribute ref="SOAP-ENC:arrayType" WSDL:arrayType="xsd:unsignedLong[]"/>
+    </restriction>
+   </complexContent>
+  </complexType>
+  <complexType name="Array8Ofxsd__unsignedLong">
+   <complexContent>
+    <restriction base="SOAP-ENC:Array">
+     <attribute ref="SOAP-ENC:arrayType" WSDL:arrayType="xsd:unsignedLong[]"/>
+    </restriction>
+   </complexContent>
+  </complexType>
+  <complexType name="Array16Ofxsd__unsignedLong">
+   <complexContent>
+    <restriction base="SOAP-ENC:Array">
+     <attribute ref="SOAP-ENC:arrayType" WSDL:arrayType="xsd:unsignedLong[]"/>
+    </restriction>
+   </complexContent>
+  </complexType>
+ </schema>
+
+ <schema targetNamespace="http://tempuri.org/MSXE371x.xsd"
+  xmlns:SOAP-ENV="http://schemas.xmlsoap.org/soap/envelope/"
+  xmlns:SOAP-ENC="http://schemas.xmlsoap.org/soap/encoding/"
+  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xmlns:xsd="http://www.w3.org/2001/XMLSchema"
+  xmlns:MXCommon="http://tempuri.org/MXCommon.xsd"
+  xmlns:MSXE1516="http://tempuri.org/MSXE1516.xsd"
+  xmlns:MSXE170x="http://tempuri.org/MSXE170x.xsd"
+  xmlns:MSXE17xx="http://tempuri.org/MSXE17xx.xsd"
+  xmlns:MSXE301x="http://tempuri.org/MSXE301x.xsd"
+  xmlns:MSXE351x="http://tempuri.org/MSXE351x.xsd"
+  xmlns:MX370x="http://tempuri.org/MX370x.xsd"
+  xmlns:MSXE371x="http://tempuri.org/MSXE371x.xsd"
+  xmlns="http://www.w3.org/2001/XMLSchema"
+  elementFormDefault="unqualified"
+  attributeFormDefault="unqualified">
+  <import namespace="http://schemas.xmlsoap.org/soap/encoding/" schemaLocation="http://schemas.xmlsoap.org/soap/encoding/"/>
+  <complexType name="unsignedLong8FixedArray">
+   <sequence>
+     <element name="ulValue" type="MSXE1516:Array8Ofxsd__unsignedLong" minOccurs="1" maxOccurs="1" nillable="true"/>
+   </sequence>
+  </complexType>
+  <complexType name="Array9Ofxsd__unsignedLong">
+   <complexContent>
+    <restriction base="SOAP-ENC:Array">
+     <attribute ref="SOAP-ENC:arrayType" WSDL:arrayType="xsd:unsignedLong[]"/>
+    </restriction>
+   </complexContent>
+  </complexType>
+  <complexType name="Array100Ofxsd__unsignedByte">
+   <complexContent>
+    <restriction base="SOAP-ENC:Array">
+     <attribute ref="SOAP-ENC:arrayType" WSDL:arrayType="xsd:unsignedByte[]"/>
+    </restriction>
+   </complexContent>
+  </complexType>
+  <complexType name="Array17Ofxsd__unsignedLong">
+   <complexContent>
+    <restriction base="SOAP-ENC:Array">
+     <attribute ref="SOAP-ENC:arrayType" WSDL:arrayType="xsd:unsignedLong[]"/>
+    </restriction>
+   </complexContent>
+  </complexType>
+  <complexType name="Array8Ofxsd__unsignedLong">
+   <complexContent>
+    <restriction base="SOAP-ENC:Array">
+     <attribute ref="SOAP-ENC:arrayType" WSDL:arrayType="xsd:unsignedLong[]"/>
+    </restriction>
+   </complexContent>
+  </complexType>
+  <complexType name="Array16Ofxsd__unsignedLong">
+   <complexContent>
+    <restriction base="SOAP-ENC:Array">
+     <attribute ref="SOAP-ENC:arrayType" WSDL:arrayType="xsd:unsignedLong[]"/>
+    </restriction>
+   </complexContent>
+  </complexType>
+ </schema>
+
+</types>
+
+<message name="DigitalIOGetNumber">
+</message>
+
+<message name="DigitalIOGetNumberResponse">
+ <part name="sResponse" type="MSXE1516:DefaultResponse"/>
+ <part name="ulNumberOfDigitalIO" type="xsd:unsignedLong"/>
+</message>
+
+<message name="DigitalIOInitPortConfiguration">
+ <part name="ulPort" type="xsd:unsignedLong"/>
+ <part name="ulPortConfiguration" type="xsd:unsignedLong"/>
+</message>
+
+<message name="Response">
+ <part name="iReturnValue" type="xsd:int"/>
+ <part name="syserrno" type="xsd:int"/>
+</message>
+
+<message name="DigitalIOReadChannelValue">
+ <part name="ulChannel" type="xsd:unsignedLong"/>
+</message>
+
+<message name="unsignedLongResponse">
+ <part name="sResponse" type="MSXE1516:DefaultResponse"/>
+ <part name="ulValue" type="xsd:unsignedLong"/>
+</message>
+
+<message name="DigitalIOReadAllChannelsValue">
+</message>
+
+<message name="DigitalIOWriteChannelValue">
+ <part name="ulChannel" type="xsd:unsignedLong"/>
+ <part name="ulChannelValue" type="xsd:unsignedLong"/>
+</message>
+
+<message name="DigitalIOWriteAllChannelsValue">
+ <part name="ulChannelValue" type="xsd:unsignedLong"/>
+</message>
+
+<message name="DigitalIOReleasePortConfiguration">
+ <part name="ulPort" type="xsd:unsignedLong"/>
+</message>
+
+<message name="DigitalIOTestShortCircuit">
+ <part name="ulOption" type="xsd:unsignedLong"/>
+</message>
+
+<message name="DigitalIORearmShortCircuit">
+ <part name="ulOption" type="xsd:unsignedLong"/>
+</message>
+
+<message name="DigitalIOInitAndEnableEvent">
+ <part name="ulEventLogic" type="xsd:unsignedLong"/>
+ <part name="pbMask" type="xsd:base64Binary"/>
+ <part name="ulDataFormat" type="xsd:unsignedLong"/>
+ <part name="ulOption01" type="xsd:unsignedLong"/>
+ <part name="ulOption02" type="xsd:unsignedLong"/>
+ <part name="ulOption03" type="xsd:unsignedLong"/>
+</message>
+
+<message name="DigitalIODisableAndReleaseEvent">
+ <part name="ulOption" type="xsd:unsignedLong"/>
+</message>
+
+<message name="DigitalIOSetInputFilterTime">
+ <part name="ulFilterTime" type="xsd:unsignedLong"/>
+ <part name="ulOption01" type="xsd:unsignedLong"/>
+ <part name="ulOption02" type="xsd:unsignedLong"/>
+</message>
+
+<message name="DigitalIOInitAndEnableSynchroLatch">
+ <part name="ulDataFormat" type="xsd:unsignedLong"/>
+ <part name="ulOption01" type="xsd:unsignedLong"/>
+ <part name="ulOption02" type="xsd:unsignedLong"/>
+ <part name="ulOption03" type="xsd:unsignedLong"/>
+</message>
+
+<message name="DigitalIODisableAndReleaseSynchroLatch">
+ <part name="ulOption" type="xsd:unsignedLong"/>
+</message>
+
+<message name="DigitalIOGetSynchroLatchInit">
+ <part name="ulOption" type="xsd:unsignedLong"/>
+</message>
+
+<message name="DigitalIOGetSynchroLatchInitResponse">
+ <part name="sResponse" type="MSXE1516:DefaultResponse"/>
+ <part name="ulDataFormat" type="xsd:unsignedLong"/>
+ <part name="ulEnableDisable" type="xsd:unsignedLong"/>
+ <part name="ulOption01" type="xsd:unsignedLong"/>
+ <part name="ulOption02" type="xsd:unsignedLong"/>
+ <part name="ulOption03" type="xsd:unsignedLong"/>
+</message>
+
+<message name="IOWatchdogInitAndStart">
+ <part name="ulTimeBase" type="xsd:unsignedLong"/>
+ <part name="ulTimeValue" type="xsd:unsignedLong"/>
+ <part name="ulOption1" type="xsd:unsignedLong"/>
+ <part name="ulOption2" type="xsd:unsignedLong"/>
+</message>
+
+<message name="IOWatchdogStopAndRelease">
+ <part name="ulOption" type="xsd:unsignedLong"/>
+</message>
+
+<message name="IOWatchdogGetStatusAndValue">
+ <part name="ulOption" type="xsd:unsignedLong"/>
+</message>
+
+<message name="IOWatchdogGetStatusAndValueResponse">
+ <part name="sResponse" type="MSXE1516:DefaultResponse"/>
+ <part name="ulStatus" type="xsd:unsignedLong"/>
+ <part name="ulValue" type="xsd:unsignedLong"/>
+ <part name="ulInfo" type="xsd:unsignedLong"/>
+</message>
+
+<portType name="MSXE1516PortType">
+ <operation name="DigitalIOGetNumber">
+  <documentation>Service definition of function MSXE1516__DigitalIOGetNumber</documentation>
+  <input message="tns:DigitalIOGetNumber"/>
+  <output message="tns:DigitalIOGetNumberResponse"/>
+ </operation>
+ <operation name="DigitalIOInitPortConfiguration">
+  <documentation>Service definition of function MSXE1516__DigitalIOInitPortConfiguration</documentation>
+  <input message="tns:DigitalIOInitPortConfiguration"/>
+  <output message="tns:Response"/>
+ </operation>
+ <operation name="DigitalIOReadChannelValue">
+  <documentation>Service definition of function MSXE1516__DigitalIOReadChannelValue</documentation>
+  <input message="tns:DigitalIOReadChannelValue"/>
+  <output message="tns:unsignedLongResponse"/>
+ </operation>
+ <operation name="DigitalIOReadAllChannelsValue">
+  <documentation>Service definition of function MSXE1516__DigitalIOReadAllChannelsValue</documentation>
+  <input message="tns:DigitalIOReadAllChannelsValue"/>
+  <output message="tns:unsignedLongResponse"/>
+ </operation>
+ <operation name="DigitalIOWriteChannelValue">
+  <documentation>Service definition of function MSXE1516__DigitalIOWriteChannelValue</documentation>
+  <input message="tns:DigitalIOWriteChannelValue"/>
+  <output message="tns:Response"/>
+ </operation>
+ <operation name="DigitalIOWriteAllChannelsValue">
+  <documentation>Service definition of function MSXE1516__DigitalIOWriteAllChannelsValue</documentation>
+  <input message="tns:DigitalIOWriteAllChannelsValue"/>
+  <output message="tns:Response"/>
+ </operation>
+ <operation name="DigitalIOReleasePortConfiguration">
+  <documentation>Service definition of function MSXE1516__DigitalIOReleasePortConfiguration</documentation>
+  <input message="tns:DigitalIOReleasePortConfiguration"/>
+  <output message="tns:Response"/>
+ </operation>
+ <operation name="DigitalIOTestShortCircuit">
+  <documentation>Service definition of function MSXE1516__DigitalIOTestShortCircuit</documentation>
+  <input message="tns:DigitalIOTestShortCircuit"/>
+  <output message="tns:unsignedLongResponse"/>
+ </operation>
+ <operation name="DigitalIORearmShortCircuit">
+  <documentation>Service definition of function MSXE1516__DigitalIORearmShortCircuit</documentation>
+  <input message="tns:DigitalIORearmShortCircuit"/>
+  <output message="tns:Response"/>
+ </operation>
+ <operation name="DigitalIOInitAndEnableEvent">
+  <documentation>Service definition of function MSXE1516__DigitalIOInitAndEnableEvent</documentation>
+  <input message="tns:DigitalIOInitAndEnableEvent"/>
+  <output message="tns:Response"/>
+ </operation>
+ <operation name="DigitalIODisableAndReleaseEvent">
+  <documentation>Service definition of function MSXE1516__DigitalIODisableAndReleaseEvent</documentation>
+  <input message="tns:DigitalIODisableAndReleaseEvent"/>
+  <output message="tns:Response"/>
+ </operation>
+ <operation name="DigitalIOSetInputFilterTime">
+  <documentation>Service definition of function MSXE1516__DigitalIOSetInputFilterTime</documentation>
+  <input message="tns:DigitalIOSetInputFilterTime"/>
+  <output message="tns:Response"/>
+ </operation>
+ <operation name="DigitalIOInitAndEnableSynchroLatch">
+  <documentation>Service definition of function MSXE1516__DigitalIOInitAndEnableSynchroLatch</documentation>
+  <input message="tns:DigitalIOInitAndEnableSynchroLatch"/>
+  <output message="tns:Response"/>
+ </operation>
+ <operation name="DigitalIODisableAndReleaseSynchroLatch">
+  <documentation>Service definition of function MSXE1516__DigitalIODisableAndReleaseSynchroLatch</documentation>
+  <input message="tns:DigitalIODisableAndReleaseSynchroLatch"/>
+  <output message="tns:Response"/>
+ </operation>
+ <operation name="DigitalIOGetSynchroLatchInit">
+  <documentation>Service definition of function MSXE1516__DigitalIOGetSynchroLatchInit</documentation>
+  <input message="tns:DigitalIOGetSynchroLatchInit"/>
+  <output message="tns:DigitalIOGetSynchroLatchInitResponse"/>
+ </operation>
+ <operation name="IOWatchdogInitAndStart">
+  <documentation>Service definition of function MSXE1516__IOWatchdogInitAndStart</documentation>
+  <input message="tns:IOWatchdogInitAndStart"/>
+  <output message="tns:Response"/>
+ </operation>
+ <operation name="IOWatchdogStopAndRelease">
+  <documentation>Service definition of function MSXE1516__IOWatchdogStopAndRelease</documentation>
+  <input message="tns:IOWatchdogStopAndRelease"/>
+  <output message="tns:Response"/>
+ </operation>
+ <operation name="IOWatchdogGetStatusAndValue">
+  <documentation>Service definition of function MSXE1516__IOWatchdogGetStatusAndValue</documentation>
+  <input message="tns:IOWatchdogGetStatusAndValue"/>
+  <output message="tns:IOWatchdogGetStatusAndValueResponse"/>
+ </operation>
+</portType>
+
+<binding name="MSXE1516" type="tns:MSXE1516PortType">
+ <SOAP:binding style="rpc" transport="http://schemas.xmlsoap.org/soap/http"/>
+ <operation name="DigitalIOGetNumber">
+  <SOAP:operation style="rpc" soapAction=""/>
+  <input>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MSXE1516.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </input>
+  <output>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MSXE1516.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </output>
+ </operation>
+ <operation name="DigitalIOInitPortConfiguration">
+  <SOAP:operation style="rpc" soapAction=""/>
+  <input>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MSXE1516.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </input>
+  <output>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MSXE1516.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </output>
+ </operation>
+ <operation name="DigitalIOReadChannelValue">
+  <SOAP:operation style="rpc" soapAction=""/>
+  <input>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MSXE1516.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </input>
+  <output>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MSXE1516.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </output>
+ </operation>
+ <operation name="DigitalIOReadAllChannelsValue">
+  <SOAP:operation style="rpc" soapAction=""/>
+  <input>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MSXE1516.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </input>
+  <output>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MSXE1516.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </output>
+ </operation>
+ <operation name="DigitalIOWriteChannelValue">
+  <SOAP:operation style="rpc" soapAction=""/>
+  <input>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MSXE1516.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </input>
+  <output>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MSXE1516.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </output>
+ </operation>
+ <operation name="DigitalIOWriteAllChannelsValue">
+  <SOAP:operation style="rpc" soapAction=""/>
+  <input>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MSXE1516.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </input>
+  <output>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MSXE1516.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </output>
+ </operation>
+ <operation name="DigitalIOReleasePortConfiguration">
+  <SOAP:operation style="rpc" soapAction=""/>
+  <input>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MSXE1516.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </input>
+  <output>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MSXE1516.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </output>
+ </operation>
+ <operation name="DigitalIOTestShortCircuit">
+  <SOAP:operation style="rpc" soapAction=""/>
+  <input>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MSXE1516.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </input>
+  <output>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MSXE1516.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </output>
+ </operation>
+ <operation name="DigitalIORearmShortCircuit">
+  <SOAP:operation style="rpc" soapAction=""/>
+  <input>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MSXE1516.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </input>
+  <output>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MSXE1516.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </output>
+ </operation>
+ <operation name="DigitalIOInitAndEnableEvent">
+  <SOAP:operation style="rpc" soapAction=""/>
+  <input>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MSXE1516.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </input>
+  <output>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MSXE1516.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </output>
+ </operation>
+ <operation name="DigitalIODisableAndReleaseEvent">
+  <SOAP:operation style="rpc" soapAction=""/>
+  <input>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MSXE1516.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </input>
+  <output>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MSXE1516.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </output>
+ </operation>
+ <operation name="DigitalIOSetInputFilterTime">
+  <SOAP:operation style="rpc" soapAction=""/>
+  <input>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MSXE1516.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </input>
+  <output>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MSXE1516.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </output>
+ </operation>
+ <operation name="DigitalIOInitAndEnableSynchroLatch">
+  <SOAP:operation style="rpc" soapAction=""/>
+  <input>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MSXE1516.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </input>
+  <output>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MSXE1516.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </output>
+ </operation>
+ <operation name="DigitalIODisableAndReleaseSynchroLatch">
+  <SOAP:operation style="rpc" soapAction=""/>
+  <input>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MSXE1516.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </input>
+  <output>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MSXE1516.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </output>
+ </operation>
+ <operation name="DigitalIOGetSynchroLatchInit">
+  <SOAP:operation style="rpc" soapAction=""/>
+  <input>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MSXE1516.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </input>
+  <output>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MSXE1516.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </output>
+ </operation>
+ <operation name="IOWatchdogInitAndStart">
+  <SOAP:operation style="rpc" soapAction=""/>
+  <input>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MSXE1516.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </input>
+  <output>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MSXE1516.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </output>
+ </operation>
+ <operation name="IOWatchdogStopAndRelease">
+  <SOAP:operation style="rpc" soapAction=""/>
+  <input>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MSXE1516.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </input>
+  <output>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MSXE1516.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </output>
+ </operation>
+ <operation name="IOWatchdogGetStatusAndValue">
+  <SOAP:operation style="rpc" soapAction=""/>
+  <input>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MSXE1516.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </input>
+  <output>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MSXE1516.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </output>
+ </operation>
+</binding>
+
+<service name="MSXE1516">
+ <documentation>gSOAP 2.7.12 generated service definition</documentation>
+ <port name="MSXE1516" binding="tns:MSXE1516">
+  <SOAP:address location="http://localhost:80"/>
+ </port>
+</service>
+
+</definitions>

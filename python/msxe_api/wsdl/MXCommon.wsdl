@@ -1,0 +1,890 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<definitions name="MXCommon"
+ targetNamespace="http://tempuri.org/MXCommon.xsd"
+ xmlns:tns="http://tempuri.org/MXCommon.xsd"
+ xmlns:SOAP-ENV="http://schemas.xmlsoap.org/soap/envelope/"
+ xmlns:SOAP-ENC="http://schemas.xmlsoap.org/soap/encoding/"
+ xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+ xmlns:xsd="http://www.w3.org/2001/XMLSchema"
+ xmlns:MXCommon="http://tempuri.org/MXCommon.xsd"
+ xmlns:MSXE17xx="http://tempuri.org/MSXE17xx.xsd"
+ xmlns:SOAP="http://schemas.xmlsoap.org/wsdl/soap/"
+ xmlns:MIME="http://schemas.xmlsoap.org/wsdl/mime/"
+ xmlns:DIME="http://schemas.xmlsoap.org/ws/2002/04/dime/wsdl/"
+ xmlns:WSDL="http://schemas.xmlsoap.org/wsdl/"
+ xmlns="http://schemas.xmlsoap.org/wsdl/">
+
+<types>
+
+ <schema targetNamespace="http://tempuri.org/MXCommon.xsd"
+  xmlns:SOAP-ENV="http://schemas.xmlsoap.org/soap/envelope/"
+  xmlns:SOAP-ENC="http://schemas.xmlsoap.org/soap/encoding/"
+  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xmlns:xsd="http://www.w3.org/2001/XMLSchema"
+  xmlns:MXCommon="http://tempuri.org/MXCommon.xsd"
+  xmlns:MSXE17xx="http://tempuri.org/MSXE17xx.xsd"
+  xmlns="http://www.w3.org/2001/XMLSchema"
+  elementFormDefault="unqualified"
+  attributeFormDefault="unqualified">
+  <import namespace="http://schemas.xmlsoap.org/soap/encoding/" />
+  <complexType name="ArrayOfunsignedShort">
+   <complexContent>
+    <restriction base="SOAP-ENC:Array">
+     <sequence>
+      <element name="item" type="xsd:unsignedShort" minOccurs="0" maxOccurs="unbounded" nillable="false"/>
+     </sequence>
+     <attribute ref="SOAP-ENC:arrayType" WSDL:arrayType="xsd:unsignedShort[]"/>
+    </restriction>
+   </complexContent>
+  </complexType>
+  <complexType name="ArrayOfunsignedLong">
+   <complexContent>
+    <restriction base="SOAP-ENC:Array">
+     <sequence>
+      <element name="item" type="xsd:unsignedLong" minOccurs="0" maxOccurs="unbounded" nillable="false"/>
+     </sequence>
+     <attribute ref="SOAP-ENC:arrayType" WSDL:arrayType="xsd:unsignedLong[]"/>
+    </restriction>
+   </complexContent>
+  </complexType>
+  <complexType name="ArrayOfdouble">
+   <complexContent>
+    <restriction base="SOAP-ENC:Array">
+     <sequence>
+      <element name="item" type="xsd:double" minOccurs="0" maxOccurs="unbounded" nillable="false"/>
+     </sequence>
+     <attribute ref="SOAP-ENC:arrayType" WSDL:arrayType="xsd:double[]"/>
+    </restriction>
+   </complexContent>
+  </complexType>
+  <complexType name="ArrayOfunsignedByte">
+   <complexContent>
+    <restriction base="SOAP-ENC:Array">
+     <sequence>
+      <element name="item" type="xsd:unsignedByte" minOccurs="0" maxOccurs="unbounded" nillable="false"/>
+     </sequence>
+     <attribute ref="SOAP-ENC:arrayType" WSDL:arrayType="xsd:unsignedByte[]"/>
+    </restriction>
+   </complexContent>
+  </complexType>
+  <complexType name="DefaultResponse">
+   <sequence>
+     <element name="iReturnValue" type="xsd:int" minOccurs="1" maxOccurs="1"/>
+     <element name="syserrno" type="xsd:int" minOccurs="1" maxOccurs="1"/>
+   </sequence>
+  </complexType>
+  <complexType name="sGetEthernetLinksStatesPort">
+   <sequence>
+     <element name="ulState" type="xsd:unsignedLong" minOccurs="1" maxOccurs="1"/>
+     <element name="ulSpeed" type="xsd:unsignedLong" minOccurs="1" maxOccurs="1"/>
+     <element name="ulDuplex" type="xsd:unsignedLong" minOccurs="1" maxOccurs="1"/>
+     <element name="ulInfo1" type="xsd:unsignedLong" minOccurs="1" maxOccurs="1"/>
+     <element name="ulInfo2" type="xsd:unsignedLong" minOccurs="1" maxOccurs="1"/>
+   </sequence>
+  </complexType>
+ </schema>
+
+ <schema targetNamespace="http://tempuri.org/MSXE17xx.xsd"
+  xmlns:SOAP-ENV="http://schemas.xmlsoap.org/soap/envelope/"
+  xmlns:SOAP-ENC="http://schemas.xmlsoap.org/soap/encoding/"
+  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xmlns:xsd="http://www.w3.org/2001/XMLSchema"
+  xmlns:MXCommon="http://tempuri.org/MXCommon.xsd"
+  xmlns:MSXE17xx="http://tempuri.org/MSXE17xx.xsd"
+  xmlns="http://www.w3.org/2001/XMLSchema"
+  elementFormDefault="unqualified"
+  attributeFormDefault="unqualified">
+  <import namespace="http://schemas.xmlsoap.org/soap/encoding/" />
+  <complexType name="unsignedLongTimeStampResponse">
+   <sequence>
+     <element name="sResponse" type="MXCommon:DefaultResponse" minOccurs="1" maxOccurs="1"/>
+     <element name="ulValue" type="xsd:unsignedLong" minOccurs="1" maxOccurs="1"/>
+     <element name="ulTimeStampLow" type="xsd:unsignedLong" minOccurs="1" maxOccurs="1"/>
+     <element name="ulTimeStampHigh" type="xsd:unsignedLong" minOccurs="1" maxOccurs="1"/>
+   </sequence>
+  </complexType>
+ </schema>
+
+</types>
+
+<message name="GetModuleType">
+</message>
+
+<message name="ByteArrayResponse">
+ <part name="sResponse" type="MXCommon:DefaultResponse"/>
+ <part name="sArray" type="MXCommon:ArrayOfunsignedByte"/>
+</message>
+
+<message name="GetHostname">
+</message>
+
+<message name="SetHostname">
+ <part name="bHostname" type="xsd:base64Binary"/>
+</message>
+
+<message name="Response">
+ <part name="iReturnValue" type="xsd:int"/>
+ <part name="syserrno" type="xsd:int"/>
+</message>
+
+<message name="GetClientConnections">
+</message>
+
+<message name="Strerror">
+ <part name="errnum" type="xsd:int"/>
+</message>
+
+<message name="Reboot">
+</message>
+
+<message name="ResetAllIOFunctionalities">
+ <part name="ulOption" type="xsd:unsignedLong"/>
+</message>
+
+<message name="DataserverRestart">
+ <part name="ulAction" type="xsd:unsignedLong"/>
+ <part name="ulOption" type="xsd:unsignedLong"/>
+</message>
+
+<message name="GetEthernetLinksStates">
+</message>
+
+<message name="GetEthernetLinksStatesResponse">
+ <part name="sResponse" type="MXCommon:DefaultResponse"/>
+ <part name="sPort0" type="MXCommon:sGetEthernetLinksStatesPort"/>
+ <part name="sPort1" type="MXCommon:sGetEthernetLinksStatesPort"/>
+</message>
+
+<message name="GetModuleTemperatureValueAndStatus">
+ <part name="ulOption" type="xsd:unsignedLong"/>
+</message>
+
+<message name="GetModuleTemperatureValueAndStatusResponse">
+ <part name="sResponse" type="MXCommon:DefaultResponse"/>
+ <part name="dTemperatureValue" type="xsd:double"/>
+ <part name="ulTemperatureStatus" type="xsd:unsignedLong"/>
+ <part name="ulInfo" type="xsd:unsignedLong"/>
+</message>
+
+<message name="SetModuleTemperatureWarningLevels">
+ <part name="dMinimalWarningLevel" type="xsd:double"/>
+ <part name="dMaximalWarningLevel" type="xsd:double"/>
+ <part name="ulOption" type="xsd:unsignedLong"/>
+</message>
+
+<message name="SetHardwareTriggerFilterTime">
+ <part name="ulFilterTime" type="xsd:unsignedLong"/>
+ <part name="ulOption" type="xsd:unsignedLong"/>
+</message>
+
+<message name="GetHardwareTriggerFilterTime">
+ <part name="ulOption" type="xsd:unsignedLong"/>
+</message>
+
+<message name="GetHardwareTriggerFilterTimeResponse">
+ <part name="sResponse" type="MXCommon:DefaultResponse"/>
+ <part name="ulFilterTime" type="xsd:unsignedLong"/>
+ <part name="ulInfo01" type="xsd:unsignedLong"/>
+ <part name="ulInfo02" type="xsd:unsignedLong"/>
+</message>
+
+<message name="GetHardwareTriggerState">
+ <part name="ulOption" type="xsd:unsignedLong"/>
+</message>
+
+<message name="GetHardwareTriggerStateResponse">
+ <part name="sResponse" type="MXCommon:DefaultResponse"/>
+ <part name="ulState" type="xsd:unsignedLong"/>
+ <part name="ulInfo01" type="xsd:unsignedLong"/>
+ <part name="ulInfo02" type="xsd:unsignedLong"/>
+</message>
+
+<message name="SetCustomerKey">
+ <part name="bKey" type="xsd:base64Binary"/>
+ <part name="bPublicKey" type="xsd:base64Binary"/>
+</message>
+
+<message name="TestCustomerID">
+</message>
+
+<message name="TestCustomerIDResponse">
+ <part name="sResponse" type="MXCommon:DefaultResponse"/>
+ <part name="bValueArray" type="MXCommon:ArrayOfunsignedByte"/>
+ <part name="bCryptedValueArray" type="MXCommon:ArrayOfunsignedByte"/>
+</message>
+
+<message name="SetTime">
+ <part name="ulLowTime" type="xsd:unsignedLong"/>
+ <part name="ulHighTime" type="xsd:unsignedLong"/>
+</message>
+
+<message name="SysToHardwareClock">
+</message>
+
+<message name="HardwareClockToSys">
+</message>
+
+<message name="GetTime">
+</message>
+
+<message name="GetTimeResponse">
+ <part name="sResponse" type="MXCommon:DefaultResponse"/>
+ <part name="ulLowTime" type="xsd:unsignedLong"/>
+ <part name="ulHighTime" type="xsd:unsignedLong"/>
+</message>
+
+<message name="GetUpTime">
+</message>
+
+<message name="GetUpTimeResponse">
+ <part name="sResponse" type="MXCommon:DefaultResponse"/>
+ <part name="ulUpTime" type="xsd:unsignedLong"/>
+</message>
+
+<message name="GetAutoConfigurationFile">
+</message>
+
+<message name="GetAutoConfigurationFileResponse">
+ <part name="sResponse" type="MXCommon:DefaultResponse"/>
+ <part name="bArray" type="MXCommon:ArrayOfunsignedByte"/>
+ <part name="ulEOF" type="xsd:unsignedLong"/>
+</message>
+
+<message name="SetAutoConfigurationFile">
+ <part name="ByteArrayInput" type="xsd:base64Binary"/>
+ <part name="ulEOF" type="xsd:unsignedLong"/>
+</message>
+
+<message name="StartAutoConfiguration">
+</message>
+
+<message name="InitAndStartSynchroTimer">
+ <part name="ulTimeBase" type="xsd:unsignedLong"/>
+ <part name="ulReloadValue" type="xsd:unsignedLong"/>
+ <part name="ulNbrOfCycle" type="xsd:unsignedLong"/>
+ <part name="ulGenerateTriggerMode" type="xsd:unsignedLong"/>
+ <part name="ulOption01" type="xsd:unsignedLong"/>
+ <part name="ulOption02" type="xsd:unsignedLong"/>
+ <part name="ulOption03" type="xsd:unsignedLong"/>
+ <part name="ulOption04" type="xsd:unsignedLong"/>
+</message>
+
+<message name="StopAndReleaseSynchroTimer">
+ <part name="ulOption01" type="xsd:unsignedLong"/>
+</message>
+
+<message name="GetConfigurationBackupFile">
+</message>
+
+<message name="FileResponse">
+ <part name="sResponse" type="MXCommon:DefaultResponse"/>
+ <part name="sArray" type="MXCommon:ArrayOfunsignedByte"/>
+ <part name="ulEOF" type="xsd:unsignedLong"/>
+</message>
+
+<message name="ApplyConfigurationBackupFile">
+ <part name="ByteArrayInput" type="xsd:base64Binary"/>
+ <part name="ulEOF" type="xsd:unsignedLong"/>
+</message>
+
+<message name="ChangePassword">
+ <part name="PreviousUser" type="xsd:base64Binary"/>
+ <part name="PreviousPassword" type="xsd:base64Binary"/>
+ <part name="NewUser" type="xsd:base64Binary"/>
+ <part name="NewPassword" type="xsd:base64Binary"/>
+</message>
+
+<message name="GetSubSystemState">
+ <part name="SubsystemID" type="xsd:unsignedLong"/>
+</message>
+
+<message name="unsignedLongResponse">
+ <part name="sResponse" type="MXCommon:DefaultResponse"/>
+ <part name="ulValue" type="xsd:unsignedLong"/>
+</message>
+
+<message name="GetSubsystemIDFromName">
+ <part name="SubsystemName" type="xsd:base64Binary"/>
+</message>
+
+<message name="GetStateIDFromName">
+ <part name="SubsystemID" type="xsd:unsignedLong"/>
+ <part name="StateName" type="xsd:base64Binary"/>
+</message>
+
+<message name="GetSubsystemNameFromID">
+ <part name="SubsystemID" type="xsd:unsignedLong"/>
+</message>
+
+<message name="GetStateNameFromID">
+ <part name="SubsystemID" type="xsd:unsignedLong"/>
+ <part name="StateID" type="xsd:unsignedLong"/>
+</message>
+
+<message name="GetOptionInformation">
+ <part name="ulOption01" type="xsd:unsignedLong"/>
+ <part name="ulOption02" type="xsd:unsignedLong"/>
+</message>
+
+<message name="SetToMaster">
+ <part name="ulState" type="xsd:unsignedLong"/>
+ <part name="ulOption01" type="xsd:unsignedLong"/>
+ <part name="ulOption02" type="xsd:unsignedLong"/>
+</message>
+
+<message name="GetSynchronizationStatus">
+ <part name="ulOption01" type="xsd:unsignedLong"/>
+ <part name="ulOption02" type="xsd:unsignedLong"/>
+</message>
+
+<message name="SetFilterChannels">
+ <part name="ChannelList" type="xsd:base64Binary"/>
+</message>
+
+<portType name="MXCommonPortType">
+ <operation name="GetModuleType">
+  <documentation>Service definition of function MXCommon__GetModuleType</documentation>
+  <input message="tns:GetModuleType"/>
+  <output message="tns:ByteArrayResponse"/>
+ </operation>
+ <operation name="GetHostname">
+  <documentation>Service definition of function MXCommon__GetHostname</documentation>
+  <input message="tns:GetHostname"/>
+  <output message="tns:ByteArrayResponse"/>
+ </operation>
+ <operation name="SetHostname">
+  <documentation>Service definition of function MXCommon__SetHostname</documentation>
+  <input message="tns:SetHostname"/>
+  <output message="tns:Response"/>
+ </operation>
+ <operation name="GetClientConnections">
+  <documentation>Service definition of function MXCommon__GetClientConnections</documentation>
+  <input message="tns:GetClientConnections"/>
+  <output message="tns:ByteArrayResponse"/>
+ </operation>
+ <operation name="Strerror">
+  <documentation>Service definition of function MXCommon__Strerror</documentation>
+  <input message="tns:Strerror"/>
+  <output message="tns:ByteArrayResponse"/>
+ </operation>
+ <operation name="Reboot">
+  <documentation>Service definition of function MXCommon__Reboot</documentation>
+  <input message="tns:Reboot"/>
+  <output message="tns:Response"/>
+ </operation>
+ <operation name="ResetAllIOFunctionalities">
+  <documentation>Service definition of function MXCommon__ResetAllIOFunctionalities</documentation>
+  <input message="tns:ResetAllIOFunctionalities"/>
+  <output message="tns:Response"/>
+ </operation>
+ <operation name="DataserverRestart">
+  <documentation>Service definition of function MXCommon__DataserverRestart</documentation>
+  <input message="tns:DataserverRestart"/>
+  <output message="tns:Response"/>
+ </operation>
+ <operation name="GetEthernetLinksStates">
+  <documentation>Service definition of function MXCommon__GetEthernetLinksStates</documentation>
+  <input message="tns:GetEthernetLinksStates"/>
+  <output message="tns:GetEthernetLinksStatesResponse"/>
+ </operation>
+ <operation name="GetModuleTemperatureValueAndStatus">
+  <documentation>Service definition of function MXCommon__GetModuleTemperatureValueAndStatus</documentation>
+  <input message="tns:GetModuleTemperatureValueAndStatus"/>
+  <output message="tns:GetModuleTemperatureValueAndStatusResponse"/>
+ </operation>
+ <operation name="SetModuleTemperatureWarningLevels">
+  <documentation>Service definition of function MXCommon__SetModuleTemperatureWarningLevels</documentation>
+  <input message="tns:SetModuleTemperatureWarningLevels"/>
+  <output message="tns:Response"/>
+ </operation>
+ <operation name="SetHardwareTriggerFilterTime">
+  <documentation>Service definition of function MXCommon__SetHardwareTriggerFilterTime</documentation>
+  <input message="tns:SetHardwareTriggerFilterTime"/>
+  <output message="tns:Response"/>
+ </operation>
+ <operation name="GetHardwareTriggerFilterTime">
+  <documentation>Service definition of function MXCommon__GetHardwareTriggerFilterTime</documentation>
+  <input message="tns:GetHardwareTriggerFilterTime"/>
+  <output message="tns:GetHardwareTriggerFilterTimeResponse"/>
+ </operation>
+ <operation name="GetHardwareTriggerState">
+  <documentation>Service definition of function MXCommon__GetHardwareTriggerState</documentation>
+  <input message="tns:GetHardwareTriggerState"/>
+  <output message="tns:GetHardwareTriggerStateResponse"/>
+ </operation>
+ <operation name="SetCustomerKey">
+  <documentation>Service definition of function MXCommon__SetCustomerKey</documentation>
+  <input message="tns:SetCustomerKey"/>
+  <output message="tns:Response"/>
+ </operation>
+ <operation name="TestCustomerID">
+  <documentation>Service definition of function MXCommon__TestCustomerID</documentation>
+  <input message="tns:TestCustomerID"/>
+  <output message="tns:TestCustomerIDResponse"/>
+ </operation>
+ <operation name="SetTime">
+  <documentation>Service definition of function MXCommon__SetTime</documentation>
+  <input message="tns:SetTime"/>
+  <output message="tns:Response"/>
+ </operation>
+ <operation name="SysToHardwareClock">
+  <documentation>Service definition of function MXCommon__SysToHardwareClock</documentation>
+  <input message="tns:SysToHardwareClock"/>
+  <output message="tns:Response"/>
+ </operation>
+ <operation name="HardwareClockToSys">
+  <documentation>Service definition of function MXCommon__HardwareClockToSys</documentation>
+  <input message="tns:HardwareClockToSys"/>
+  <output message="tns:Response"/>
+ </operation>
+ <operation name="GetTime">
+  <documentation>Service definition of function MXCommon__GetTime</documentation>
+  <input message="tns:GetTime"/>
+  <output message="tns:GetTimeResponse"/>
+ </operation>
+ <operation name="GetUpTime">
+  <documentation>Service definition of function MXCommon__GetUpTime</documentation>
+  <input message="tns:GetUpTime"/>
+  <output message="tns:GetUpTimeResponse"/>
+ </operation>
+ <operation name="GetAutoConfigurationFile">
+  <documentation>Service definition of function MXCommon__GetAutoConfigurationFile</documentation>
+  <input message="tns:GetAutoConfigurationFile"/>
+  <output message="tns:GetAutoConfigurationFileResponse"/>
+ </operation>
+ <operation name="SetAutoConfigurationFile">
+  <documentation>Service definition of function MXCommon__SetAutoConfigurationFile</documentation>
+  <input message="tns:SetAutoConfigurationFile"/>
+  <output message="tns:Response"/>
+ </operation>
+ <operation name="StartAutoConfiguration">
+  <documentation>Service definition of function MXCommon__StartAutoConfiguration</documentation>
+  <input message="tns:StartAutoConfiguration"/>
+  <output message="tns:ByteArrayResponse"/>
+ </operation>
+ <operation name="InitAndStartSynchroTimer">
+  <documentation>Service definition of function MXCommon__InitAndStartSynchroTimer</documentation>
+  <input message="tns:InitAndStartSynchroTimer"/>
+  <output message="tns:Response"/>
+ </operation>
+ <operation name="StopAndReleaseSynchroTimer">
+  <documentation>Service definition of function MXCommon__StopAndReleaseSynchroTimer</documentation>
+  <input message="tns:StopAndReleaseSynchroTimer"/>
+  <output message="tns:Response"/>
+ </operation>
+ <operation name="GetConfigurationBackupFile">
+  <documentation>Service definition of function MXCommon__GetConfigurationBackupFile</documentation>
+  <input message="tns:GetConfigurationBackupFile"/>
+  <output message="tns:FileResponse"/>
+ </operation>
+ <operation name="ApplyConfigurationBackupFile">
+  <documentation>Service definition of function MXCommon__ApplyConfigurationBackupFile</documentation>
+  <input message="tns:ApplyConfigurationBackupFile"/>
+  <output message="tns:Response"/>
+ </operation>
+ <operation name="ChangePassword">
+  <documentation>Service definition of function MXCommon__ChangePassword</documentation>
+  <input message="tns:ChangePassword"/>
+  <output message="tns:Response"/>
+ </operation>
+ <operation name="GetSubSystemState">
+  <documentation>Service definition of function MXCommon__GetSubSystemState</documentation>
+  <input message="tns:GetSubSystemState"/>
+  <output message="tns:unsignedLongResponse"/>
+ </operation>
+ <operation name="GetSubsystemIDFromName">
+  <documentation>Service definition of function MXCommon__GetSubsystemIDFromName</documentation>
+  <input message="tns:GetSubsystemIDFromName"/>
+  <output message="tns:unsignedLongResponse"/>
+ </operation>
+ <operation name="GetStateIDFromName">
+  <documentation>Service definition of function MXCommon__GetStateIDFromName</documentation>
+  <input message="tns:GetStateIDFromName"/>
+  <output message="tns:unsignedLongResponse"/>
+ </operation>
+ <operation name="GetSubsystemNameFromID">
+  <documentation>Service definition of function MXCommon__GetSubsystemNameFromID</documentation>
+  <input message="tns:GetSubsystemNameFromID"/>
+  <output message="tns:ByteArrayResponse"/>
+ </operation>
+ <operation name="GetStateNameFromID">
+  <documentation>Service definition of function MXCommon__GetStateNameFromID</documentation>
+  <input message="tns:GetStateNameFromID"/>
+  <output message="tns:ByteArrayResponse"/>
+ </operation>
+ <operation name="GetOptionInformation">
+  <documentation>Service definition of function MXCommon__GetOptionInformation</documentation>
+  <input message="tns:GetOptionInformation"/>
+  <output message="tns:ByteArrayResponse"/>
+ </operation>
+ <operation name="SetToMaster">
+  <documentation>Service definition of function MXCommon__SetToMaster</documentation>
+  <input message="tns:SetToMaster"/>
+  <output message="tns:Response"/>
+ </operation>
+ <operation name="GetSynchronizationStatus">
+  <documentation>Service definition of function MXCommon__GetSynchronizationStatus</documentation>
+  <input message="tns:GetSynchronizationStatus"/>
+  <output message="tns:unsignedLongResponse"/>
+ </operation>
+ <operation name="SetFilterChannels">
+  <documentation>Service definition of function MXCommon__SetFilterChannels</documentation>
+  <input message="tns:SetFilterChannels"/>
+  <output message="tns:Response"/>
+ </operation>
+</portType>
+
+<binding name="MXCommon" type="tns:MXCommonPortType">
+ <SOAP:binding style="rpc" transport="http://schemas.xmlsoap.org/soap/http"/>
+ <operation name="GetModuleType">
+  <SOAP:operation style="rpc" soapAction=""/>
+  <input>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MXCommon.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </input>
+  <output>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MXCommon.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </output>
+ </operation>
+ <operation name="GetHostname">
+  <SOAP:operation style="rpc" soapAction=""/>
+  <input>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MXCommon.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </input>
+  <output>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MXCommon.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </output>
+ </operation>
+ <operation name="SetHostname">
+  <SOAP:operation style="rpc" soapAction=""/>
+  <input>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MXCommon.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </input>
+  <output>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MXCommon.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </output>
+ </operation>
+ <operation name="GetClientConnections">
+  <SOAP:operation style="rpc" soapAction=""/>
+  <input>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MXCommon.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </input>
+  <output>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MXCommon.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </output>
+ </operation>
+ <operation name="Strerror">
+  <SOAP:operation style="rpc" soapAction=""/>
+  <input>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MXCommon.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </input>
+  <output>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MXCommon.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </output>
+ </operation>
+ <operation name="Reboot">
+  <SOAP:operation style="rpc" soapAction=""/>
+  <input>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MXCommon.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </input>
+  <output>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MXCommon.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </output>
+ </operation>
+ <operation name="ResetAllIOFunctionalities">
+  <SOAP:operation style="rpc" soapAction=""/>
+  <input>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MXCommon.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </input>
+  <output>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MXCommon.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </output>
+ </operation>
+ <operation name="DataserverRestart">
+  <SOAP:operation style="rpc" soapAction=""/>
+  <input>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MXCommon.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </input>
+  <output>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MXCommon.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </output>
+ </operation>
+ <operation name="GetEthernetLinksStates">
+  <SOAP:operation style="rpc" soapAction=""/>
+  <input>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MXCommon.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </input>
+  <output>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MXCommon.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </output>
+ </operation>
+ <operation name="GetModuleTemperatureValueAndStatus">
+  <SOAP:operation style="rpc" soapAction=""/>
+  <input>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MXCommon.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </input>
+  <output>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MXCommon.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </output>
+ </operation>
+ <operation name="SetModuleTemperatureWarningLevels">
+  <SOAP:operation style="rpc" soapAction=""/>
+  <input>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MXCommon.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </input>
+  <output>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MXCommon.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </output>
+ </operation>
+ <operation name="SetHardwareTriggerFilterTime">
+  <SOAP:operation style="rpc" soapAction=""/>
+  <input>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MXCommon.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </input>
+  <output>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MXCommon.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </output>
+ </operation>
+ <operation name="GetHardwareTriggerFilterTime">
+  <SOAP:operation style="rpc" soapAction=""/>
+  <input>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MXCommon.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </input>
+  <output>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MXCommon.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </output>
+ </operation>
+ <operation name="GetHardwareTriggerState">
+  <SOAP:operation style="rpc" soapAction=""/>
+  <input>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MXCommon.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </input>
+  <output>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MXCommon.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </output>
+ </operation>
+ <operation name="SetCustomerKey">
+  <SOAP:operation style="rpc" soapAction=""/>
+  <input>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MXCommon.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </input>
+  <output>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MXCommon.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </output>
+ </operation>
+ <operation name="TestCustomerID">
+  <SOAP:operation style="rpc" soapAction=""/>
+  <input>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MXCommon.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </input>
+  <output>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MXCommon.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </output>
+ </operation>
+ <operation name="SetTime">
+  <SOAP:operation style="rpc" soapAction=""/>
+  <input>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MXCommon.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </input>
+  <output>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MXCommon.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </output>
+ </operation>
+ <operation name="SysToHardwareClock">
+  <SOAP:operation style="rpc" soapAction=""/>
+  <input>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MXCommon.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </input>
+  <output>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MXCommon.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </output>
+ </operation>
+ <operation name="HardwareClockToSys">
+  <SOAP:operation style="rpc" soapAction=""/>
+  <input>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MXCommon.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </input>
+  <output>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MXCommon.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </output>
+ </operation>
+ <operation name="GetTime">
+  <SOAP:operation style="rpc" soapAction=""/>
+  <input>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MXCommon.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </input>
+  <output>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MXCommon.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </output>
+ </operation>
+ <operation name="GetUpTime">
+  <SOAP:operation style="rpc" soapAction=""/>
+  <input>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MXCommon.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </input>
+  <output>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MXCommon.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </output>
+ </operation>
+ <operation name="GetAutoConfigurationFile">
+  <SOAP:operation style="rpc" soapAction=""/>
+  <input>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MXCommon.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </input>
+  <output>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MXCommon.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </output>
+ </operation>
+ <operation name="SetAutoConfigurationFile">
+  <SOAP:operation style="rpc" soapAction=""/>
+  <input>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MXCommon.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </input>
+  <output>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MXCommon.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </output>
+ </operation>
+ <operation name="StartAutoConfiguration">
+  <SOAP:operation style="rpc" soapAction=""/>
+  <input>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MXCommon.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </input>
+  <output>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MXCommon.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </output>
+ </operation>
+ <operation name="InitAndStartSynchroTimer">
+  <SOAP:operation style="rpc" soapAction=""/>
+  <input>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MXCommon.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </input>
+  <output>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MXCommon.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </output>
+ </operation>
+ <operation name="StopAndReleaseSynchroTimer">
+  <SOAP:operation style="rpc" soapAction=""/>
+  <input>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MXCommon.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </input>
+  <output>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MXCommon.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </output>
+ </operation>
+ <operation name="GetConfigurationBackupFile">
+  <SOAP:operation style="rpc" soapAction=""/>
+  <input>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MXCommon.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </input>
+  <output>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MXCommon.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </output>
+ </operation>
+ <operation name="ApplyConfigurationBackupFile">
+  <SOAP:operation style="rpc" soapAction=""/>
+  <input>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MXCommon.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </input>
+  <output>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MXCommon.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </output>
+ </operation>
+ <operation name="ChangePassword">
+  <SOAP:operation style="rpc" soapAction=""/>
+  <input>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MXCommon.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </input>
+  <output>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MXCommon.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </output>
+ </operation>
+ <operation name="GetSubSystemState">
+  <SOAP:operation style="rpc" soapAction=""/>
+  <input>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MXCommon.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </input>
+  <output>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MXCommon.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </output>
+ </operation>
+ <operation name="GetSubsystemIDFromName">
+  <SOAP:operation style="rpc" soapAction=""/>
+  <input>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MXCommon.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </input>
+  <output>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MXCommon.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </output>
+ </operation>
+ <operation name="GetStateIDFromName">
+  <SOAP:operation style="rpc" soapAction=""/>
+  <input>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MXCommon.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </input>
+  <output>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MXCommon.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </output>
+ </operation>
+ <operation name="GetSubsystemNameFromID">
+  <SOAP:operation style="rpc" soapAction=""/>
+  <input>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MXCommon.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </input>
+  <output>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MXCommon.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </output>
+ </operation>
+ <operation name="GetStateNameFromID">
+  <SOAP:operation style="rpc" soapAction=""/>
+  <input>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MXCommon.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </input>
+  <output>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MXCommon.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </output>
+ </operation>
+ <operation name="GetOptionInformation">
+  <SOAP:operation style="rpc" soapAction=""/>
+  <input>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MXCommon.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </input>
+  <output>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MXCommon.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </output>
+ </operation>
+ <operation name="SetToMaster">
+  <SOAP:operation style="rpc" soapAction=""/>
+  <input>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MXCommon.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </input>
+  <output>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MXCommon.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </output>
+ </operation>
+ <operation name="GetSynchronizationStatus">
+  <SOAP:operation style="rpc" soapAction=""/>
+  <input>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MXCommon.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </input>
+  <output>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MXCommon.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </output>
+ </operation>
+ <operation name="SetFilterChannels">
+  <SOAP:operation style="rpc" soapAction=""/>
+  <input>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MXCommon.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </input>
+  <output>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MXCommon.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </output>
+ </operation>
+</binding>
+
+<service name="MXCommon">
+ <documentation>gSOAP 2.7.12 generated service definition</documentation>
+ <port name="MXCommon" binding="tns:MXCommon">
+  <SOAP:address location="http://localhost:80"/>
+ </port>
+</service>
+
+</definitions>
