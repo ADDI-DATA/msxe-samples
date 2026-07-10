@@ -1,0 +1,216 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<definitions name="MSXE360x"
+ targetNamespace="http://tempuri.org/MSXE360x.xsd"
+ xmlns:tns="http://tempuri.org/MSXE360x.xsd"
+ xmlns:SOAP-ENV="http://schemas.xmlsoap.org/soap/envelope/"
+ xmlns:SOAP-ENC="http://schemas.xmlsoap.org/soap/encoding/"
+ xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+ xmlns:xsd="http://www.w3.org/2001/XMLSchema"
+ xmlns:MXCommon="http://tempuri.org/MXCommon.xsd"
+ xmlns:MSXE360x="http://tempuri.org/MSXE360x.xsd"
+ xmlns:SOAP="http://schemas.xmlsoap.org/wsdl/soap/"
+ xmlns:MIME="http://schemas.xmlsoap.org/wsdl/mime/"
+ xmlns:DIME="http://schemas.xmlsoap.org/ws/2002/04/dime/wsdl/"
+ xmlns:WSDL="http://schemas.xmlsoap.org/wsdl/"
+ xmlns="http://schemas.xmlsoap.org/wsdl/">
+
+<types>
+
+ <schema targetNamespace="http://tempuri.org/MXCommon.xsd"
+  xmlns:SOAP-ENV="http://schemas.xmlsoap.org/soap/envelope/"
+  xmlns:SOAP-ENC="http://schemas.xmlsoap.org/soap/encoding/"
+  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xmlns:xsd="http://www.w3.org/2001/XMLSchema"
+  xmlns:MXCommon="http://tempuri.org/MXCommon.xsd"
+  xmlns:MSXE360x="http://tempuri.org/MSXE360x.xsd"
+  xmlns="http://www.w3.org/2001/XMLSchema"
+  elementFormDefault="unqualified"
+  attributeFormDefault="unqualified">
+  <import namespace="http://schemas.xmlsoap.org/soap/encoding/" />
+  <complexType name="Array8Ofxsd__unsignedLong">
+   <complexContent>
+    <restriction base="SOAP-ENC:Array">
+     <attribute ref="SOAP-ENC:arrayType" WSDL:arrayType="xsd:unsignedLong[]"/>
+    </restriction>
+   </complexContent>
+  </complexType>
+ </schema>
+
+ <schema targetNamespace="http://tempuri.org/MSXE360x.xsd"
+  xmlns:SOAP-ENV="http://schemas.xmlsoap.org/soap/envelope/"
+  xmlns:SOAP-ENC="http://schemas.xmlsoap.org/soap/encoding/"
+  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xmlns:xsd="http://www.w3.org/2001/XMLSchema"
+  xmlns:MXCommon="http://tempuri.org/MXCommon.xsd"
+  xmlns:MSXE360x="http://tempuri.org/MSXE360x.xsd"
+  xmlns="http://www.w3.org/2001/XMLSchema"
+  elementFormDefault="unqualified"
+  attributeFormDefault="unqualified">
+  <import namespace="http://schemas.xmlsoap.org/soap/encoding/" />
+  <complexType name="ArrayOfunsignedShort">
+   <complexContent>
+    <restriction base="SOAP-ENC:Array">
+     <sequence>
+      <element name="item" type="xsd:unsignedShort" minOccurs="0" maxOccurs="unbounded" nillable="false"/>
+     </sequence>
+     <attribute ref="SOAP-ENC:arrayType" WSDL:arrayType="xsd:unsignedShort[]"/>
+    </restriction>
+   </complexContent>
+  </complexType>
+  <complexType name="ArrayOfunsignedLong">
+   <complexContent>
+    <restriction base="SOAP-ENC:Array">
+     <sequence>
+      <element name="item" type="xsd:unsignedLong" minOccurs="0" maxOccurs="unbounded" nillable="false"/>
+     </sequence>
+     <attribute ref="SOAP-ENC:arrayType" WSDL:arrayType="xsd:unsignedLong[]"/>
+    </restriction>
+   </complexContent>
+  </complexType>
+  <complexType name="ArrayOfdouble">
+   <complexContent>
+    <restriction base="SOAP-ENC:Array">
+     <sequence>
+      <element name="item" type="xsd:double" minOccurs="0" maxOccurs="unbounded" nillable="false"/>
+     </sequence>
+     <attribute ref="SOAP-ENC:arrayType" WSDL:arrayType="xsd:double[]"/>
+    </restriction>
+   </complexContent>
+  </complexType>
+  <complexType name="ArrayOfunsignedByte">
+   <complexContent>
+    <restriction base="SOAP-ENC:Array">
+     <sequence>
+      <element name="item" type="xsd:unsignedByte" minOccurs="0" maxOccurs="unbounded" nillable="false"/>
+     </sequence>
+     <attribute ref="SOAP-ENC:arrayType" WSDL:arrayType="xsd:unsignedByte[]"/>
+    </restriction>
+   </complexContent>
+  </complexType>
+  <complexType name="DefaultResponse">
+   <sequence>
+     <element name="iReturnValue" type="xsd:int" minOccurs="1" maxOccurs="1"/>
+     <element name="syserrno" type="xsd:int" minOccurs="1" maxOccurs="1"/>
+   </sequence>
+  </complexType>
+  <complexType name="sGetEthernetLinksStatesPort">
+   <sequence>
+     <element name="ulState" type="xsd:unsignedLong" minOccurs="1" maxOccurs="1"/>
+     <element name="ulSpeed" type="xsd:unsignedLong" minOccurs="1" maxOccurs="1"/>
+     <element name="ulDuplex" type="xsd:unsignedLong" minOccurs="1" maxOccurs="1"/>
+     <element name="ulInfo1" type="xsd:unsignedLong" minOccurs="1" maxOccurs="1"/>
+     <element name="ulInfo2" type="xsd:unsignedLong" minOccurs="1" maxOccurs="1"/>
+   </sequence>
+  </complexType>
+  <complexType name="unsignedLong8FixedArrayParam">
+   <sequence>
+     <element name="ulValue" type="MSXE360x:Array8Ofxsd__unsignedLong" minOccurs="1" maxOccurs="1" nillable="true"/>
+   </sequence>
+  </complexType>
+  <complexType name="Array8Ofxsd__unsignedLong">
+   <complexContent>
+    <restriction base="SOAP-ENC:Array">
+     <attribute ref="SOAP-ENC:arrayType" WSDL:arrayType="xsd:unsignedLong[]"/>
+    </restriction>
+   </complexContent>
+  </complexType>
+ </schema>
+
+</types>
+
+<message name="AnalogInputInitAndStartSequence">
+ <part name="ulChannelMask" type="xsd:unsignedLong"/>
+ <part name="ulNbrOfSequence" type="xsd:unsignedLong"/>
+ <part name="ulNbrMaxSequenceToTransfer" type="xsd:unsignedLong"/>
+ <part name="dFrequencySelection" type="xsd:double"/>
+ <part name="pulGainArray" type="MSXE360x:unsignedLong8FixedArrayParam"/>
+ <part name="ulICPMask" type="xsd:unsignedLong"/>
+ <part name="ulTriggerMask" type="xsd:unsignedLong"/>
+ <part name="ulTriggerMode" type="xsd:unsignedLong"/>
+ <part name="ulHardwareTriggerEdge" type="xsd:unsignedLong"/>
+ <part name="ulHardwareTriggerCount" type="xsd:unsignedLong"/>
+ <part name="ulByTriggerNbrOfSeqToAcquire" type="xsd:unsignedLong"/>
+ <part name="ulDataFormat" type="xsd:unsignedLong"/>
+ <part name="ulCouplingSelectionMask" type="xsd:unsignedLong"/>
+ <part name="ulSeDiffSelectionMask" type="xsd:unsignedLong"/>
+ <part name="ulOption1" type="xsd:unsignedLong"/>
+ <part name="ulOption2" type="xsd:unsignedLong"/>
+ <part name="ulOption3" type="xsd:unsignedLong"/>
+ <part name="ulOption4" type="xsd:unsignedLong"/>
+ <part name="ulOption5" type="xsd:unsignedLong"/>
+ <part name="ulOption6" type="xsd:unsignedLong"/>
+</message>
+
+<message name="Response">
+ <part name="iReturnValue" type="xsd:int"/>
+ <part name="syserrno" type="xsd:int"/>
+</message>
+
+<message name="AnalogInputStopAndReleaseSequence">
+</message>
+
+<message name="AnalogInputGetSequenceStatus">
+</message>
+
+<message name="unsignedlongResponse">
+ <part name="sResponse" type="MSXE360x:DefaultResponse"/>
+ <part name="ulValue" type="xsd:unsignedLong"/>
+</message>
+
+<portType name="MSXE360xPortType">
+ <operation name="AnalogInputInitAndStartSequence">
+  <documentation>Service definition of function MSXE360x__AnalogInputInitAndStartSequence</documentation>
+  <input message="tns:AnalogInputInitAndStartSequence"/>
+  <output message="tns:Response"/>
+ </operation>
+ <operation name="AnalogInputStopAndReleaseSequence">
+  <documentation>Service definition of function MSXE360x__AnalogInputStopAndReleaseSequence</documentation>
+  <input message="tns:AnalogInputStopAndReleaseSequence"/>
+  <output message="tns:Response"/>
+ </operation>
+ <operation name="AnalogInputGetSequenceStatus">
+  <documentation>Service definition of function MSXE360x__AnalogInputGetSequenceStatus</documentation>
+  <input message="tns:AnalogInputGetSequenceStatus"/>
+  <output message="tns:unsignedlongResponse"/>
+ </operation>
+</portType>
+
+<binding name="MSXE360x" type="tns:MSXE360xPortType">
+ <SOAP:binding style="rpc" transport="http://schemas.xmlsoap.org/soap/http"/>
+ <operation name="AnalogInputInitAndStartSequence">
+  <SOAP:operation style="rpc" soapAction=""/>
+  <input>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MSXE360x.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </input>
+  <output>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MSXE360x.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </output>
+ </operation>
+ <operation name="AnalogInputStopAndReleaseSequence">
+  <SOAP:operation style="rpc" soapAction=""/>
+  <input>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MSXE360x.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </input>
+  <output>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MSXE360x.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </output>
+ </operation>
+ <operation name="AnalogInputGetSequenceStatus">
+  <SOAP:operation style="rpc" soapAction=""/>
+  <input>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MSXE360x.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </input>
+  <output>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MSXE360x.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </output>
+ </operation>
+</binding>
+
+<service name="MSXE360x">
+ <documentation>gSOAP 2.7.12 generated service definition</documentation>
+ <port name="MSXE360x" binding="tns:MSXE360x">
+  <SOAP:address location="http://localhost:80"/>
+ </port>
+</service>
+
+</definitions>

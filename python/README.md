@@ -8,11 +8,9 @@ Python API and samples for communicating with MSX-E DAQ modules via SOAP, using 
 pip install -r requirements.txt
 ```
 
-Or just install the single required dependency:
-
-```bash
-pip install zeep
-```
+Core dependencies are `zeep` (SOAP) and `numpy` (used by the MSX-E 3601 sample
+data). The MSX-E 3211 dashboard sample additionally uses `matplotlib`. All WSDL
+schemas are bundled, so **no internet access is required** to load a client.
 
 ## Structure
 
@@ -24,23 +22,36 @@ python/
 │   ├── common.py                          # MXCommonAPI – device management
 │   ├── msxe1516.py                        # MSXE1516API – digital I/O & watchdog
 │   ├── msxe3211.py                        # MSXE3211API – temperature (TC + RTD)
-│   └── wsdl/                              # Bundled WSDL definitions
+│   ├── msxe3601.py                        # MSXE3601API – analog input + constants
+│   ├── data_client.py                     # MSXE3601DataClient, SequenceFormat, parse/scale helpers
+│   └── wsdl/                              # Bundled WSDL definitions (self-contained, offline)
 │       ├── MXCommon.wsdl
 │       ├── MSXE1516.wsdl
-│       └── MSXExxxx.wsdl
+│       ├── MSXExxxx.wsdl
+│       ├── MSXE360x.wsdl
+│       ├── MSXE360x.xsd
+│       └── soap_encoding.xsd
 ├── samples/
 │   ├── common/
 │   │   └── sample_device_info.py          # Module type, hostname, uptime, temperature
 │   ├── msxe_1516/
 │   │   └── sample_digital_io_read_write.py  # LED chaser on all output channels
-│   └── msxe_3211/
-│       ├── sample_acquisition_info.py     # Acquisition channel count and info
-│       ├── sample_temperature_config.py   # Channel type and sampling rate config
-│       ├── sample_temperature_diagnostic.py  # Per-channel sensor diagnostic
-│       ├── sample_temperature_polling.py  # Timed polling — tabular output
-│       ├── sample_temperature_continuous.py  # Live display — Ctrl+C to stop
-│       ├── sample_temperature_csv_logger.py  # Data logger — CSV export
-│       └── sample_temperature_dashboard.py   # Live matplotlib chart
+│   ├── msxe_3211/
+│   │   ├── sample_acquisition_info.py     # Acquisition channel count and info
+│   │   ├── sample_temperature_config.py   # Channel type and sampling rate config
+│   │   ├── sample_temperature_diagnostic.py  # Per-channel sensor diagnostic
+│   │   ├── sample_temperature_polling.py  # Timed polling — tabular output
+│   │   ├── sample_temperature_continuous.py  # Live display — Ctrl+C to stop
+│   │   ├── sample_temperature_csv_logger.py  # Data logger — CSV export
+│   │   └── sample_temperature_dashboard.py   # Live matplotlib chart
+│   └── msxe_3601/
+│       ├── sample_channel_config.py          # Channel config + short finite capture
+│       ├── sample_acquisition_finite.py      # Finite capture → .npy / .csv
+│       ├── sample_acquisition_callback.py    # Continuous streaming to a user callback (no file)
+│       ├── sample_acquisition_continuous.py  # Continuous streaming with live RMS (Ctrl+C)
+│       ├── sample_iepe_accelerometer.py      # IEPE/ICP accelerometer capture
+│       ├── sample_advanced_acquisition.py    # Mixed gains + differential + timestamps
+│       └── sample_triggered_acquisition.py   # Hardware-trigger-gated finite capture
 ├── requirements.txt
 └── README.md
 ```
@@ -67,6 +78,16 @@ python sample_temperature_polling.py
 python sample_temperature_continuous.py   # Ctrl+C to stop
 python sample_temperature_csv_logger.py
 python sample_temperature_dashboard.py    # requires: pip install matplotlib
+
+# MSX-E 3601 — Analog input (24-bit, streaming over the data server TCP :8989)
+cd samples/msxe_3601
+python sample_channel_config.py           # Channel config + short finite capture
+python sample_acquisition_finite.py       # Finite capture → capture.npy / capture.csv
+python sample_acquisition_callback.py     # Continuous streaming to a user callback (Ctrl+C)
+python sample_acquisition_continuous.py   # Continuous streaming with live RMS (Ctrl+C)
+python sample_iepe_accelerometer.py       # IEPE/ICP accelerometer capture
+python sample_advanced_acquisition.py     # Mixed gains + differential + timestamps
+python sample_triggered_acquisition.py    # Hardware-trigger-gated finite capture
 ```
 
 ## API Overview
@@ -131,6 +152,51 @@ The API auto-detects each channel's sensor class:
 
 **Data format**: `DATA_FORMAT_FLOAT_WITH_STATUS` (17, default — °C), `DATA_FORMAT_FLOAT` (16), `DATA_FORMAT_RAW` (0 — raw ADC counts)
 
+### MSXE3601API (`msxe3601.py`)
+
+MSX-E 3601 dynamic-signal analog input — 8/2-ch, 24-bit, up to 128 kHz,
+simultaneous sampling, IEPE/ICP, AC/DC, single-ended/differential. Acquisition
+is controlled over SOAP (`:5555`); the sample data streams over the **data
+server on raw TCP (`:8989`)** and is returned as `numpy` arrays of volts.
+
+- **Acquisition control**: `init_and_start_sequence()`, `get_sequence_status()`, `stop_and_release_sequence()`
+- **Data stream**: `open_data_stream()`, `read_sequences()`, `stream()`, `close_data_stream()`
+- **Convenience**:
+  - `acquire_finite()` — one-call open/start/read/stop/close returning `(volts, meta)`
+  - `acquire_continuous(callback, …)` — unbounded streaming that delivers each block to a callback (`return False` to stop); always stops the sequence and closes the data socket on exit
+
+```python
+from msxe_api import MSXE3601API
+from msxe_api.msxe3601 import GAIN_X1
+
+msxe = MSXE3601API("192.168.99.99")            # SOAP :5555, data :8989
+
+# One-shot finite capture → NumPy array of volts
+volts, meta = msxe.acquire_finite(channels=[0, 1, 2, 3], frequency_hz=50000.0,
+                                  n_sequences=4096, gains=GAIN_X1)
+print(volts.shape)                             # (4096, 4) float32 volts
+
+# Or stream continuously and handle each block in a callback
+def on_block(volts, meta):
+    print(volts.shape, volts.mean(axis=0))     # already in memory; no file written
+    # return False to stop; return None/True to keep streaming
+
+msxe.acquire_continuous(on_block, channels=[0, 1, 2, 3], frequency_hz=50000.0,
+                        block_sequences=2048, gains=GAIN_X1)
+```
+
+**Gain**: `GAIN_X1`, `GAIN_X10`, `GAIN_X100` — **Coupling/input**: `COUPLING_AC`, `COUPLING_DC`, `INPUT_SE`, `INPUT_DIFF`, `ICP_OFF`, `ICP_ON`
+
+**Data-format flags**: `DATA_FORMAT_TIMESTAMP`, `DATA_FORMAT_SEQ_COUNTER`, `DATA_FORMAT_HW_TRIGGER` — **Sample rates**: `FREQUENCIES` (1 kHz … 128 kHz)
+
+### MSXE3601DataClient (`data_client.py`)
+
+Low-level TCP client for the MSX-E 3601 data server (port 8989):
+
+- `open()`, `read_sequences(fmt, n_sequences)`, `close()`
+- `SequenceFormat` — describes the stream layout (channels, gains, optional fields)
+- `parse_sequences(buf, fmt)` / `scale_counts(...)` — parse raw bytes into float32 volts
+
 ## Error Handling
 
 All API methods raise `MSXEError` when the device returns a non-zero error code:
@@ -146,9 +212,10 @@ except MSXEError as e:
 
 ## Notes
 
-- **Proxy**: the library automatically bypasses corporate HTTP proxies for SOAP
-  calls to the device. If you also need proxy bypass for schema fetching, set
-  `trust_env=False` on the session (already done by default).
+- **Proxy / offline**: the library bypasses corporate HTTP proxies for SOAP
+  calls to the device (`trust_env=False`), and the SOAP encoding schema is
+  bundled (`wsdl/soap_encoding.xsd`) and pre-seeded into the client cache, so
+  loading a WSDL never reaches the internet — no proxy/NTLM failures at startup.
 - **WSDL discovery**: to list all available SOAP operations for a given WSDL:
   ```bash
   python -m zeep msxe_api/wsdl/MSXE1516.wsdl
