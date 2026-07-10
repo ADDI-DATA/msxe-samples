@@ -1,10 +1,36 @@
 import zeep
+from zeep.cache import InMemoryCache
 from requests import Session
 from pathlib import Path
 from lxml import etree
 
 
 WSDL_DIR = Path(__file__).resolve().parent / "wsdl"
+
+# The MSX-E WSDLs import the SOAP 1.1 encoding schema by its canonical remote
+# URL (schemaLocation="http://schemas.xmlsoap.org/soap/encoding/"). Fetching it
+# at load time makes WSDL parsing depend on outbound internet access, which
+# fails on locked-down / proxied corporate networks. We bundle the schema next
+# to the WSDLs and pre-seed zeep's transport cache with it so the load is fully
+# offline and deterministic.
+SOAP_ENCODING_URL = "http://schemas.xmlsoap.org/soap/encoding/"
+_SOAP_ENCODING_XSD = WSDL_DIR / "soap_encoding.xsd"
+
+
+def _build_transport():
+    """Build a zeep Transport that never touches the network for the WSDL.
+
+    - trust_env=False keeps SOAP calls off the system/registry proxy so that
+      requests to the MSX-E on the local network go direct.
+    - the cache is pre-seeded with the bundled SOAP encoding schema, so the
+      remote schemaLocation import is served locally instead of fetched.
+    """
+    session = Session()
+    session.trust_env = False
+    cache = InMemoryCache()
+    if _SOAP_ENCODING_XSD.exists():
+        cache.add(SOAP_ENCODING_URL, _SOAP_ENCODING_XSD.read_bytes())
+    return zeep.transports.Transport(session=session, cache=cache)
 
 
 def _is_xml(obj):
@@ -169,12 +195,11 @@ class MSXEClient:
 
         self._wsdl_name = self._wsdl_path.stem
 
-        # Bypass corporate proxy — zeep/requests would otherwise route all
-        # HTTP traffic (including SOAP calls to the MSX-E on the local
-        # network) through the system proxy, causing timeouts.
-        session = Session()
-        session.trust_env = False
-        transport = zeep.transports.Transport(session=session)
+        # Bypass corporate proxy and serve the SOAP encoding schema from the
+        # bundled local copy — otherwise zeep/requests route all HTTP traffic
+        # (SOAP calls to the local MSX-E and the WSDL's remote schema import)
+        # through the system proxy, causing timeouts or NTLM 401 errors.
+        transport = _build_transport()
         self._client = zeep.Client(str(self._wsdl_path), transport=transport)
 
         binding = f"{{http://tempuri.org/{self._wsdl_name}.xsd}}{self._wsdl_name}"
