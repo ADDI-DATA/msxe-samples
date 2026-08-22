@@ -6,6 +6,34 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
 ---
 
+## [v2026.08.01] — 2026-08-22
+
+### Added
+- `MSXE370xAPI` — Python API for the MSX-E 3701 / 3700 inductive length-measurement
+  modules: transducer database, transducer type information, auto-refresh polling,
+  sequence streaming over the data server (TCP 8989), min/max peak-hold gauging,
+  primary/secondary connection and short-circuit diagnostics, compare outputs and
+  calibration. Positions are returned as raw 24-bit counts with an opt-in
+  `counts_to_mm()` helper, because the count-to-position relationship is established
+  by the module's calibration.
+- Bundled WSDL definitions for the MSX-E 370x — `MX370x.wsdl`, `MX370x.xsd`
+- Twelve MSX-E 3701 / 3700 samples under `python/samples/msxe_370x/`, covering
+  transducer setup, timed polling, live display, streaming, CSV logging, a live
+  chart, finite and continuous capture, peak-hold gauging, connection diagnostics
+  and calibration state.
+
+### Changed
+- The data-server client is now board-neutral: `SequenceFormat` carries an optional
+  per-board `scale` callable, so the same TCP client serves both the MSX-E 3601 and
+  the MSX-E 3701 / 3700. `MSXEDataClient` is the board-neutral name for the client.
+  The MSX-E 3601 behaviour is unchanged — omitting `scale` keeps the 24-bit scaler.
+
+### Supported devices
+- MSX-E 3701 (16-channel) and MSX-E 3700 (8-channel) inductive length measurement
+  (Half-Bridge, LVDT, Knaebel, Mahr Half-Bridge, Mahr LVDT)
+
+---
+
 ## [1.0.0] — 2026-03-26
 
 ### Added

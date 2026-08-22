@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+ <schema targetNamespace="http://tempuri.org/MX370x.xsd"
+  xmlns:SOAP-ENV="http://schemas.xmlsoap.org/soap/envelope/"
+  xmlns:SOAP-ENC="http://schemas.xmlsoap.org/soap/encoding/"
+  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xmlns:xsd="http://www.w3.org/2001/XMLSchema"
+  xmlns:MXCommon="http://tempuri.org/MXCommon.xsd"
+  xmlns:MSXE1516="http://tempuri.org/MSXE1516.xsd"
+  xmlns:MSXE170x="http://tempuri.org/MSXE170x.xsd"
+  xmlns:MSXE17xx="http://tempuri.org/MSXE17xx.xsd"
+  xmlns:MSXE301x="http://tempuri.org/MSXE301x.xsd"
+  xmlns:MSXE351x="http://tempuri.org/MSXE351x.xsd"
+  xmlns:MX370x="http://tempuri.org/MX370x.xsd"
+  xmlns:MSXE371x="http://tempuri.org/MSXE371x.xsd"
+  xmlns="http://www.w3.org/2001/XMLSchema"
+  elementFormDefault="unqualified"
+  attributeFormDefault="unqualified">
+  <import namespace="http://schemas.xmlsoap.org/soap/encoding/" schemaLocation="http://schemas.xmlsoap.org/soap/encoding/"/>
+  <complexType name="unsignedLong16FixedArray">
+   <sequence>
+     <element name="iReturnValue" type="xsd:int" minOccurs="1" maxOccurs="1"/>
+     <element name="ulValue" type="MX370x:Array16Ofxsd__unsignedLong" minOccurs="1" maxOccurs="1" nillable="true"/>
+   </sequence>
+  </complexType>
+  <complexType name="Array9Ofxsd__unsignedLong">
+   <complexContent>
+    <restriction base="SOAP-ENC:Array">
+     <attribute ref="SOAP-ENC:arrayType" WSDL:arrayType="xsd:unsignedLong[]"/>
+    </restriction>
+   </complexContent>
+  </complexType>
+  <complexType name="Array100Ofxsd__unsignedByte">
+   <complexContent>
+    <restriction base="SOAP-ENC:Array">
+     <attribute ref="SOAP-ENC:arrayType" WSDL:arrayType="xsd:unsignedByte[]"/>
+    </restriction>
+   </complexContent>
+  </complexType>
+  <complexType name="Array17Ofxsd__unsignedLong">
+   <complexContent>
+    <restriction base="SOAP-ENC:Array">
+     <attribute ref="SOAP-ENC:arrayType" WSDL:arrayType="xsd:unsignedLong[]"/>
+    </restriction>
+   </complexContent>
+  </complexType>
+  <complexType name="Array8Ofxsd__unsignedLong">
+   <complexContent>
+    <restriction base="SOAP-ENC:Array">
+     <attribute ref="SOAP-ENC:arrayType" WSDL:arrayType="xsd:unsignedLong[]"/>
+    </restriction>
+   </complexContent>
+  </complexType>
+  <complexType name="Array16Ofxsd__unsignedLong">
+   <complexContent>
+    <restriction base="SOAP-ENC:Array">
+     <attribute ref="SOAP-ENC:arrayType" WSDL:arrayType="xsd:unsignedLong[]"/>
+    </restriction>
+   </complexContent>
+  </complexType>
+ </schema>
+
