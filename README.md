@@ -15,6 +15,8 @@ This repository covers the following modules:
 | **MSX-E 1516** | 16-channel digital I/O |
 | **MSX-E 3211 TC** | 16-channel thermocouple temperature acquisition |
 | **MSX-E 3211 RTD** | 16-channel RTD temperature acquisition |
+| **MSX-E 3601** | 8/2-channel 24-bit dynamic-signal analog input, up to 128 kHz |
+| **MSX-E 3701 / 3700** | 16/8-channel inductive length measurement (Half-Bridge, LVDT, Mahr, Knaebel) |
 
 For full product specifications, datasheets, and user manuals, visit the product pages on **[addi-data.com](https://www.addi-data.com)** — manuals are available for download directly from each product page.
 
@@ -27,6 +29,8 @@ Ready-to-run samples and a lightweight API client to interact with MSX-E modules
 - **Device management** — query module info, hostname, uptime, board temperature
 - **Digital I/O** — configure ports, read/write channels, I/O watchdog
 - **Temperature acquisition** — configure TC/RTD channels, start auto-refresh, read values
+- **Analog input** — simultaneous 24-bit sampling streamed over the data server
+- **Length measurement** — transducer database, position polling and streaming, peak-hold gauging, connection diagnostics
 
 | Language | Status | Folder |
 |----------|--------|--------|

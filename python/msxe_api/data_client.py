@@ -1,7 +1,12 @@
-"""MSX-E 3601 data-server (TCP :8989) client, frame parser and scaling."""
+"""MSX-E data-server (TCP :8989) client, frame parser and per-board scaling.
+
+The TCP transport and 32-bit-word frame layout are identical across modules;
+each board supplies its own count -> engineering-unit conversion via
+``SequenceFormat.scale`` (defaulting to the MSX-E 3601 24-bit scaler).
+"""
 
 import socket as _socket
-from typing import NamedTuple
+from typing import Callable, NamedTuple, Optional
 
 import numpy as np
 
@@ -17,11 +22,13 @@ class SequenceFormat(NamedTuple):
     """Describes how one acquisition sequence is laid out in the data stream."""
 
     channels: list  # active channel indices, ascending
-    gains: dict  # channel -> gain (1/10/100)
-    input_types: dict  # channel -> INPUT_SE/INPUT_DIFF
+    gains: dict  # channel -> gain
+    input_types: dict  # channel -> board-specific per-channel mode
     has_timestamp: bool = False
     has_seq_counter: bool = False
     has_hw_trigger: bool = False
+    # count -> engineering-unit conversion; None uses the 3601 (24-bit) scaler
+    scale: Optional[Callable] = None
 
     @property
     def words_per_sequence(self) -> int:
@@ -69,7 +76,8 @@ def parse_sequences(buf, fmt):
         col += 1
 
     raw = words[:, col : col + len(fmt.channels)]
-    volts = scale_counts(raw, fmt.channels, fmt.gains, fmt.input_types)
+    scaler = fmt.scale or scale_counts
+    volts = scaler(raw, fmt.channels, fmt.gains, fmt.input_types)
     return volts, meta
 
 
@@ -145,3 +153,8 @@ class MSXE3601DataClient:
         if self._sock is not None:
             self._sock.close()
             self._sock = None
+
+
+# Board-neutral alias - the TCP data-server transport is identical across
+# modules; only SequenceFormat.scale differs per board.
+MSXEDataClient = MSXE3601DataClient

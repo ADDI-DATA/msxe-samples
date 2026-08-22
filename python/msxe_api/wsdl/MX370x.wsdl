@@ -1,0 +1,1186 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<definitions name="MX370x"
+ targetNamespace="http://tempuri.org/MX370x.xsd"
+ xmlns:tns="http://tempuri.org/MX370x.xsd"
+ xmlns:SOAP-ENV="http://schemas.xmlsoap.org/soap/envelope/"
+ xmlns:SOAP-ENC="http://schemas.xmlsoap.org/soap/encoding/"
+ xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+ xmlns:xsd="http://www.w3.org/2001/XMLSchema"
+ xmlns:MXCommon="http://tempuri.org/MXCommon.xsd"
+ xmlns:MSXE1516="http://tempuri.org/MSXE1516.xsd"
+ xmlns:MSXE170x="http://tempuri.org/MSXE170x.xsd"
+ xmlns:MSXE17xx="http://tempuri.org/MSXE17xx.xsd"
+ xmlns:MSXE301x="http://tempuri.org/MSXE301x.xsd"
+ xmlns:MSXE351x="http://tempuri.org/MSXE351x.xsd"
+ xmlns:MX370x="http://tempuri.org/MX370x.xsd"
+ xmlns:MSXE371x="http://tempuri.org/MSXE371x.xsd"
+ xmlns:SOAP="http://schemas.xmlsoap.org/wsdl/soap/"
+ xmlns:MIME="http://schemas.xmlsoap.org/wsdl/mime/"
+ xmlns:DIME="http://schemas.xmlsoap.org/ws/2002/04/dime/wsdl/"
+ xmlns:WSDL="http://schemas.xmlsoap.org/wsdl/"
+ xmlns="http://schemas.xmlsoap.org/wsdl/">
+
+<types>
+
+ <schema targetNamespace="http://tempuri.org/MXCommon.xsd"
+  xmlns:SOAP-ENV="http://schemas.xmlsoap.org/soap/envelope/"
+  xmlns:SOAP-ENC="http://schemas.xmlsoap.org/soap/encoding/"
+  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xmlns:xsd="http://www.w3.org/2001/XMLSchema"
+  xmlns:MXCommon="http://tempuri.org/MXCommon.xsd"
+  xmlns:MSXE1516="http://tempuri.org/MSXE1516.xsd"
+  xmlns:MSXE170x="http://tempuri.org/MSXE170x.xsd"
+  xmlns:MSXE17xx="http://tempuri.org/MSXE17xx.xsd"
+  xmlns:MSXE301x="http://tempuri.org/MSXE301x.xsd"
+  xmlns:MSXE351x="http://tempuri.org/MSXE351x.xsd"
+  xmlns:MX370x="http://tempuri.org/MX370x.xsd"
+  xmlns:MSXE371x="http://tempuri.org/MSXE371x.xsd"
+  xmlns="http://www.w3.org/2001/XMLSchema"
+  elementFormDefault="unqualified"
+  attributeFormDefault="unqualified">
+  <import namespace="http://schemas.xmlsoap.org/soap/encoding/" schemaLocation="http://schemas.xmlsoap.org/soap/encoding/"/>
+  <complexType name="Array9Ofxsd__unsignedLong">
+   <complexContent>
+    <restriction base="SOAP-ENC:Array">
+     <attribute ref="SOAP-ENC:arrayType" WSDL:arrayType="xsd:unsignedLong[]"/>
+    </restriction>
+   </complexContent>
+  </complexType>
+  <complexType name="Array100Ofxsd__unsignedByte">
+   <complexContent>
+    <restriction base="SOAP-ENC:Array">
+     <attribute ref="SOAP-ENC:arrayType" WSDL:arrayType="xsd:unsignedByte[]"/>
+    </restriction>
+   </complexContent>
+  </complexType>
+  <complexType name="Array17Ofxsd__unsignedLong">
+   <complexContent>
+    <restriction base="SOAP-ENC:Array">
+     <attribute ref="SOAP-ENC:arrayType" WSDL:arrayType="xsd:unsignedLong[]"/>
+    </restriction>
+   </complexContent>
+  </complexType>
+  <complexType name="Array8Ofxsd__unsignedLong">
+   <complexContent>
+    <restriction base="SOAP-ENC:Array">
+     <attribute ref="SOAP-ENC:arrayType" WSDL:arrayType="xsd:unsignedLong[]"/>
+    </restriction>
+   </complexContent>
+  </complexType>
+  <complexType name="Array16Ofxsd__unsignedLong">
+   <complexContent>
+    <restriction base="SOAP-ENC:Array">
+     <attribute ref="SOAP-ENC:arrayType" WSDL:arrayType="xsd:unsignedLong[]"/>
+    </restriction>
+   </complexContent>
+  </complexType>
+ </schema>
+
+ <schema targetNamespace="http://tempuri.org/MSXE1516.xsd"
+  xmlns:SOAP-ENV="http://schemas.xmlsoap.org/soap/envelope/"
+  xmlns:SOAP-ENC="http://schemas.xmlsoap.org/soap/encoding/"
+  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xmlns:xsd="http://www.w3.org/2001/XMLSchema"
+  xmlns:MXCommon="http://tempuri.org/MXCommon.xsd"
+  xmlns:MSXE1516="http://tempuri.org/MSXE1516.xsd"
+  xmlns:MSXE170x="http://tempuri.org/MSXE170x.xsd"
+  xmlns:MSXE17xx="http://tempuri.org/MSXE17xx.xsd"
+  xmlns:MSXE301x="http://tempuri.org/MSXE301x.xsd"
+  xmlns:MSXE351x="http://tempuri.org/MSXE351x.xsd"
+  xmlns:MX370x="http://tempuri.org/MX370x.xsd"
+  xmlns:MSXE371x="http://tempuri.org/MSXE371x.xsd"
+  xmlns="http://www.w3.org/2001/XMLSchema"
+  elementFormDefault="unqualified"
+  attributeFormDefault="unqualified">
+  <import namespace="http://schemas.xmlsoap.org/soap/encoding/" schemaLocation="http://schemas.xmlsoap.org/soap/encoding/"/>
+  <complexType name="unsignedLongTimeStampResponse">
+   <sequence>
+     <element name="sResponse" type="MX370x:DefaultResponse" minOccurs="1" maxOccurs="1"/>
+     <element name="ulValue" type="xsd:unsignedLong" minOccurs="1" maxOccurs="1"/>
+     <element name="ulTimeStampLow" type="xsd:unsignedLong" minOccurs="1" maxOccurs="1"/>
+     <element name="ulTimeStampHigh" type="xsd:unsignedLong" minOccurs="1" maxOccurs="1"/>
+   </sequence>
+  </complexType>
+  <complexType name="Array9Ofxsd__unsignedLong">
+   <complexContent>
+    <restriction base="SOAP-ENC:Array">
+     <attribute ref="SOAP-ENC:arrayType" WSDL:arrayType="xsd:unsignedLong[]"/>
+    </restriction>
+   </complexContent>
+  </complexType>
+  <complexType name="Array100Ofxsd__unsignedByte">
+   <complexContent>
+    <restriction base="SOAP-ENC:Array">
+     <attribute ref="SOAP-ENC:arrayType" WSDL:arrayType="xsd:unsignedByte[]"/>
+    </restriction>
+   </complexContent>
+  </complexType>
+  <complexType name="Array17Ofxsd__unsignedLong">
+   <complexContent>
+    <restriction base="SOAP-ENC:Array">
+     <attribute ref="SOAP-ENC:arrayType" WSDL:arrayType="xsd:unsignedLong[]"/>
+    </restriction>
+   </complexContent>
+  </complexType>
+  <complexType name="Array8Ofxsd__unsignedLong">
+   <complexContent>
+    <restriction base="SOAP-ENC:Array">
+     <attribute ref="SOAP-ENC:arrayType" WSDL:arrayType="xsd:unsignedLong[]"/>
+    </restriction>
+   </complexContent>
+  </complexType>
+  <complexType name="Array16Ofxsd__unsignedLong">
+   <complexContent>
+    <restriction base="SOAP-ENC:Array">
+     <attribute ref="SOAP-ENC:arrayType" WSDL:arrayType="xsd:unsignedLong[]"/>
+    </restriction>
+   </complexContent>
+  </complexType>
+ </schema>
+
+ <schema targetNamespace="http://tempuri.org/MSXE170x.xsd"
+  xmlns:SOAP-ENV="http://schemas.xmlsoap.org/soap/envelope/"
+  xmlns:SOAP-ENC="http://schemas.xmlsoap.org/soap/encoding/"
+  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xmlns:xsd="http://www.w3.org/2001/XMLSchema"
+  xmlns:MXCommon="http://tempuri.org/MXCommon.xsd"
+  xmlns:MSXE1516="http://tempuri.org/MSXE1516.xsd"
+  xmlns:MSXE170x="http://tempuri.org/MSXE170x.xsd"
+  xmlns:MSXE17xx="http://tempuri.org/MSXE17xx.xsd"
+  xmlns:MSXE301x="http://tempuri.org/MSXE301x.xsd"
+  xmlns:MSXE351x="http://tempuri.org/MSXE351x.xsd"
+  xmlns:MX370x="http://tempuri.org/MX370x.xsd"
+  xmlns:MSXE371x="http://tempuri.org/MSXE371x.xsd"
+  xmlns="http://www.w3.org/2001/XMLSchema"
+  elementFormDefault="unqualified"
+  attributeFormDefault="unqualified">
+  <import namespace="http://schemas.xmlsoap.org/soap/encoding/" schemaLocation="http://schemas.xmlsoap.org/soap/encoding/"/>
+  <complexType name="Array9Ofxsd__unsignedLong">
+   <complexContent>
+    <restriction base="SOAP-ENC:Array">
+     <attribute ref="SOAP-ENC:arrayType" WSDL:arrayType="xsd:unsignedLong[]"/>
+    </restriction>
+   </complexContent>
+  </complexType>
+  <complexType name="Array100Ofxsd__unsignedByte">
+   <complexContent>
+    <restriction base="SOAP-ENC:Array">
+     <attribute ref="SOAP-ENC:arrayType" WSDL:arrayType="xsd:unsignedByte[]"/>
+    </restriction>
+   </complexContent>
+  </complexType>
+  <complexType name="Array17Ofxsd__unsignedLong">
+   <complexContent>
+    <restriction base="SOAP-ENC:Array">
+     <attribute ref="SOAP-ENC:arrayType" WSDL:arrayType="xsd:unsignedLong[]"/>
+    </restriction>
+   </complexContent>
+  </complexType>
+  <complexType name="Array8Ofxsd__unsignedLong">
+   <complexContent>
+    <restriction base="SOAP-ENC:Array">
+     <attribute ref="SOAP-ENC:arrayType" WSDL:arrayType="xsd:unsignedLong[]"/>
+    </restriction>
+   </complexContent>
+  </complexType>
+  <complexType name="Array16Ofxsd__unsignedLong">
+   <complexContent>
+    <restriction base="SOAP-ENC:Array">
+     <attribute ref="SOAP-ENC:arrayType" WSDL:arrayType="xsd:unsignedLong[]"/>
+    </restriction>
+   </complexContent>
+  </complexType>
+ </schema>
+
+ <schema targetNamespace="http://tempuri.org/MSXE17xx.xsd"
+  xmlns:SOAP-ENV="http://schemas.xmlsoap.org/soap/envelope/"
+  xmlns:SOAP-ENC="http://schemas.xmlsoap.org/soap/encoding/"
+  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xmlns:xsd="http://www.w3.org/2001/XMLSchema"
+  xmlns:MXCommon="http://tempuri.org/MXCommon.xsd"
+  xmlns:MSXE1516="http://tempuri.org/MSXE1516.xsd"
+  xmlns:MSXE170x="http://tempuri.org/MSXE170x.xsd"
+  xmlns:MSXE17xx="http://tempuri.org/MSXE17xx.xsd"
+  xmlns:MSXE301x="http://tempuri.org/MSXE301x.xsd"
+  xmlns:MSXE351x="http://tempuri.org/MSXE351x.xsd"
+  xmlns:MX370x="http://tempuri.org/MX370x.xsd"
+  xmlns:MSXE371x="http://tempuri.org/MSXE371x.xsd"
+  xmlns="http://www.w3.org/2001/XMLSchema"
+  elementFormDefault="unqualified"
+  attributeFormDefault="unqualified">
+  <import namespace="http://schemas.xmlsoap.org/soap/encoding/" schemaLocation="http://schemas.xmlsoap.org/soap/encoding/"/>
+  <complexType name="Array9Ofxsd__unsignedLong">
+   <complexContent>
+    <restriction base="SOAP-ENC:Array">
+     <attribute ref="SOAP-ENC:arrayType" WSDL:arrayType="xsd:unsignedLong[]"/>
+    </restriction>
+   </complexContent>
+  </complexType>
+  <complexType name="Array100Ofxsd__unsignedByte">
+   <complexContent>
+    <restriction base="SOAP-ENC:Array">
+     <attribute ref="SOAP-ENC:arrayType" WSDL:arrayType="xsd:unsignedByte[]"/>
+    </restriction>
+   </complexContent>
+  </complexType>
+  <complexType name="Array17Ofxsd__unsignedLong">
+   <complexContent>
+    <restriction base="SOAP-ENC:Array">
+     <attribute ref="SOAP-ENC:arrayType" WSDL:arrayType="xsd:unsignedLong[]"/>
+    </restriction>
+   </complexContent>
+  </complexType>
+  <complexType name="Array8Ofxsd__unsignedLong">
+   <complexContent>
+    <restriction base="SOAP-ENC:Array">
+     <attribute ref="SOAP-ENC:arrayType" WSDL:arrayType="xsd:unsignedLong[]"/>
+    </restriction>
+   </complexContent>
+  </complexType>
+  <complexType name="Array16Ofxsd__unsignedLong">
+   <complexContent>
+    <restriction base="SOAP-ENC:Array">
+     <attribute ref="SOAP-ENC:arrayType" WSDL:arrayType="xsd:unsignedLong[]"/>
+    </restriction>
+   </complexContent>
+  </complexType>
+ </schema>
+
+ <schema targetNamespace="http://tempuri.org/MSXE301x.xsd"
+  xmlns:SOAP-ENV="http://schemas.xmlsoap.org/soap/envelope/"
+  xmlns:SOAP-ENC="http://schemas.xmlsoap.org/soap/encoding/"
+  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xmlns:xsd="http://www.w3.org/2001/XMLSchema"
+  xmlns:MXCommon="http://tempuri.org/MXCommon.xsd"
+  xmlns:MSXE1516="http://tempuri.org/MSXE1516.xsd"
+  xmlns:MSXE170x="http://tempuri.org/MSXE170x.xsd"
+  xmlns:MSXE17xx="http://tempuri.org/MSXE17xx.xsd"
+  xmlns:MSXE301x="http://tempuri.org/MSXE301x.xsd"
+  xmlns:MSXE351x="http://tempuri.org/MSXE351x.xsd"
+  xmlns:MX370x="http://tempuri.org/MX370x.xsd"
+  xmlns:MSXE371x="http://tempuri.org/MSXE371x.xsd"
+  xmlns="http://www.w3.org/2001/XMLSchema"
+  elementFormDefault="unqualified"
+  attributeFormDefault="unqualified">
+  <import namespace="http://schemas.xmlsoap.org/soap/encoding/" schemaLocation="http://schemas.xmlsoap.org/soap/encoding/"/>
+  <complexType name="unsignedLongResponse">
+   <sequence>
+     <element name="sResponse" type="MX370x:DefaultResponse" minOccurs="1" maxOccurs="1"/>
+     <element name="ulValue" type="xsd:unsignedLong" minOccurs="1" maxOccurs="1"/>
+   </sequence>
+  </complexType>
+  <complexType name="unsignedLong16FixedArrayParam">
+   <sequence>
+     <element name="ulValue" type="MX370x:Array16Ofxsd__unsignedLong" minOccurs="1" maxOccurs="1" nillable="true"/>
+   </sequence>
+  </complexType>
+  <complexType name="Array9Ofxsd__unsignedLong">
+   <complexContent>
+    <restriction base="SOAP-ENC:Array">
+     <attribute ref="SOAP-ENC:arrayType" WSDL:arrayType="xsd:unsignedLong[]"/>
+    </restriction>
+   </complexContent>
+  </complexType>
+  <complexType name="Array100Ofxsd__unsignedByte">
+   <complexContent>
+    <restriction base="SOAP-ENC:Array">
+     <attribute ref="SOAP-ENC:arrayType" WSDL:arrayType="xsd:unsignedByte[]"/>
+    </restriction>
+   </complexContent>
+  </complexType>
+  <complexType name="Array17Ofxsd__unsignedLong">
+   <complexContent>
+    <restriction base="SOAP-ENC:Array">
+     <attribute ref="SOAP-ENC:arrayType" WSDL:arrayType="xsd:unsignedLong[]"/>
+    </restriction>
+   </complexContent>
+  </complexType>
+  <complexType name="Array8Ofxsd__unsignedLong">
+   <complexContent>
+    <restriction base="SOAP-ENC:Array">
+     <attribute ref="SOAP-ENC:arrayType" WSDL:arrayType="xsd:unsignedLong[]"/>
+    </restriction>
+   </complexContent>
+  </complexType>
+  <complexType name="Array16Ofxsd__unsignedLong">
+   <complexContent>
+    <restriction base="SOAP-ENC:Array">
+     <attribute ref="SOAP-ENC:arrayType" WSDL:arrayType="xsd:unsignedLong[]"/>
+    </restriction>
+   </complexContent>
+  </complexType>
+ </schema>
+
+ <schema targetNamespace="http://tempuri.org/MSXE351x.xsd"
+  xmlns:SOAP-ENV="http://schemas.xmlsoap.org/soap/envelope/"
+  xmlns:SOAP-ENC="http://schemas.xmlsoap.org/soap/encoding/"
+  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xmlns:xsd="http://www.w3.org/2001/XMLSchema"
+  xmlns:MXCommon="http://tempuri.org/MXCommon.xsd"
+  xmlns:MSXE1516="http://tempuri.org/MSXE1516.xsd"
+  xmlns:MSXE170x="http://tempuri.org/MSXE170x.xsd"
+  xmlns:MSXE17xx="http://tempuri.org/MSXE17xx.xsd"
+  xmlns:MSXE301x="http://tempuri.org/MSXE301x.xsd"
+  xmlns:MSXE351x="http://tempuri.org/MSXE351x.xsd"
+  xmlns:MX370x="http://tempuri.org/MX370x.xsd"
+  xmlns:MSXE371x="http://tempuri.org/MSXE371x.xsd"
+  xmlns="http://www.w3.org/2001/XMLSchema"
+  elementFormDefault="unqualified"
+  attributeFormDefault="unqualified">
+  <import namespace="http://schemas.xmlsoap.org/soap/encoding/" schemaLocation="http://schemas.xmlsoap.org/soap/encoding/"/>
+  <complexType name="unsignedLong8FixedArrayParam">
+   <sequence>
+     <element name="ulValue" type="MX370x:Array8Ofxsd__unsignedLong" minOccurs="1" maxOccurs="1" nillable="true"/>
+   </sequence>
+  </complexType>
+  <complexType name="Array9Ofxsd__unsignedLong">
+   <complexContent>
+    <restriction base="SOAP-ENC:Array">
+     <attribute ref="SOAP-ENC:arrayType" WSDL:arrayType="xsd:unsignedLong[]"/>
+    </restriction>
+   </complexContent>
+  </complexType>
+  <complexType name="Array100Ofxsd__unsignedByte">
+   <complexContent>
+    <restriction base="SOAP-ENC:Array">
+     <attribute ref="SOAP-ENC:arrayType" WSDL:arrayType="xsd:unsignedByte[]"/>
+    </restriction>
+   </complexContent>
+  </complexType>
+  <complexType name="Array17Ofxsd__unsignedLong">
+   <complexContent>
+    <restriction base="SOAP-ENC:Array">
+     <attribute ref="SOAP-ENC:arrayType" WSDL:arrayType="xsd:unsignedLong[]"/>
+    </restriction>
+   </complexContent>
+  </complexType>
+  <complexType name="Array8Ofxsd__unsignedLong">
+   <complexContent>
+    <restriction base="SOAP-ENC:Array">
+     <attribute ref="SOAP-ENC:arrayType" WSDL:arrayType="xsd:unsignedLong[]"/>
+    </restriction>
+   </complexContent>
+  </complexType>
+  <complexType name="Array16Ofxsd__unsignedLong">
+   <complexContent>
+    <restriction base="SOAP-ENC:Array">
+     <attribute ref="SOAP-ENC:arrayType" WSDL:arrayType="xsd:unsignedLong[]"/>
+    </restriction>
+   </complexContent>
+  </complexType>
+ </schema>
+
+ <schema targetNamespace="http://tempuri.org/MX370x.xsd"
+  xmlns:SOAP-ENV="http://schemas.xmlsoap.org/soap/envelope/"
+  xmlns:SOAP-ENC="http://schemas.xmlsoap.org/soap/encoding/"
+  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xmlns:xsd="http://www.w3.org/2001/XMLSchema"
+  xmlns:MXCommon="http://tempuri.org/MXCommon.xsd"
+  xmlns:MSXE1516="http://tempuri.org/MSXE1516.xsd"
+  xmlns:MSXE170x="http://tempuri.org/MSXE170x.xsd"
+  xmlns:MSXE17xx="http://tempuri.org/MSXE17xx.xsd"
+  xmlns:MSXE301x="http://tempuri.org/MSXE301x.xsd"
+  xmlns:MSXE351x="http://tempuri.org/MSXE351x.xsd"
+  xmlns:MX370x="http://tempuri.org/MX370x.xsd"
+  xmlns:MSXE371x="http://tempuri.org/MSXE371x.xsd"
+  xmlns="http://www.w3.org/2001/XMLSchema"
+  elementFormDefault="unqualified"
+  attributeFormDefault="unqualified">
+  <import namespace="http://schemas.xmlsoap.org/soap/encoding/" schemaLocation="http://schemas.xmlsoap.org/soap/encoding/"/>
+  <complexType name="ArrayOfunsignedShort">
+   <complexContent>
+    <restriction base="SOAP-ENC:Array">
+     <sequence>
+      <element name="item" type="xsd:unsignedShort" minOccurs="0" maxOccurs="unbounded" nillable="false"/>
+     </sequence>
+     <attribute ref="SOAP-ENC:arrayType" WSDL:arrayType="xsd:unsignedShort[]"/>
+    </restriction>
+   </complexContent>
+  </complexType>
+  <complexType name="ArrayOfunsignedLong">
+   <complexContent>
+    <restriction base="SOAP-ENC:Array">
+     <sequence>
+      <element name="item" type="xsd:unsignedLong" minOccurs="0" maxOccurs="unbounded" nillable="false"/>
+     </sequence>
+     <attribute ref="SOAP-ENC:arrayType" WSDL:arrayType="xsd:unsignedLong[]"/>
+    </restriction>
+   </complexContent>
+  </complexType>
+  <complexType name="ArrayOfunsignedByte">
+   <complexContent>
+    <restriction base="SOAP-ENC:Array">
+     <sequence>
+      <element name="item" type="xsd:unsignedByte" minOccurs="0" maxOccurs="unbounded" nillable="false"/>
+     </sequence>
+     <attribute ref="SOAP-ENC:arrayType" WSDL:arrayType="xsd:unsignedByte[]"/>
+    </restriction>
+   </complexContent>
+  </complexType>
+  <complexType name="DefaultResponse">
+   <sequence>
+     <element name="iReturnValue" type="xsd:int" minOccurs="1" maxOccurs="1"/>
+     <element name="syserrno" type="xsd:int" minOccurs="1" maxOccurs="1"/>
+   </sequence>
+  </complexType>
+  <complexType name="unsignedLong16FixedArray">
+   <sequence>
+     <element name="iReturnValue" type="xsd:int" minOccurs="1" maxOccurs="1"/>
+     <element name="ulValue" type="MX370x:Array16Ofxsd__unsignedLong" minOccurs="1" maxOccurs="1" nillable="true"/>
+   </sequence>
+  </complexType>
+  <complexType name="Array9Ofxsd__unsignedLong">
+   <complexContent>
+    <restriction base="SOAP-ENC:Array">
+     <attribute ref="SOAP-ENC:arrayType" WSDL:arrayType="xsd:unsignedLong[]"/>
+    </restriction>
+   </complexContent>
+  </complexType>
+  <complexType name="Array100Ofxsd__unsignedByte">
+   <complexContent>
+    <restriction base="SOAP-ENC:Array">
+     <attribute ref="SOAP-ENC:arrayType" WSDL:arrayType="xsd:unsignedByte[]"/>
+    </restriction>
+   </complexContent>
+  </complexType>
+  <complexType name="Array17Ofxsd__unsignedLong">
+   <complexContent>
+    <restriction base="SOAP-ENC:Array">
+     <attribute ref="SOAP-ENC:arrayType" WSDL:arrayType="xsd:unsignedLong[]"/>
+    </restriction>
+   </complexContent>
+  </complexType>
+  <complexType name="Array8Ofxsd__unsignedLong">
+   <complexContent>
+    <restriction base="SOAP-ENC:Array">
+     <attribute ref="SOAP-ENC:arrayType" WSDL:arrayType="xsd:unsignedLong[]"/>
+    </restriction>
+   </complexContent>
+  </complexType>
+  <complexType name="Array16Ofxsd__unsignedLong">
+   <complexContent>
+    <restriction base="SOAP-ENC:Array">
+     <attribute ref="SOAP-ENC:arrayType" WSDL:arrayType="xsd:unsignedLong[]"/>
+    </restriction>
+   </complexContent>
+  </complexType>
+ </schema>
+
+ <schema targetNamespace="http://tempuri.org/MSXE371x.xsd"
+  xmlns:SOAP-ENV="http://schemas.xmlsoap.org/soap/envelope/"
+  xmlns:SOAP-ENC="http://schemas.xmlsoap.org/soap/encoding/"
+  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xmlns:xsd="http://www.w3.org/2001/XMLSchema"
+  xmlns:MXCommon="http://tempuri.org/MXCommon.xsd"
+  xmlns:MSXE1516="http://tempuri.org/MSXE1516.xsd"
+  xmlns:MSXE170x="http://tempuri.org/MSXE170x.xsd"
+  xmlns:MSXE17xx="http://tempuri.org/MSXE17xx.xsd"
+  xmlns:MSXE301x="http://tempuri.org/MSXE301x.xsd"
+  xmlns:MSXE351x="http://tempuri.org/MSXE351x.xsd"
+  xmlns:MX370x="http://tempuri.org/MX370x.xsd"
+  xmlns:MSXE371x="http://tempuri.org/MSXE371x.xsd"
+  xmlns="http://www.w3.org/2001/XMLSchema"
+  elementFormDefault="unqualified"
+  attributeFormDefault="unqualified">
+  <import namespace="http://schemas.xmlsoap.org/soap/encoding/" schemaLocation="http://schemas.xmlsoap.org/soap/encoding/"/>
+  <complexType name="unsignedLong8FixedArray">
+   <sequence>
+     <element name="ulValue" type="MX370x:Array8Ofxsd__unsignedLong" minOccurs="1" maxOccurs="1" nillable="true"/>
+   </sequence>
+  </complexType>
+  <complexType name="Array9Ofxsd__unsignedLong">
+   <complexContent>
+    <restriction base="SOAP-ENC:Array">
+     <attribute ref="SOAP-ENC:arrayType" WSDL:arrayType="xsd:unsignedLong[]"/>
+    </restriction>
+   </complexContent>
+  </complexType>
+  <complexType name="Array100Ofxsd__unsignedByte">
+   <complexContent>
+    <restriction base="SOAP-ENC:Array">
+     <attribute ref="SOAP-ENC:arrayType" WSDL:arrayType="xsd:unsignedByte[]"/>
+    </restriction>
+   </complexContent>
+  </complexType>
+  <complexType name="Array17Ofxsd__unsignedLong">
+   <complexContent>
+    <restriction base="SOAP-ENC:Array">
+     <attribute ref="SOAP-ENC:arrayType" WSDL:arrayType="xsd:unsignedLong[]"/>
+    </restriction>
+   </complexContent>
+  </complexType>
+  <complexType name="Array8Ofxsd__unsignedLong">
+   <complexContent>
+    <restriction base="SOAP-ENC:Array">
+     <attribute ref="SOAP-ENC:arrayType" WSDL:arrayType="xsd:unsignedLong[]"/>
+    </restriction>
+   </complexContent>
+  </complexType>
+  <complexType name="Array16Ofxsd__unsignedLong">
+   <complexContent>
+    <restriction base="SOAP-ENC:Array">
+     <attribute ref="SOAP-ENC:arrayType" WSDL:arrayType="xsd:unsignedLong[]"/>
+    </restriction>
+   </complexContent>
+  </complexType>
+ </schema>
+
+</types>
+
+<message name="TransducerGetNbrOfType">
+</message>
+
+<message name="unsignedlongResponse">
+ <part name="iReturnValue" type="xsd:int"/>
+ <part name="ulValue" type="xsd:unsignedLong"/>
+</message>
+
+<message name="TransducerGetTypeInformation">
+ <part name="ulIndex" type="xsd:unsignedLong"/>
+</message>
+
+<message name="TransducerGetTypeInformationResponse">
+ <part name="iReturnValue" type="xsd:int"/>
+ <part name="ulTransducerSelectionIndex" type="xsd:unsignedLong"/>
+ <part name="pcName" type="MX370x:Array100Ofxsd__unsignedByte"/>
+ <part name="ulCalibrationStatus" type="xsd:unsignedLong"/>
+ <part name="ulType" type="xsd:unsignedLong"/>
+ <part name="ulFrequency" type="xsd:unsignedLong"/>
+ <part name="ulImpedance" type="xsd:unsignedLong"/>
+ <part name="dVeff" type="xsd:double"/>
+ <part name="dSensibility" type="xsd:double"/>
+ <part name="dRange" type="xsd:double"/>
+</message>
+
+<message name="TransducerInitAndStartAutoRefresh">
+ <part name="ulTransducerSelection" type="xsd:unsignedLong"/>
+ <part name="ulChannelMask" type="xsd:unsignedLong"/>
+ <part name="ulAverageMode" type="xsd:unsignedLong"/>
+ <part name="ulAverageValue" type="xsd:unsignedLong"/>
+ <part name="ulDivisionFactor" type="xsd:unsignedLong"/>
+ <part name="ulTriggerAction" type="xsd:unsignedLong"/>
+ <part name="ulHardwareTriggerCount" type="xsd:unsignedLong"/>
+ <part name="ulHardwareTriggerFilterTime" type="xsd:unsignedLong"/>
+ <part name="ulByTriggerNbrOfSeqToAcquire" type="xsd:unsignedLong"/>
+ <part name="ulOption1" type="xsd:unsignedLong"/>
+ <part name="ulOption2" type="xsd:unsignedLong"/>
+ <part name="ulOption3" type="xsd:unsignedLong"/>
+ <part name="ulOption4" type="xsd:unsignedLong"/>
+</message>
+
+<message name="Response">
+ <part name="iReturnValue" type="xsd:int"/>
+ <part name="syserrno" type="xsd:int"/>
+</message>
+
+<message name="TransducerGetAutoRefreshValues">
+</message>
+
+<message name="unsignedlong17ArrayResponse">
+ <part name="iReturnValue" type="xsd:int"/>
+ <part name="ulValue" type="MX370x:Array17Ofxsd__unsignedLong"/>
+</message>
+
+<message name="TransducerStopAndReleaseAutoRefresh">
+</message>
+
+<message name="TransducerInitAndStartSequence">
+ <part name="ulTransducerSelection" type="xsd:unsignedLong"/>
+ <part name="ulNbrOfChannel" type="xsd:unsignedLong"/>
+ <part name="pulChannelList" type="MX370x:unsignedLong16FixedArray"/>
+ <part name="ulDivisionFactor" type="xsd:unsignedLong"/>
+ <part name="ulNbrOfSequence" type="xsd:unsignedLong"/>
+ <part name="ulNbrMaxSequenceToTransfer" type="xsd:unsignedLong"/>
+ <part name="ulDelayMode" type="xsd:unsignedLong"/>
+ <part name="ulDelayTimeUnit" type="xsd:unsignedLong"/>
+ <part name="ulDelayValue" type="xsd:unsignedLong"/>
+ <part name="ulTriggerAction" type="xsd:unsignedLong"/>
+ <part name="ulHardwareTriggerCount" type="xsd:unsignedLong"/>
+ <part name="ulHardwareTriggerFilterTime" type="xsd:unsignedLong"/>
+ <part name="ulByTriggerNbrOfSeqToAcquire" type="xsd:unsignedLong"/>
+ <part name="ulOption1" type="xsd:unsignedLong"/>
+ <part name="ulOption2" type="xsd:unsignedLong"/>
+ <part name="ulOption3" type="xsd:unsignedLong"/>
+ <part name="ulOption4" type="xsd:unsignedLong"/>
+</message>
+
+<message name="TransducerStopAndReleaseSequence">
+</message>
+
+<message name="TransducerInitAndStartMinMaxAcquisition">
+ <part name="ulTransducerSelection" type="xsd:unsignedLong"/>
+ <part name="ulChannelMask" type="xsd:unsignedLong"/>
+ <part name="ulDivisionFactor" type="xsd:unsignedLong"/>
+ <part name="ulStopChannelMask" type="xsd:unsignedLong"/>
+ <part name="ulStopCondition" type="xsd:unsignedLong"/>
+ <part name="ulStopValue" type="xsd:unsignedLong"/>
+ <part name="ulOption1" type="xsd:unsignedLong"/>
+ <part name="ulOption2" type="xsd:unsignedLong"/>
+ <part name="ulOption3" type="xsd:unsignedLong"/>
+ <part name="ulOption4" type="xsd:unsignedLong"/>
+</message>
+
+<message name="TransducerGetMinMaxStatus">
+</message>
+
+<message name="TransducerGetMinMaxStatusResponse">
+ <part name="iReturnValue" type="xsd:int"/>
+ <part name="ulFlag" type="xsd:unsignedLong"/>
+ <part name="ulOverFlow" type="xsd:unsignedLong"/>
+ <part name="pulMinValues" type="MX370x:Array16Ofxsd__unsignedLong"/>
+ <part name="pulMaxValues" type="MX370x:Array16Ofxsd__unsignedLong"/>
+</message>
+
+<message name="TransducerStopAndReleaseMinMaxAcquisition">
+</message>
+
+<message name="TransducerInitPrimaryConnectionTest">
+</message>
+
+<message name="TransducerTestPrimaryConnection">
+</message>
+
+<message name="unsignedlongDefaultResponse">
+ <part name="sResponse" type="MX370x:DefaultResponse"/>
+ <part name="ulValue" type="xsd:unsignedLong"/>
+</message>
+
+<message name="TransducerTestPrimaryShortCircuit">
+</message>
+
+<message name="TransducerRearmPrimary">
+</message>
+
+<message name="TransducerTestSecondaryConnection">
+ <part name="ulChannel" type="xsd:unsignedLong"/>
+</message>
+
+<message name="TransducerTestSecondaryShortCircuit">
+ <part name="ulChannel" type="xsd:unsignedLong"/>
+</message>
+
+<message name="CalibrationStart">
+ <part name="ulTransducerIndex" type="xsd:unsignedLong"/>
+ <part name="ulChannel" type="xsd:unsignedLong"/>
+ <part name="dPosition" type="xsd:double"/>
+</message>
+
+<message name="CalibrationStartWithPrimaryConnection">
+ <part name="ulTransducerIndex" type="xsd:unsignedLong"/>
+ <part name="ulChannel" type="xsd:unsignedLong"/>
+ <part name="dPosition" type="xsd:double"/>
+ <part name="ulReserved" type="xsd:unsignedLong"/>
+</message>
+
+<message name="CalibrationGetCurrentStatus">
+</message>
+
+<message name="CalibrationGetCurrentStatusResponse">
+ <part name="iReturnValue" type="xsd:int"/>
+ <part name="ulStatus" type="xsd:unsignedLong"/>
+ <part name="ulDigitalValue" type="xsd:unsignedLong"/>
+</message>
+
+<message name="CalibrationNextStep">
+</message>
+
+<message name="CalibrationBreak">
+</message>
+
+<message name="DataBaseGetNumberOfTransducers">
+</message>
+
+<message name="DataBaseGetTransducerType">
+ <part name="ulTransducerIndex" type="xsd:unsignedLong"/>
+</message>
+
+<message name="DataBaseGetTransducerInformation">
+ <part name="ulTransducerIndex" type="xsd:unsignedLong"/>
+</message>
+
+<message name="DataBaseGetTransducerInformationResponse">
+ <part name="iReturnValue" type="xsd:int"/>
+ <part name="cName" type="MX370x:Array100Ofxsd__unsignedByte"/>
+ <part name="ulCalibrate" type="xsd:unsignedLong"/>
+ <part name="ulType" type="xsd:unsignedLong"/>
+ <part name="ulFrequency" type="xsd:unsignedLong"/>
+ <part name="ulImpedance" type="xsd:unsignedLong"/>
+ <part name="dVeff" type="xsd:double"/>
+ <part name="dSensitivity" type="xsd:double"/>
+ <part name="dRange" type="xsd:double"/>
+</message>
+
+<message name="DataBaseAddTransducer">
+ <part name="ulTransducerIndex" type="xsd:unsignedLong"/>
+ <part name="cName" type="xsd:string"/>
+ <part name="ulType" type="xsd:unsignedLong"/>
+ <part name="ulFrequency" type="xsd:unsignedLong"/>
+ <part name="ulImpedance" type="xsd:unsignedLong"/>
+ <part name="dVeff" type="xsd:double"/>
+ <part name="dSensitivity" type="xsd:double"/>
+ <part name="dRange" type="xsd:double"/>
+</message>
+
+<message name="DataBaseDelTransducer">
+ <part name="ulTransducerIndex" type="xsd:unsignedLong"/>
+</message>
+
+<message name="DataBaseSaveTransducers">
+</message>
+
+<message name="ByteArrayResponse">
+ <part name="sResponse" type="MX370x:DefaultResponse"/>
+ <part name="sArray" type="MX370x:ArrayOfunsignedByte"/>
+</message>
+
+<message name="TransducerInitEnableCompare">
+ <part name="ulCompareTest" type="xsd:unsignedLong"/>
+ <part name="ulCompareValue" type="xsd:unsignedLong"/>
+ <part name="ulCompareOutHighTime" type="xsd:unsignedLong"/>
+ <part name="ulOption1" type="xsd:unsignedLong"/>
+</message>
+
+<message name="TransducerDisableCompare">
+ <part name="ulOption1" type="xsd:unsignedLong"/>
+</message>
+
+<message name="TransducerSetResetCompareOut">
+ <part name="ulState" type="xsd:unsignedLong"/>
+ <part name="ulOption1" type="xsd:unsignedLong"/>
+</message>
+
+<portType name="MX370xPortType">
+ <operation name="TransducerGetNbrOfType">
+  <documentation>Service definition of function MX370x__TransducerGetNbrOfType</documentation>
+  <input message="tns:TransducerGetNbrOfType"/>
+  <output message="tns:unsignedlongResponse"/>
+ </operation>
+ <operation name="TransducerGetTypeInformation">
+  <documentation>Service definition of function MX370x__TransducerGetTypeInformation</documentation>
+  <input message="tns:TransducerGetTypeInformation"/>
+  <output message="tns:TransducerGetTypeInformationResponse"/>
+ </operation>
+ <operation name="TransducerInitAndStartAutoRefresh">
+  <documentation>Service definition of function MX370x__TransducerInitAndStartAutoRefresh</documentation>
+  <input message="tns:TransducerInitAndStartAutoRefresh"/>
+  <output message="tns:Response"/>
+ </operation>
+ <operation name="TransducerGetAutoRefreshValues">
+  <documentation>Service definition of function MX370x__TransducerGetAutoRefreshValues</documentation>
+  <input message="tns:TransducerGetAutoRefreshValues"/>
+  <output message="tns:unsignedlong17ArrayResponse"/>
+ </operation>
+ <operation name="TransducerStopAndReleaseAutoRefresh">
+  <documentation>Service definition of function MX370x__TransducerStopAndReleaseAutoRefresh</documentation>
+  <input message="tns:TransducerStopAndReleaseAutoRefresh"/>
+  <output message="tns:Response"/>
+ </operation>
+ <operation name="TransducerInitAndStartSequence">
+  <documentation>Service definition of function MX370x__TransducerInitAndStartSequence</documentation>
+  <input message="tns:TransducerInitAndStartSequence"/>
+  <output message="tns:Response"/>
+ </operation>
+ <operation name="TransducerStopAndReleaseSequence">
+  <documentation>Service definition of function MX370x__TransducerStopAndReleaseSequence</documentation>
+  <input message="tns:TransducerStopAndReleaseSequence"/>
+  <output message="tns:Response"/>
+ </operation>
+ <operation name="TransducerInitAndStartMinMaxAcquisition">
+  <documentation>Service definition of function MX370x__TransducerInitAndStartMinMaxAcquisition</documentation>
+  <input message="tns:TransducerInitAndStartMinMaxAcquisition"/>
+  <output message="tns:Response"/>
+ </operation>
+ <operation name="TransducerGetMinMaxStatus">
+  <documentation>Service definition of function MX370x__TransducerGetMinMaxStatus</documentation>
+  <input message="tns:TransducerGetMinMaxStatus"/>
+  <output message="tns:TransducerGetMinMaxStatusResponse"/>
+ </operation>
+ <operation name="TransducerStopAndReleaseMinMaxAcquisition">
+  <documentation>Service definition of function MX370x__TransducerStopAndReleaseMinMaxAcquisition</documentation>
+  <input message="tns:TransducerStopAndReleaseMinMaxAcquisition"/>
+  <output message="tns:Response"/>
+ </operation>
+ <operation name="TransducerInitPrimaryConnectionTest">
+  <documentation>Service definition of function MX370x__TransducerInitPrimaryConnectionTest</documentation>
+  <input message="tns:TransducerInitPrimaryConnectionTest"/>
+  <output message="tns:Response"/>
+ </operation>
+ <operation name="TransducerTestPrimaryConnection">
+  <documentation>Service definition of function MX370x__TransducerTestPrimaryConnection</documentation>
+  <input message="tns:TransducerTestPrimaryConnection"/>
+  <output message="tns:unsignedlongDefaultResponse"/>
+ </operation>
+ <operation name="TransducerTestPrimaryShortCircuit">
+  <documentation>Service definition of function MX370x__TransducerTestPrimaryShortCircuit</documentation>
+  <input message="tns:TransducerTestPrimaryShortCircuit"/>
+  <output message="tns:unsignedlongDefaultResponse"/>
+ </operation>
+ <operation name="TransducerRearmPrimary">
+  <documentation>Service definition of function MX370x__TransducerRearmPrimary</documentation>
+  <input message="tns:TransducerRearmPrimary"/>
+  <output message="tns:unsignedlongDefaultResponse"/>
+ </operation>
+ <operation name="TransducerTestSecondaryConnection">
+  <documentation>Service definition of function MX370x__TransducerTestSecondaryConnection</documentation>
+  <input message="tns:TransducerTestSecondaryConnection"/>
+  <output message="tns:unsignedlongDefaultResponse"/>
+ </operation>
+ <operation name="TransducerTestSecondaryShortCircuit">
+  <documentation>Service definition of function MX370x__TransducerTestSecondaryShortCircuit</documentation>
+  <input message="tns:TransducerTestSecondaryShortCircuit"/>
+  <output message="tns:unsignedlongDefaultResponse"/>
+ </operation>
+ <operation name="CalibrationStart">
+  <documentation>Service definition of function MX370x__CalibrationStart</documentation>
+  <input message="tns:CalibrationStart"/>
+  <output message="tns:Response"/>
+ </operation>
+ <operation name="CalibrationStartWithPrimaryConnection">
+  <documentation>Service definition of function MX370x__CalibrationStartWithPrimaryConnection</documentation>
+  <input message="tns:CalibrationStartWithPrimaryConnection"/>
+  <output message="tns:Response"/>
+ </operation>
+ <operation name="CalibrationGetCurrentStatus">
+  <documentation>Service definition of function MX370x__CalibrationGetCurrentStatus</documentation>
+  <input message="tns:CalibrationGetCurrentStatus"/>
+  <output message="tns:CalibrationGetCurrentStatusResponse"/>
+ </operation>
+ <operation name="CalibrationNextStep">
+  <documentation>Service definition of function MX370x__CalibrationNextStep</documentation>
+  <input message="tns:CalibrationNextStep"/>
+  <output message="tns:Response"/>
+ </operation>
+ <operation name="CalibrationBreak">
+  <documentation>Service definition of function MX370x__CalibrationBreak</documentation>
+  <input message="tns:CalibrationBreak"/>
+  <output message="tns:Response"/>
+ </operation>
+ <operation name="DataBaseGetNumberOfTransducers">
+  <documentation>Service definition of function MX370x__DataBaseGetNumberOfTransducers</documentation>
+  <input message="tns:DataBaseGetNumberOfTransducers"/>
+  <output message="tns:unsignedlongResponse"/>
+ </operation>
+ <operation name="DataBaseGetTransducerType">
+  <documentation>Service definition of function MX370x__DataBaseGetTransducerType</documentation>
+  <input message="tns:DataBaseGetTransducerType"/>
+  <output message="tns:unsignedlongResponse"/>
+ </operation>
+ <operation name="DataBaseGetTransducerInformation">
+  <documentation>Service definition of function MX370x__DataBaseGetTransducerInformation</documentation>
+  <input message="tns:DataBaseGetTransducerInformation"/>
+  <output message="tns:DataBaseGetTransducerInformationResponse"/>
+ </operation>
+ <operation name="DataBaseAddTransducer">
+  <documentation>Service definition of function MX370x__DataBaseAddTransducer</documentation>
+  <input message="tns:DataBaseAddTransducer"/>
+  <output message="tns:Response"/>
+ </operation>
+ <operation name="DataBaseDelTransducer">
+  <documentation>Service definition of function MX370x__DataBaseDelTransducer</documentation>
+  <input message="tns:DataBaseDelTransducer"/>
+  <output message="tns:Response"/>
+ </operation>
+ <operation name="DataBaseSaveTransducers">
+  <documentation>Service definition of function MX370x__DataBaseSaveTransducers</documentation>
+  <input message="tns:DataBaseSaveTransducers"/>
+  <output message="tns:ByteArrayResponse"/>
+ </operation>
+ <operation name="TransducerInitEnableCompare">
+  <documentation>Service definition of function MX370x__TransducerInitEnableCompare</documentation>
+  <input message="tns:TransducerInitEnableCompare"/>
+  <output message="tns:Response"/>
+ </operation>
+ <operation name="TransducerDisableCompare">
+  <documentation>Service definition of function MX370x__TransducerDisableCompare</documentation>
+  <input message="tns:TransducerDisableCompare"/>
+  <output message="tns:Response"/>
+ </operation>
+ <operation name="TransducerSetResetCompareOut">
+  <documentation>Service definition of function MX370x__TransducerSetResetCompareOut</documentation>
+  <input message="tns:TransducerSetResetCompareOut"/>
+  <output message="tns:Response"/>
+ </operation>
+</portType>
+
+<binding name="MX370x" type="tns:MX370xPortType">
+ <SOAP:binding style="rpc" transport="http://schemas.xmlsoap.org/soap/http"/>
+ <operation name="TransducerGetNbrOfType">
+  <SOAP:operation style="rpc" soapAction=""/>
+  <input>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MX370x.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </input>
+  <output>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MX370x.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </output>
+ </operation>
+ <operation name="TransducerGetTypeInformation">
+  <SOAP:operation style="rpc" soapAction=""/>
+  <input>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MX370x.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </input>
+  <output>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MX370x.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </output>
+ </operation>
+ <operation name="TransducerInitAndStartAutoRefresh">
+  <SOAP:operation style="rpc" soapAction=""/>
+  <input>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MX370x.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </input>
+  <output>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MX370x.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </output>
+ </operation>
+ <operation name="TransducerGetAutoRefreshValues">
+  <SOAP:operation style="rpc" soapAction=""/>
+  <input>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MX370x.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </input>
+  <output>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MX370x.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </output>
+ </operation>
+ <operation name="TransducerStopAndReleaseAutoRefresh">
+  <SOAP:operation style="rpc" soapAction=""/>
+  <input>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MX370x.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </input>
+  <output>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MX370x.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </output>
+ </operation>
+ <operation name="TransducerInitAndStartSequence">
+  <SOAP:operation style="rpc" soapAction=""/>
+  <input>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MX370x.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </input>
+  <output>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MX370x.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </output>
+ </operation>
+ <operation name="TransducerStopAndReleaseSequence">
+  <SOAP:operation style="rpc" soapAction=""/>
+  <input>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MX370x.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </input>
+  <output>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MX370x.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </output>
+ </operation>
+ <operation name="TransducerInitAndStartMinMaxAcquisition">
+  <SOAP:operation style="rpc" soapAction=""/>
+  <input>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MX370x.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </input>
+  <output>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MX370x.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </output>
+ </operation>
+ <operation name="TransducerGetMinMaxStatus">
+  <SOAP:operation style="rpc" soapAction=""/>
+  <input>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MX370x.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </input>
+  <output>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MX370x.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </output>
+ </operation>
+ <operation name="TransducerStopAndReleaseMinMaxAcquisition">
+  <SOAP:operation style="rpc" soapAction=""/>
+  <input>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MX370x.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </input>
+  <output>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MX370x.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </output>
+ </operation>
+ <operation name="TransducerInitPrimaryConnectionTest">
+  <SOAP:operation style="rpc" soapAction=""/>
+  <input>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MX370x.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </input>
+  <output>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MX370x.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </output>
+ </operation>
+ <operation name="TransducerTestPrimaryConnection">
+  <SOAP:operation style="rpc" soapAction=""/>
+  <input>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MX370x.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </input>
+  <output>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MX370x.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </output>
+ </operation>
+ <operation name="TransducerTestPrimaryShortCircuit">
+  <SOAP:operation style="rpc" soapAction=""/>
+  <input>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MX370x.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </input>
+  <output>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MX370x.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </output>
+ </operation>
+ <operation name="TransducerRearmPrimary">
+  <SOAP:operation style="rpc" soapAction=""/>
+  <input>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MX370x.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </input>
+  <output>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MX370x.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </output>
+ </operation>
+ <operation name="TransducerTestSecondaryConnection">
+  <SOAP:operation style="rpc" soapAction=""/>
+  <input>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MX370x.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </input>
+  <output>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MX370x.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </output>
+ </operation>
+ <operation name="TransducerTestSecondaryShortCircuit">
+  <SOAP:operation style="rpc" soapAction=""/>
+  <input>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MX370x.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </input>
+  <output>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MX370x.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </output>
+ </operation>
+ <operation name="CalibrationStart">
+  <SOAP:operation style="rpc" soapAction=""/>
+  <input>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MX370x.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </input>
+  <output>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MX370x.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </output>
+ </operation>
+ <operation name="CalibrationStartWithPrimaryConnection">
+  <SOAP:operation style="rpc" soapAction=""/>
+  <input>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MX370x.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </input>
+  <output>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MX370x.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </output>
+ </operation>
+ <operation name="CalibrationGetCurrentStatus">
+  <SOAP:operation style="rpc" soapAction=""/>
+  <input>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MX370x.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </input>
+  <output>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MX370x.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </output>
+ </operation>
+ <operation name="CalibrationNextStep">
+  <SOAP:operation style="rpc" soapAction=""/>
+  <input>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MX370x.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </input>
+  <output>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MX370x.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </output>
+ </operation>
+ <operation name="CalibrationBreak">
+  <SOAP:operation style="rpc" soapAction=""/>
+  <input>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MX370x.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </input>
+  <output>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MX370x.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </output>
+ </operation>
+ <operation name="DataBaseGetNumberOfTransducers">
+  <SOAP:operation style="rpc" soapAction=""/>
+  <input>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MX370x.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </input>
+  <output>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MX370x.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </output>
+ </operation>
+ <operation name="DataBaseGetTransducerType">
+  <SOAP:operation style="rpc" soapAction=""/>
+  <input>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MX370x.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </input>
+  <output>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MX370x.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </output>
+ </operation>
+ <operation name="DataBaseGetTransducerInformation">
+  <SOAP:operation style="rpc" soapAction=""/>
+  <input>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MX370x.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </input>
+  <output>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MX370x.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </output>
+ </operation>
+ <operation name="DataBaseAddTransducer">
+  <SOAP:operation style="rpc" soapAction=""/>
+  <input>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MX370x.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </input>
+  <output>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MX370x.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </output>
+ </operation>
+ <operation name="DataBaseDelTransducer">
+  <SOAP:operation style="rpc" soapAction=""/>
+  <input>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MX370x.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </input>
+  <output>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MX370x.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </output>
+ </operation>
+ <operation name="DataBaseSaveTransducers">
+  <SOAP:operation style="rpc" soapAction=""/>
+  <input>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MX370x.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </input>
+  <output>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MX370x.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </output>
+ </operation>
+ <operation name="TransducerInitEnableCompare">
+  <SOAP:operation style="rpc" soapAction=""/>
+  <input>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MX370x.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </input>
+  <output>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MX370x.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </output>
+ </operation>
+ <operation name="TransducerDisableCompare">
+  <SOAP:operation style="rpc" soapAction=""/>
+  <input>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MX370x.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </input>
+  <output>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MX370x.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </output>
+ </operation>
+ <operation name="TransducerSetResetCompareOut">
+  <SOAP:operation style="rpc" soapAction=""/>
+  <input>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MX370x.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </input>
+  <output>
+     <SOAP:body use="encoded" namespace="http://tempuri.org/MX370x.xsd" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>
+  </output>
+ </operation>
+</binding>
+
+<service name="MX370x">
+ <documentation>gSOAP 2.7.12 generated service definition</documentation>
+ <port name="MX370x" binding="tns:MX370x">
+  <SOAP:address location="http://localhost:80"/>
+ </port>
+</service>
+
+</definitions>
